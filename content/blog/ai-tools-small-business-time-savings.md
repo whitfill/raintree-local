@@ -92,6 +92,5 @@ The right model: AI handles the mechanical work, you handle the judgment calls. 
 
 ---
 
-If you're not sure which of these tools would actually save you the most time, or if you've tried some of them and they didn't stick, that's exactly what an [AI Readiness Assessment](/locations/bryan-college-station) is designed to figure out. A 45-minute conversation about how your business actually runs, followed by a specific report that identifies where your biggest time losses are and which tools would address them. $500, delivered in 48 hours.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).
 
-Most business owners who do the assessment find at least one area where they're losing 5+ hours a week to work that should run automatically. That's 20+ hours a month. At $75/hour of your own time, that's $1,500 a month sitting on the table.

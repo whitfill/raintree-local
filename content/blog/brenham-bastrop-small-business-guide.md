@@ -67,4 +67,4 @@ The cost of waiting in a fast-growth market is market position that's hard to re
 
 ---
 
-[Raintree Marketing Services serves Brenham, Bastrop, and the surrounding Central Texas communities](/locations/brenham). If you want to know exactly where your business stands in local search and what would make the biggest difference, a $500 assessment gives you that in 48 hours.
+[Raintree Marketing Services serves Brenham, Bastrop, and the surrounding Central Texas communities](/locations/brenham). If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

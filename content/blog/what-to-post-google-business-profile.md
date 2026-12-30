@@ -91,4 +91,4 @@ Rotate through those three and you'll post 3x per week with minimal effort. Or s
 
 ---
 
-The best businesses we audit have a GBP that feels like an active, living business — because it is. If yours feels stale, a [Digital Visibility Assessment](//#contact) will tell you exactly what's missing and give you a specific plan to fix it.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

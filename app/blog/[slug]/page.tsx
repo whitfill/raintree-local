@@ -65,9 +65,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <div className="mt-12 pt-8 border-t border-forest/10">
           <div className="bg-forest/5 rounded-xl p-6 text-center">
             <h3 className="font-bold text-charcoal mb-2">Want to know exactly where your business stands?</h3>
-            <p className="text-charcoal-light text-sm mb-4">A $500 Digital Visibility Assessment gives you a scored audit, specific gaps identified, and a 48-hour turnaround.</p>
+            <p className="text-charcoal-light text-sm mb-4">A free 20-minute checkup shows you the first thing to fix.</p>
             <Link href="/#contact" className="inline-block bg-forest text-white px-6 py-2.5 rounded-lg font-bold hover:bg-forest-light transition-colors text-sm">
-              Request Your Assessment &rarr;
+              Get a Free Checkup &rarr;
             </Link>
           </div>
         </div>

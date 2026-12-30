@@ -98,4 +98,4 @@ They're not a substitute for organic optimization. Businesses that combine stron
 
 ---
 
-If you want an expert assessment of exactly where your home services business stands in local search — and a specific plan for getting into the top 3 — a [Digital Visibility Assessment](//#contact) delivers that in 48 hours. Many home services businesses find the assessment pays for itself within the first month of implementing the Quick Wins.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

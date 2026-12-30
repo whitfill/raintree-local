@@ -83,4 +83,4 @@ The businesses with 150+ Google reviews and a 4.8 rating aren't more beloved tha
 
 ---
 
-If you want to see exactly how your Fredericksburg business compares to competitors in Google Maps and what specific gaps you have in your digital presence, a [Digital Visibility Assessment](/locations/fredericksburg) covers all of this — scored, specific, and delivered in 48 hours.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

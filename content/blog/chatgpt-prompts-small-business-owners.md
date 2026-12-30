@@ -102,4 +102,4 @@ Here are 25 prompts organized by use case. Copy, adjust the details in brackets,
 
 ChatGPT's output is a first draft, not a final product. Always read it, adjust the details that don't match your situation, and add one or two things that are specific to your actual business or the actual customer you're writing to. The goal is to save the blank-page time — not to publish AI content verbatim.
 
-If you're curious what a more systematic approach to AI adoption looks like for your business, that's exactly what our [AI Readiness Assessment](//#contact) covers.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

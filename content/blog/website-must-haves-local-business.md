@@ -72,4 +72,4 @@ You don't need a massive content library. But you do need:
 
 These six things are foundational. None of them require a complete website redesign. They require attention and maybe 2-4 hours of work.
 
-If you want to know exactly how your website performs against these criteria — plus your Google Business Profile, social media presence, and local search ranking — a [Digital Visibility Assessment](//#contact) covers all of it with specific findings and a prioritized fix list.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

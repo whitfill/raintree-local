@@ -86,10 +86,10 @@ The basics: free. Your Google Business Profile is free. Reviews are free to earn
 Where spending makes sense:
 - **Someone to manage your GBP and post weekly:** $150-400/month, or handle it yourself with 30 minutes/week
 - **Local SEO content** (city pages, blog posts): $300-800/month if outsourced
-- **A one-time audit** that tells you exactly where your gaps are and what to fix: this is what a [Digital Visibility Assessment](//#contact) delivers at $500
+- **A one-time audit** that tells you exactly where your gaps are and what to fix: a [free 20-minute checkup](/#contact) is a good place to start
 
 Most small businesses in Texas should spend zero dollars on Google Ads until they've spent at least 90 days doing the organic basics correctly. The exception is genuinely urgent need — if you need customers this month and you're starting from zero, a small ad campaign while you build organic is a reasonable bridge. But it's a bridge, not a strategy.
 
 ---
 
-If you're not sure where you actually stand — how your GBP compares to competitors, what keywords you could realistically rank for, where your budget would do the most good — a $500 assessment gives you that picture in 48 hours, with a specific action plan that prioritizes by actual impact.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

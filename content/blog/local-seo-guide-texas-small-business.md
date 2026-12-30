@@ -96,4 +96,4 @@ That work takes 2-3 hours once. Most businesses that do it see movement in Googl
 
 ---
 
-If you'd rather have an expert tell you exactly where you stand and what to prioritize, that's what a [Digital Visibility Assessment](//#contact) is designed for. We audit your GBP, website, social channels, and local search presence — score each one — and tell you specifically what to fix first based on impact and effort.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

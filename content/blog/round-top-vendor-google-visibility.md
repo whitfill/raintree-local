@@ -92,6 +92,6 @@ From there, you're maintaining a system — not starting from scratch every show
 
 ---
 
-If you want to know exactly where your business stands before you invest time in any of this, a [Digital Visibility Assessment](/locations/round-top) will give you a scored audit across all five channels — Google, website, Instagram, Pinterest, Facebook — with specific fixes ranked by impact. Delivered in 48 hours, $500, and credited toward any full engagement.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).
 
 The show is in the fall. The work starts now.

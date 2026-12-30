@@ -98,4 +98,4 @@ A professional response to a negative review often does more for your reputation
 
 ---
 
-If your Google review count is low or stale, this is almost always one of the first things we address in a [Digital Visibility Assessment](//#contact). We'll tell you exactly where you stand versus your local competitors and build a specific review strategy based on how your business operates.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

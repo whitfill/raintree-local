@@ -82,4 +82,4 @@ If you're not there yet, that's where the work goes.
 
 ---
 
-[Raintree Marketing Services works with Bryan–College Station businesses](/locations/bryan-college-station) that are ready to take their local search presence seriously. A $500 Digital Visibility Assessment tells you exactly where you stand versus your local competitors and gives you a specific action plan prioritized by impact.
+[Raintree Marketing Services works with Bryan–College Station businesses](/locations/bryan-college-station) that are ready to take their local search presence seriously. If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

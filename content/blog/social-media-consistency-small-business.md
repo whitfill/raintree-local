@@ -94,4 +94,4 @@ The accounts that audiences trust and return to are the ones that show up reliab
 
 ---
 
-Social media strategy is one of the five areas we assess in a [Digital Visibility Assessment](//#contact). We'll tell you which platforms are worth your time for your specific business and audience, and what a realistic consistent strategy looks like.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

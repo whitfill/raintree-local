@@ -102,4 +102,4 @@ Three things most boutique and antique Instagram accounts get wrong:
 
 ---
 
-Social media presence — Instagram and beyond — is one of five areas we assess in a [Digital Visibility Assessment](//#contact). We tell you exactly where your account stands, what's working, and what specifically to change.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

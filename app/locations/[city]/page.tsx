@@ -94,13 +94,13 @@ export default async function LocationPage({
           <p className="text-lg text-white/70 mb-4">{data.tagline}</p>
           <div className="flex flex-col sm:flex-row gap-4 mt-8">
             <a href="/#contact" className="inline-block bg-gold text-forest-dark px-7 py-4 rounded-xl font-bold text-base hover:bg-gold-dark transition-colors shadow-lg">
-              Request a $500 Assessment &rarr;
+              Get a free 20-minute checkup &rarr;
             </a>
-            <a href="/#services" className="inline-block bg-white/15 border border-white/30 text-white px-7 py-4 rounded-xl font-bold text-base hover:bg-white/25 transition-colors">
+            <a href="#services" className="inline-block bg-white/15 border border-white/30 text-white px-7 py-4 rounded-xl font-bold text-base hover:bg-white/25 transition-colors">
               See How It Works
             </a>
           </div>
-          <p className="text-sm text-white/40 mt-5">Delivered within 48 hours. Credited toward any full engagement.</p>
+          <p className="text-sm text-white/40 mt-5">No obligation. Simple one-time prices.</p>
         </div>
       </section>
 
@@ -150,73 +150,12 @@ export default async function LocationPage({
       </section>
 
       {/* Services */}
-      <section className="bg-forest/5 py-20">
-        <div className="max-w-4xl mx-auto px-6">
-          <div className="text-center mb-12">
-            <span className="text-gold text-xs font-semibold uppercase tracking-[0.2em]">What We Do</span>
-            <h2 className="text-3xl font-bold text-charcoal mt-3">Two assessments. Both start at $500.</h2>
-            <p className="text-charcoal-light mt-4 max-w-xl mx-auto">Pick the problem that's costing you the most, or get both together at a discount.</p>
-          </div>
-          <div className="grid md:grid-cols-3 gap-6">
-            {/* DVA */}
-            <div className="bg-white rounded-2xl p-7 border border-forest/10 shadow-sm">
-              <p className="text-gold text-xs font-semibold uppercase tracking-wider mb-3">Digital Visibility</p>
-              <h3 className="text-lg font-bold text-charcoal mb-2">Visibility Assessment</h3>
-              <p className="text-charcoal-light text-sm leading-relaxed mb-4">Complete audit of your Google presence, website, social media, and local search rankings — with specific fixes and a financial impact estimate.</p>
-              <p className="text-2xl font-bold text-forest mb-5">$500</p>
-              <ul className="space-y-2 text-sm text-charcoal-light mb-6">
-                {["Visibility score across 5 dimensions", "Specific gaps identified", "5 quick wins you can act on now", "30-min walkthrough call"].map((item) => (
-                  <li key={item} className="flex items-start gap-2">
-                    <span className="text-gold mt-0.5">&#10003;</span>
-                    {item}
-                  </li>
-                ))}
-              </ul>
-              <a href="/#contact" className="block text-center bg-forest text-white py-3 rounded-xl font-bold hover:bg-forest-light transition-colors text-sm">
-                Get Started &rarr;
-              </a>
-            </div>
-
-            {/* AI */}
-            <div className="bg-white rounded-2xl p-7 border border-forest/10 shadow-sm">
-              <p className="text-gold text-xs font-semibold uppercase tracking-wider mb-3">AI Readiness</p>
-              <h3 className="text-lg font-bold text-charcoal mb-2">AI Readiness Assessment</h3>
-              <p className="text-charcoal-light text-sm leading-relaxed mb-4">45-minute discovery call followed by a specific report identifying where AI and automation can save your team the most time and money.</p>
-              <p className="text-2xl font-bold text-forest mb-5">$500</p>
-              <ul className="space-y-2 text-sm text-charcoal-light mb-6">
-                {["Effort vs. impact matrix", "Specific tool recommendations", "4-day quick win plan", "Financial impact estimate"].map((item) => (
-                  <li key={item} className="flex items-start gap-2">
-                    <span className="text-gold mt-0.5">&#10003;</span>
-                    {item}
-                  </li>
-                ))}
-              </ul>
-              <a href="/#contact" className="block text-center bg-forest text-white py-3 rounded-xl font-bold hover:bg-forest-light transition-colors text-sm">
-                Get Started &rarr;
-              </a>
-            </div>
-
-            {/* Combo */}
-            <div className="bg-white rounded-2xl p-7 border-2 border-gold/40 shadow-sm relative">
-              <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold text-forest-dark text-xs font-bold uppercase tracking-wider px-4 py-1 rounded-full whitespace-nowrap">Best Value</span>
-              <p className="text-gold text-xs font-semibold uppercase tracking-wider mb-3 mt-2">Full Audit</p>
-              <h3 className="text-lg font-bold text-charcoal mb-2">Full Business Audit</h3>
-              <p className="text-charcoal-light text-sm leading-relaxed mb-4">Both assessments bundled. Complete picture of your digital presence and internal efficiency in one engagement.</p>
-              <p className="text-2xl font-bold text-forest mb-1">$750</p>
-              <p className="text-xs text-charcoal-light mb-5">Save $250 vs. buying separately.</p>
-              <ul className="space-y-2 text-sm text-charcoal-light mb-6">
-                {["Everything in both assessments", "Two walkthrough calls", "Combined action plan", "Credited toward full engagement"].map((item) => (
-                  <li key={item} className="flex items-start gap-2">
-                    <span className="text-gold mt-0.5">&#10003;</span>
-                    {item}
-                  </li>
-                ))}
-              </ul>
-              <a href="/#contact" className="block text-center bg-gold text-forest-dark py-3 rounded-xl font-bold hover:bg-gold-dark transition-colors text-sm">
-                Get the Full Audit &rarr;
-              </a>
-            </div>
-          </div>
+      <section id="services" className="py-20 bg-forest/5">
+        <div className="max-w-3xl mx-auto px-6 text-center">
+          <h2 className="text-3xl font-bold text-charcoal mb-5">Simple prices</h2>
+          <p className="text-lg text-charcoal-light leading-relaxed">
+            Website $495. Get found on Google and AI search $295. Put AI to work $295. Optional care plan $49 a month.
+          </p>
         </div>
       </section>
 
@@ -236,15 +175,13 @@ export default async function LocationPage({
       </section>
 
       {/* CTA */}
-      <section className="bg-forest text-white py-20">
+      <section className="py-20 bg-forest text-white">
         <div className="max-w-2xl mx-auto px-6 text-center">
-          <span className="text-gold text-xs font-semibold uppercase tracking-[0.2em]">Get Started</span>
-          <h2 className="text-3xl font-bold mt-3 mb-4">Ready to see exactly where your {data.city} business stands?</h2>
-          <p className="text-white/70 text-lg leading-relaxed mb-8">$500. Delivered in 48 hours. No obligation beyond the assessment. Credited toward any full engagement if you move forward.</p>
-          <a href="/#contact" className="inline-block bg-gold text-forest-dark px-8 py-4 rounded-xl font-bold text-base hover:bg-gold-dark transition-colors shadow-lg">
-            Request Your Assessment &rarr;
+          <h2 className="text-3xl font-bold mb-5">Start with a free 20-minute checkup.</h2>
+          <p className="text-white/70 text-lg mb-8">No obligation. I will tell you the first thing I would fix.</p>
+          <a href="/#contact" className="inline-block bg-gold text-forest-dark px-8 py-4 rounded-xl font-bold hover:bg-gold-dark transition-colors">
+            Ask for a checkup &rarr;
           </a>
-          <p className="text-sm text-white/40 mt-5">Or email us directly: <a href="mailto:mark@raintreems.com" className="underline hover:text-white/60 transition-colors">mark@raintreems.com</a></p>
         </div>
       </section>
 

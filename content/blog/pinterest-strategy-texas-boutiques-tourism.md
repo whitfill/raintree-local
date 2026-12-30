@@ -97,4 +97,4 @@ Start now. The fall show is months away. The buyers are already planning.
 
 ---
 
-Pinterest strategy is one of the specific areas we address in a [Digital Visibility Assessment](//#contact). We audit your current presence, identify the specific search terms your buyers use, and build a pinning plan that targets the right audience before they book their trip.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

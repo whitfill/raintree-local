@@ -75,4 +75,4 @@ These are starting points, not rules. A $200K restaurant in a competitive market
 
 ---
 
-The right budget for your business depends on your specific situation — your market, your competition, your current digital presence, and your revenue goals. A [Digital Visibility Assessment](//#contact) gives you a scored picture of where you stand and a specific recommendation for where each dollar would do the most work.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

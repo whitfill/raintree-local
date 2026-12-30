@@ -81,4 +81,4 @@ Negative review responses require the process above: pause, assess honestly, res
 
 ---
 
-Review management is part of every [Digital Visibility Assessment](//#contact) we do — we tell you where you stand relative to competitors and build a specific strategy for getting more reviews and handling the ones you get.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

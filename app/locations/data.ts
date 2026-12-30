@@ -21,7 +21,7 @@ export const cities: CityData[] = [
     state: "TX",
     metaTitle: "Digital Marketing for Round Top Vendors & Businesses | Raintree",
     metaDescription:
-      "Raintree Marketing Services helps Round Top antique vendors, boutiques, and lodging businesses stay visible online between shows. Start with a $500 assessment.",
+      "Raintree Marketing Services helps Round Top antique vendors, boutiques, and lodging businesses stay visible online between shows. Start with a free 20-minute checkup.",
     canonical: "https://www.raintreems.com/locations/round-top",
     h1: "Round Top businesses don't stop needing customers when the show ends.",
     tagline: "Serving Round Top, TX — antique vendors, boutiques, lodging, and more.",
@@ -57,8 +57,8 @@ export const cities: CityData[] = [
         a: "Yes. Between your Google Business Profile, your website, and the right content strategy, we can get your business in front of buyers searching 'Round Top antiques,' 'Round Top lodging,' and related terms.",
       },
       {
-        q: "How does the assessment work for a show vendor specifically?",
-        a: "We audit your Google presence, website, Instagram, Pinterest, and Facebook — and pull in your Round Top Finder listing data. You get a scored report, specific gaps identified, and 5 quick wins you can implement before the next show.",
+        q: "How does the checkup work for a show vendor?",
+        a: "We spend 20 minutes on your Google presence, website, social accounts and Round Top Finder listing, and I tell you what to fix first before the next show.",
       },
     ],
   },
@@ -69,14 +69,14 @@ export const cities: CityData[] = [
     state: "TX",
     metaTitle: "Local SEO & Digital Marketing for Bryan–College Station | Raintree",
     metaDescription:
-      "Raintree Marketing Services helps Bryan–College Station small businesses compete on Google against chains and bigger agencies. $500 assessment, 48-hour delivery.",
+      "Raintree Marketing Services helps Bryan–College Station small businesses compete on Google against chains and bigger agencies. Free 20-minute checkup.",
     canonical: "https://www.raintreems.com/locations/bryan-college-station",
     h1: "Bryan–College Station small businesses are fighting for the same Google spots. Here's how to win.",
     tagline: "Serving Bryan–College Station, TX — local businesses ready to compete.",
     intro: [
       "Bryan–College Station is a market with a real tension: 250,000 people in the metro, heavy foot traffic from the university, and a growing local business community — competing against chains, franchises, and businesses with real marketing budgets. If you're a small business without a dedicated marketing team, you're getting outranked by businesses that spend more on ads in a week than you do in a year.",
       "But local SEO is the equalizer. A well-optimized Google Business Profile, the right content strategy, and consistent local signals can put an independent restaurant, service business, or boutique in front of buyers who specifically want to support local — and there are a lot of them in Aggieland.",
-      "Raintree Marketing Services works with small businesses in the Brazos Valley who need enterprise-level digital strategy without the agency overhead. We move fast, we're specific, and we don't do retainers that cost more than they return.",
+      "Raintree Marketing Services works with small businesses in the Brazos Valley who need enterprise-level digital strategy without the agency overhead. We move fast, we're specific, and our prices are simple.",
     ],
     businessTypes: [
       "Restaurants and food & beverage",
@@ -102,7 +102,7 @@ export const cities: CityData[] = [
       },
       {
         q: "Can you help with AI tools to save my team time?",
-        a: "Yes — that's our AI Readiness Assessment. We do a 45-minute call, analyze your workflows, and identify where AI tools and automation can eliminate the most manual work. Common wins: automated customer follow-ups, AI-drafted responses, scheduling automation, and meeting transcription.",
+        a: "Yes — that's our Put AI to Work service. We pick the task that takes the most time and set up AI to help with it. Common wins: automated customer follow-ups, AI-drafted responses, scheduling automation, and meeting transcription.",
       },
     ],
   },
@@ -113,7 +113,7 @@ export const cities: CityData[] = [
     state: "TX",
     metaTitle: "Digital Marketing for Brenham Small Businesses | Raintree",
     metaDescription:
-      "Raintree Marketing Services helps Brenham boutiques, restaurants, B&Bs, and local businesses get found online. $500 assessment, 48-hour delivery.",
+      "Raintree Marketing Services helps Brenham boutiques, restaurants, B&Bs, and local businesses get found online. Free 20-minute checkup.",
     canonical: "https://www.raintreems.com/locations/brenham",
     h1: "Brenham visitors plan their trips before they leave home. Is your business easy to find?",
     tagline: "Serving Brenham, TX — boutiques, lodging, dining, and local retail.",
@@ -157,7 +157,7 @@ export const cities: CityData[] = [
     state: "TX",
     metaTitle: "Digital Marketing for Bastrop Small Businesses | Raintree",
     metaDescription:
-      "Raintree Marketing Services helps Bastrop's fast-growing small business community get found online. $500 assessment, 48-hour delivery.",
+      "Raintree Marketing Services helps Bastrop's fast-growing small business community get found online. Free 20-minute checkup.",
     canonical: "https://www.raintreems.com/locations/bastrop",
     h1: "Bastrop is growing fast. Your digital presence should be growing with it.",
     tagline: "Serving Bastrop, TX — local businesses in a fast-growing community.",
@@ -190,7 +190,7 @@ export const cities: CityData[] = [
       },
       {
         q: "Do you do AI and automation consulting for service businesses?",
-        a: "Yes. Our AI Readiness Assessment is a great fit for home services, professional services, and any business where the owner or team is handling customer communication manually. Automated follow-ups, AI-assisted scheduling, and basic chatbots can free up 5–10 hours a week for the typical service business.",
+        a: "Yes. Our Put AI to Work service is a great fit for home services, professional services, and any business where the owner or team is handling customer communication manually. Automated follow-ups, AI-assisted scheduling, and basic chatbots can free up 5–10 hours a week for the typical service business.",
       },
     ],
   },
@@ -201,7 +201,7 @@ export const cities: CityData[] = [
     state: "TX",
     metaTitle: "Digital Marketing for Fredericksburg Small Businesses | Raintree",
     metaDescription:
-      "Raintree Marketing Services helps Fredericksburg wineries, boutiques, B&Bs, and restaurants capture more of the visitors already looking for them online. $500 assessment.",
+      "Raintree Marketing Services helps Fredericksburg wineries, boutiques, B&Bs, and restaurants capture more of the visitors already looking for them online. Free 20-minute checkup.",
     canonical: "https://www.raintreems.com/locations/fredericksburg",
     h1: "Fredericksburg visitors research their trips for weeks. Is your business showing up when they search?",
     tagline: "Serving Fredericksburg, TX — wineries, boutiques, lodging, and dining.",

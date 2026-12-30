@@ -15,16 +15,16 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.raintreems.com"),
-  title: "Raintree Marketing Services | Texas Small Business SEO & AI",
+  title: "Websites, SEO & AI Help in Bryan–College Station | Raintree",
   description:
-    "Texas small businesses hire Raintree to get found on Google and save time with AI. Start with a $500 Digital Visibility or AI Readiness Assessment.",
+    "Websites, SEO, AEO and practical AI help for Bryan–College Station businesses. Simple one-time prices and a free 20-minute checkup.",
   alternates: {
     canonical: "https://www.raintreems.com",
   },
   openGraph: {
-    title: "Get Found on Google | Raintree Marketing Services",
+    title: "Websites and AI Help | Raintree Marketing Services",
     description:
-      "Digital visibility and AI consulting for Texas small businesses. Start with a $500 assessment — delivered in 48 hours.",
+      "Websites, search and AI help for local businesses, in plain English. Free 20-minute checkup.",
     url: "https://www.raintreems.com",
     type: "website",
     siteName: "Raintree Marketing Services",

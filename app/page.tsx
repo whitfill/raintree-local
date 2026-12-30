@@ -6,10 +6,10 @@ export default function HomePage() {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         name: "Raintree Marketing Services",
-        description: "Digital marketing, AI consulting, and POS software for small businesses in Texas.",
+        description: "Websites, SEO, AEO and AI help for small businesses in Bryan–College Station.",
         url: "https://www.raintreems.com",
         email: "mark@raintreems.com",
-        areaServed: { "@type": "State", name: "Texas" },
+        areaServed: { "@type": "City", name: "Bryan–College Station" },
         founder: { "@type": "Person", name: "Mark Whitfill" },
       }) }} />
 
@@ -21,8 +21,7 @@ export default function HomePage() {
             <span className="hidden sm:inline text-charcoal-light text-sm font-normal tracking-wide">Marketing Services</span>
           </a>
           <div className="hidden md:flex items-center gap-1 text-sm">
-            <a href="#pos"       className="px-3 py-1.5 rounded-lg text-charcoal-light hover:text-forest hover:bg-forest/5 transition-colors font-medium">POS</a>
-            <a href="#marketing" className="px-3 py-1.5 rounded-lg text-charcoal-light hover:text-forest hover:bg-forest/5 transition-colors font-medium">Marketing</a>
+            <a href="#services"  className="px-3 py-1.5 rounded-lg text-charcoal-light hover:text-forest hover:bg-forest/5 transition-colors font-medium">Services</a>
             <a href="#pricing"   className="px-3 py-1.5 rounded-lg text-charcoal-light hover:text-forest hover:bg-forest/5 transition-colors font-medium">Pricing</a>
             <a href="/blog"      className="px-3 py-1.5 rounded-lg text-charcoal-light hover:text-forest hover:bg-forest/5 transition-colors font-medium">Blog</a>
             <a href="#about"     className="px-3 py-1.5 rounded-lg text-charcoal-light hover:text-forest hover:bg-forest/5 transition-colors font-medium">About</a>
@@ -33,303 +32,55 @@ export default function HomePage() {
 
       {/* ── Hero ─────────────────────────────────────────────────────────── */}
       <section className="relative bg-forest-dark text-white pt-36 pb-24 overflow-hidden">
-        {/* Subtle radial texture */}
         <div className="absolute inset-0 opacity-20" style={{
           backgroundImage: "radial-gradient(ellipse at 15% 60%, #5BBCC4 0%, transparent 45%), radial-gradient(ellipse at 85% 30%, #82B840 0%, transparent 45%)"
         }} />
-        <div className="relative max-w-5xl mx-auto px-6 text-center">
+        <div className="relative max-w-4xl mx-auto px-6 text-center">
           <span className="inline-block text-rain text-xs font-bold uppercase tracking-[0.25em] mb-5">
-            Growing from one system
+            Bryan–College Station
           </span>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-            Two products.<br />One company built for small business.
+          <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
+            Websites and AI help for local businesses, in plain English.
           </h1>
-          <p className="text-lg md:text-xl text-white/70 max-w-2xl mx-auto mb-12">
-            Raintree builds the tools and does the work that helps independent businesses get found online and run smoother every day.
+          <p className="text-lg md:text-xl text-white/70 max-w-2xl mx-auto mb-10">
+            Get a website that works, show up when people ask Google or ChatGPT, and hand your most repetitive task to AI. Simple prices, no jargon.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="#pos" className="inline-flex items-center justify-center gap-2 bg-rain text-forest-dark px-7 py-4 rounded-xl font-bold text-base hover:bg-rain-light transition-colors shadow-lg">
-              <span>🏪</span> Raintree POS
-            </a>
-            <a href="#marketing" className="inline-flex items-center justify-center gap-2 bg-white/10 border border-white/25 text-white px-7 py-4 rounded-xl font-bold text-base hover:bg-white/20 transition-colors">
-              <span>📍</span> Marketing Services
-            </a>
-          </div>
+          <a href="#contact" className="inline-flex justify-center bg-rain text-forest-dark px-7 py-4 rounded-xl font-bold hover:bg-rain-light transition-colors shadow-lg">
+            Get a free 20-minute checkup
+          </a>
         </div>
       </section>
 
-      {/* ── Two Products ─────────────────────────────────────────────────── */}
-      <section className="py-20 bg-off-white">
+      {/* ── Services ─────────────────────────────────────────────────────── */}
+      <section id="services" className="py-24 bg-off-white">
         <div className="max-w-5xl mx-auto px-6">
-          <div className="grid md:grid-cols-2 gap-6">
-
-            {/* POS Card */}
-            <a href="#pos" className="group block bg-white rounded-2xl p-8 border-2 border-forest/10 hover:border-rain hover:shadow-lg transition-all">
-              <div className="w-12 h-12 rounded-xl bg-rain/15 flex items-center justify-center text-2xl mb-5">🏪</div>
-              <h2 className="text-xl font-bold text-charcoal mb-2 group-hover:text-forest transition-colors">Raintree POS</h2>
-              <p className="text-charcoal-light leading-relaxed mb-4">
-                Point-of-sale software built for consignment stores and antique malls. Track vendors, run checkout, accept card or cash, and see every payout — from $49/month. No setup fee.
-              </p>
-              <span className="text-rain font-semibold text-sm">See plans &rarr;</span>
-            </a>
-
-            {/* Marketing Card */}
-            <a href="#marketing" className="group block bg-white rounded-2xl p-8 border-2 border-forest/10 hover:border-leaf hover:shadow-lg transition-all">
-              <div className="w-12 h-12 rounded-xl bg-leaf/15 flex items-center justify-center text-2xl mb-5">📍</div>
-              <h2 className="text-xl font-bold text-charcoal mb-2 group-hover:text-forest transition-colors">Marketing Services</h2>
-              <p className="text-charcoal-light leading-relaxed mb-4">
-                Google Business Profile, local SEO, Pinterest, and AI automation — for Texas small businesses that deserve better than a big agency. Starts with a $500 assessment.
-              </p>
-              <span className="text-leaf font-semibold text-sm">See services &rarr;</span>
-            </a>
-
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-charcoal">What I do</h2>
+            <p className="text-charcoal-light mt-3 text-lg">Pick one. Start small.</p>
           </div>
-        </div>
-      </section>
-
-      {/* ═══════════════════════════════════════════════════════════════════
-          RAINTREE POS
-      ═══════════════════════════════════════════════════════════════════ */}
-      <section id="pos" className="py-24 bg-white">
-        <div className="max-w-5xl mx-auto px-6">
-
-          {/* Header */}
-          <div className="text-center mb-16">
-            <span className="text-rain text-xs font-bold uppercase tracking-[0.25em]">Product 1</span>
-            <h2 className="text-3xl md:text-4xl font-bold text-charcoal mt-3">Raintree POS</h2>
-            <p className="text-charcoal-light mt-4 max-w-2xl mx-auto text-lg">
-              Built specifically for consignment stores and antique malls. Track every vendor, run fast checkout, accept Square card payments, and know exactly what every vendor is owed — automatically.
-            </p>
-          </div>
-
-          {/* Features grid */}
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-20">
+          <div id="pricing" className="grid md:grid-cols-3 gap-5">
             {[
-              { icon: "🛒", title: "Fast Checkout", body: "Enter booth number, add items, charge card or cash. A full sale in under 30 seconds." },
-              { icon: "🏪", title: "Vendor Management", body: "Each booth has its own commission rate, rent amount, and running balance. All tracked automatically." },
-              { icon: "💳", title: "Square Terminal", body: "Takes cards via Square Terminal — the same hardware your vendors already trust. No extra card readers." },
-              { icon: "💵", title: "Cash with Change", body: "Enter cash tendered and see change due instantly. Every cash sale is logged and attributed." },
-              { icon: "📊", title: "Vendor Balances", body: "Every sale updates vendor balances in real time. Know exactly what you owe every vendor at month end." },
-              { icon: "📥", title: "Export & Reports", body: "Export transaction history and vendor payouts to CSV for your bookkeeping or QuickBooks." },
-              { icon: "🔒", title: "Clerk PIN Login", body: "Clerks clock in with a PIN — no sharing owner passwords. Shifts are tracked separately." },
-              { icon: "📶", title: "Works Offline", body: "Sales queue locally when the internet drops. Everything syncs when you're back online." },
-              { icon: "🏗️", title: "No Setup Fee", body: "Onboarded in an afternoon. Month-to-month — no contracts, no cancellation fees." },
-            ].map((f) => (
-              <div key={f.title} className="bg-off-white rounded-xl p-6 border border-forest/8">
-                <div className="text-2xl mb-3">{f.icon}</div>
-                <h3 className="font-bold text-charcoal mb-1.5">{f.title}</h3>
-                <p className="text-charcoal-light text-sm leading-relaxed">{f.body}</p>
+              { title: "A website that works", price: "$495", body: "A clean, fast site that looks right on a phone and tells people what you do.", items: ["Up to 5 pages", "Contact and map details", "Set up so Google can find it"] },
+              { title: "Get found", price: "$295", body: "Show up when people ask Google or ChatGPT for a business like yours.", items: ["Google Business Profile tune-up", "SEO basics for your site", "AEO: answers AI tools can read"] },
+              { title: "Put AI to work", price: "$295", body: "Pick the task that eats your week and I set up AI to help with it.", items: ["One task, such as inquiries or follow-ups", "Uses tools you can afford", "A short how-to for your team"] },
+            ].map((s) => (
+              <div key={s.title} className="bg-white rounded-2xl p-7 border border-forest/10 flex flex-col">
+                <h3 className="text-xl font-bold text-charcoal">{s.title}</h3>
+                <p className="text-3xl font-bold text-forest mt-3">{s.price}<span className="text-sm font-normal text-charcoal-light"> one time</span></p>
+                <p className="text-charcoal-light mt-3 mb-4 leading-relaxed">{s.body}</p>
+                <ul className="space-y-2 text-sm text-charcoal-light mb-6">
+                  {s.items.map((i) => <li key={i} className="flex gap-2"><span className="text-leaf">✓</span>{i}</li>)}
+                </ul>
+                <a href="#contact" className="mt-auto block text-center border-2 border-forest text-forest py-2.5 rounded-xl font-bold text-sm hover:bg-forest hover:text-white transition-colors">Ask about this</a>
               </div>
             ))}
           </div>
-
-          {/* POS Pricing */}
-          <div id="pricing-pos" className="text-center mb-10">
-            <span className="text-rain text-xs font-bold uppercase tracking-[0.25em]">Pricing</span>
-            <h3 className="text-2xl md:text-3xl font-bold text-charcoal mt-3">Simple, flat monthly pricing.</h3>
-            <p className="text-charcoal-light mt-2">No setup fee. No per-transaction cut. Cancel any time.</p>
-          </div>
-          <div className="grid md:grid-cols-3 gap-5 mb-6">
-
-            {/* Starter */}
-            <div className="bg-white rounded-2xl p-7 border-2 border-forest/15 hover:border-rain transition-colors">
-              <p className="text-rain text-xs font-bold uppercase tracking-wider mb-3">Starter</p>
-              <p className="text-4xl font-bold text-charcoal mb-0.5">$49<span className="text-base font-normal text-charcoal-light">/mo</span></p>
-              <p className="text-sm text-charcoal-light mb-6">Up to 35 vendors</p>
-              <ul className="space-y-2.5 text-sm text-charcoal-light mb-8">
-                {[
-                  "Up to 35 vendor booths",
-                  "Unlimited transactions",
-                  "Square Terminal + cash checkout",
-                  "Vendor balance tracking",
-                  "CSV export",
-                  "Email support",
-                ].map(i => (
-                  <li key={i} className="flex items-start gap-2">
-                    <span className="text-rain mt-0.5 font-bold">✓</span>{i}
-                  </li>
-                ))}
-              </ul>
-              <a href="#contact" className="block text-center border-2 border-rain text-rain py-3 rounded-xl font-bold hover:bg-rain hover:text-white transition-colors text-sm">
-                Get Started
-              </a>
-            </div>
-
-            {/* Growth — highlighted */}
-            <div className="bg-forest-dark text-white rounded-2xl p-7 border-2 border-forest-dark shadow-xl relative">
-              <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-rain text-forest-dark text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full whitespace-nowrap">Most Popular</span>
-              <p className="text-rain text-xs font-bold uppercase tracking-wider mb-3 mt-2">Growth</p>
-              <p className="text-4xl font-bold mb-0.5">$89<span className="text-base font-normal text-white/60">/mo</span></p>
-              <p className="text-sm text-white/60 mb-6">Up to 75 vendors</p>
-              <ul className="space-y-2.5 text-sm text-white/80 mb-8">
-                {[
-                  "Up to 75 vendor booths",
-                  "Unlimited transactions",
-                  "Square Terminal + cash checkout",
-                  "Vendor balance tracking",
-                  "Clerk PIN logins",
-                  "CSV export + reports",
-                  "Priority support",
-                ].map(i => (
-                  <li key={i} className="flex items-start gap-2">
-                    <span className="text-rain mt-0.5 font-bold">✓</span>{i}
-                  </li>
-                ))}
-              </ul>
-              <a href="#contact" className="block text-center bg-rain text-forest-dark py-3 rounded-xl font-bold hover:bg-rain-light transition-colors text-sm">
-                Get Started
-              </a>
-            </div>
-
-            {/* Unlimited */}
-            <div className="bg-white rounded-2xl p-7 border-2 border-forest/15 hover:border-leaf transition-colors">
-              <p className="text-leaf text-xs font-bold uppercase tracking-wider mb-3">Unlimited</p>
-              <p className="text-4xl font-bold text-charcoal mb-0.5">$139<span className="text-base font-normal text-charcoal-light">/mo</span></p>
-              <p className="text-sm text-charcoal-light mb-6">Unlimited vendors</p>
-              <ul className="space-y-2.5 text-sm text-charcoal-light mb-8">
-                {[
-                  "Unlimited vendor booths",
-                  "Unlimited transactions",
-                  "Square Terminal + cash checkout",
-                  "Vendor balance tracking",
-                  "Clerk PIN logins",
-                  "Full reporting suite",
-                  "Show mode (antique fairs)",
-                  "Priority phone + email support",
-                ].map(i => (
-                  <li key={i} className="flex items-start gap-2">
-                    <span className="text-leaf mt-0.5 font-bold">✓</span>{i}
-                  </li>
-                ))}
-              </ul>
-              <a href="#contact" className="block text-center border-2 border-leaf text-leaf py-3 rounded-xl font-bold hover:bg-leaf hover:text-white transition-colors text-sm">
-                Get Started
-              </a>
-            </div>
-
-          </div>
-          <p className="text-center text-sm text-charcoal-light">No setup fee. No long-term contract. Works with your existing Square hardware.</p>
-        </div>
-      </section>
-
-      {/* ═══════════════════════════════════════════════════════════════════
-          MARKETING SERVICES
-      ═══════════════════════════════════════════════════════════════════ */}
-      <section id="marketing" className="py-24 bg-off-white">
-        <div className="max-w-5xl mx-auto px-6">
-
-          <div className="text-center mb-16">
-            <span className="text-leaf text-xs font-bold uppercase tracking-[0.25em]">Product 2</span>
-            <h2 className="text-3xl md:text-4xl font-bold text-charcoal mt-3">Marketing Services</h2>
-            <p className="text-charcoal-light mt-4 max-w-2xl mx-auto text-lg">
-              Get found on Google. Automate the work you repeat every week. Both start with a $500 assessment so you know exactly where your gaps are before spending a dollar more.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-8 mb-16">
-
-            {/* Visibility */}
-            <div className="bg-white rounded-2xl p-8 border border-forest/10">
-              <span className="inline-block bg-leaf/10 text-leaf text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-5">Assessment #1</span>
-              <h3 className="text-xl font-bold text-charcoal mb-3">Digital Visibility Assessment</h3>
-              <p className="text-charcoal-light leading-relaxed mb-5">
-                A complete audit of your Google Business Profile, website, Instagram, Pinterest, and Facebook — scored across 5 dimensions with a 30-day action plan.
-              </p>
-              <ul className="space-y-2 text-sm text-charcoal-light mb-6">
-                {[
-                  "Google Business Profile audit & score",
-                  "Website effectiveness review",
-                  "Instagram, Pinterest & Facebook assessment",
-                  "5 specific quick wins (30-day action plan)",
-                  "Financial impact estimate",
-                  "30-minute walkthrough call",
-                ].map(i => (
-                  <li key={i} className="flex items-start gap-2"><span className="text-leaf mt-0.5">✓</span>{i}</li>
-                ))}
-              </ul>
-              <div className="flex items-end justify-between pt-5 border-t border-forest/8">
-                <div>
-                  <p className="text-3xl font-bold text-charcoal">$500</p>
-                  <p className="text-xs text-charcoal-light">Delivered in 48 hours. Credited toward full engagement.</p>
-                </div>
-                <a href="#contact" className="bg-leaf text-white px-5 py-2.5 rounded-xl font-bold text-sm hover:bg-gold-dark transition-colors">
-                  Request &rarr;
-                </a>
-              </div>
-            </div>
-
-            {/* AI */}
-            <div className="bg-white rounded-2xl p-8 border border-forest/10">
-              <span className="inline-block bg-rain/15 text-rain text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-5">Assessment #2</span>
-              <h3 className="text-xl font-bold text-charcoal mb-3">AI Readiness Assessment</h3>
-              <p className="text-charcoal-light leading-relaxed mb-5">
-                A 45-minute Zoom call about how your business actually runs — followed by a specific report identifying where AI and automation give you your time back.
-              </p>
-              <ul className="space-y-2 text-sm text-charcoal-light mb-6">
-                {[
-                  "45-minute Zoom discovery call",
-                  "Workflow & tool stack analysis",
-                  "Effort vs. impact opportunity matrix",
-                  "Specific AI tool recommendations",
-                  "4-day quick win implementation plan",
-                  "30-minute walkthrough call",
-                ].map(i => (
-                  <li key={i} className="flex items-start gap-2"><span className="text-rain mt-0.5">✓</span>{i}</li>
-                ))}
-              </ul>
-              <div className="flex items-end justify-between pt-5 border-t border-forest/8">
-                <div>
-                  <p className="text-3xl font-bold text-charcoal">$500</p>
-                  <p className="text-xs text-charcoal-light">Delivered in 48 hours. Credited toward full engagement.</p>
-                </div>
-                <a href="#contact" className="bg-rain text-white px-5 py-2.5 rounded-xl font-bold text-sm hover:bg-forest transition-colors">
-                  Request &rarr;
-                </a>
-              </div>
-            </div>
-
-          </div>
-
-          {/* Full pricing row */}
-          <div id="pricing" className="grid md:grid-cols-3 gap-5">
-
-            <div className="bg-white rounded-2xl p-6 border border-forest/10">
-              <p className="text-xs font-bold uppercase tracking-wider text-charcoal-light mb-2">Option 1</p>
-              <h4 className="font-bold text-charcoal">Digital Visibility Assessment</h4>
-              <p className="text-2xl font-bold text-leaf mt-2 mb-4">$500</p>
-              <a href="#contact" className="block text-center border-2 border-leaf text-leaf py-2.5 rounded-xl font-bold text-sm hover:bg-leaf hover:text-white transition-colors">Get Started</a>
-            </div>
-
-            <div className="bg-white rounded-2xl p-6 border border-forest/10">
-              <p className="text-xs font-bold uppercase tracking-wider text-charcoal-light mb-2">Option 2</p>
-              <h4 className="font-bold text-charcoal">AI Readiness Assessment</h4>
-              <p className="text-2xl font-bold text-rain mt-2 mb-4">$500</p>
-              <a href="#contact" className="block text-center border-2 border-rain text-rain py-2.5 rounded-xl font-bold text-sm hover:bg-rain hover:text-white transition-colors">Get Started</a>
-            </div>
-
-            <div className="bg-forest-dark text-white rounded-2xl p-6 relative">
-              <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-leaf text-white text-xs font-bold uppercase tracking-wider px-4 py-1 rounded-full whitespace-nowrap">Best Value</span>
-              <p className="text-xs font-bold uppercase tracking-wider text-white/50 mb-2 mt-1">Option 3</p>
-              <h4 className="font-bold">Full Business Audit</h4>
-              <p className="text-sm text-white/60 mt-0.5 mb-1">Both assessments bundled</p>
-              <p className="text-2xl font-bold text-leaf mt-2 mb-4">$750 <span className="text-sm font-normal text-white/50">save $250</span></p>
-              <a href="#contact" className="block text-center bg-leaf text-white py-2.5 rounded-xl font-bold text-sm hover:bg-gold-dark transition-colors">Get the Full Audit</a>
-            </div>
-
-          </div>
-
-          <div className="mt-5 bg-white rounded-2xl p-6 border border-forest/10">
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-              <div>
-                <p className="font-bold text-charcoal">90-Day Growth Package — $3,500</p>
-                <p className="text-sm text-charcoal-light mt-0.5">Full implementation: GBP optimization, local SEO content, review system, Pinterest, monthly reporting. Assessment credited if you sign within 30 days.</p>
-              </div>
-              <a href="#contact" className="flex-shrink-0 border-2 border-forest text-forest px-5 py-2.5 rounded-xl font-bold text-sm hover:bg-forest hover:text-white transition-colors">
-                Request Proposal &rarr;
-              </a>
-            </div>
-          </div>
-
+          <p className="text-center text-charcoal mt-8">
+            <strong>Optional care plan, $49 a month:</strong> small changes and a monthly check. Cancel any time.
+          </p>
+          <p className="text-center text-sm text-charcoal-light mt-3">
+            Run an antique mall or sell at shows? See <a href="https://4raintree.com" className="text-forest underline">Raintree POS at 4raintree.com</a>.
+          </p>
         </div>
       </section>
 
@@ -338,28 +89,25 @@ export default function HomePage() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-center mb-12">
             <span className="text-charcoal-light text-xs font-bold uppercase tracking-[0.25em]">Who We Work With</span>
-            <h2 className="text-2xl md:text-3xl font-bold text-charcoal mt-3">Built for Texas independent businesses.</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-charcoal mt-3">Built for Bryan–College Station businesses.</h2>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              { icon: "🏺", label: "Consignment & Antique Stores",    tag: "POS + Marketing" },
-              { icon: "🔧", label: "Home Services (HVAC, Plumbing)",   tag: "Marketing" },
-              { icon: "🏡", label: "Boutique Lodging & B&Bs",          tag: "Marketing" },
-              { icon: "💎", label: "Jewelry & Specialty Retail",        tag: "POS + Marketing" },
-              { icon: "🎨", label: "Art Galleries & Creative Studios",  tag: "POS + Marketing" },
-              { icon: "🛋️", label: "Home Décor & Gift Shops",           tag: "POS + Marketing" },
-              { icon: "🍽️", label: "Restaurants & Food Businesses",     tag: "Marketing" },
-              { icon: "🏠", label: "Real Estate Professionals",         tag: "Marketing" },
-              { icon: "⚖️", label: "Professional Services Firms",       tag: "Marketing" },
+              { icon: "🏺", label: "Consignment & Antique Stores" },
+              { icon: "🔧", label: "Home Services (HVAC, Plumbing)" },
+              { icon: "🏡", label: "Boutique Lodging & B&Bs" },
+              { icon: "💎", label: "Jewelry & Specialty Retail" },
+              { icon: "🎨", label: "Art Galleries & Creative Studios" },
+              { icon: "🛋️", label: "Home Décor & Gift Shops" },
+              { icon: "🍽️", label: "Restaurants & Food Businesses" },
+              { icon: "🏠", label: "Real Estate Professionals" },
+              { icon: "⚖️", label: "Professional Services Firms" },
             ].map((item) => (
               <div key={item.label} className="flex items-center justify-between bg-off-white border border-forest/8 rounded-xl px-5 py-4 hover:border-forest/25 transition-colors">
                 <div className="flex items-center gap-3">
                   <span className="text-xl">{item.icon}</span>
                   <span className="font-medium text-charcoal text-sm">{item.label}</span>
                 </div>
-                <span className={`text-xs font-semibold px-2 py-0.5 rounded-full whitespace-nowrap ${item.tag === 'POS + Marketing' ? 'bg-rain/15 text-rain' : 'bg-leaf/15 text-forest-light'}`}>
-                  {item.tag}
-                </span>
               </div>
             ))}
           </div>
@@ -375,8 +123,7 @@ export default function HomePage() {
           </div>
           <div className="text-white/75 text-lg leading-relaxed space-y-4">
             <p>I spent a decade running Round Top Wifi — the wireless internet infrastructure for the show grounds. That means I know this community from the inside: the vendors, the venues, the show rhythm, what these businesses actually need. I&apos;m not a marketing agency that found Round Top in a Google search.</p>
-            <p>Raintree POS came directly from that experience. Consignment store owners need software that understands booth numbers, commission splits, and monthly vendor payouts — not generic retail POS built for a different world. We built it from scratch for this specific problem.</p>
-            <p>Raintree Marketing Services applies enterprise-level digital strategy — the kind I learned managing corporate accounts at Nortel Networks — to the businesses that deserve it but have never been able to access it at a price that made sense.</p>
+            <p>I live in Bryan. Websites, search and AI confuse a lot of business owners, and clearing that up is what I enjoy. Raintree Marketing Services does that work at a price a local business can say yes to.</p>
           </div>
           <p className="text-sm text-white/40 mt-8 pt-6 border-t border-white/10">
             <strong className="text-white/60">Mark Whitfill</strong> &nbsp;·&nbsp; Founder, Raintree Marketing Services &nbsp;·&nbsp; Central Texas &nbsp;·&nbsp; mark@raintreems.com
@@ -420,12 +167,11 @@ export default function HomePage() {
           <h2 className="text-2xl font-bold text-charcoal mb-8 text-center">Common Questions</h2>
           <div className="space-y-3">
             {[
-              { q: "What hardware does Raintree POS require?", a: "A Square Terminal for card payments — that's it. The POS runs in any modern browser (laptop, tablet, iPad). No special printer required for card sales; Square Terminal prints those receipts built-in." },
-              { q: "Can I use Raintree POS without a Square account?", a: "You'll need a Square account for card payments, but the POS works for cash-only sales without one. Square accounts are free to open — you only pay the card processing fee when you run a card sale." },
-              { q: "How does vendor balance tracking work?", a: "Every time you sell an item tagged to a booth, the system automatically calculates commission, deducts it, and credits the vendor's running balance. At month end you know exactly what each vendor is owed without touching a spreadsheet." },
-              { q: "Which marketing assessment should I start with?", a: "If new customers can't find you online — start with the Digital Visibility Assessment. If you're buried in manual repetitive work — start with AI Readiness. Not sure? Email me and I'll help you decide." },
-              { q: "Is the assessment fee credited toward anything?", a: "Yes. The $500 assessment fee comes off the full engagement price if you sign within 30 days." },
-              { q: "Do I need to be in Round Top to work with you?", a: "No. We work with any Texas small business. Round Top is our home base, not our limit." },
+              { q: "What happens in the free checkup?", a: "We spend 20 minutes looking at how your business shows up on Google and in AI answers, and I tell you the first thing I would fix. No obligation." },
+              { q: "What is AEO?", a: "Answer engine optimization. It means setting up your information so tools like ChatGPT and Google's AI answers can understand your business and mention it." },
+              { q: "Do I have to sign up for a monthly plan?", a: "No. Every service is a one-time price. The $49 care plan is optional and you can cancel any time." },
+              { q: "What if my project is bigger than these?", a: "I will give you a fixed price in writing before any work starts." },
+              { q: "Do you only work in Bryan and College Station?", a: "That is home, and where I focus. I am glad to talk with businesses elsewhere in Central Texas." },
             ].map((faq) => (
               <details key={faq.q} className="border border-forest/10 rounded-xl bg-off-white group">
                 <summary className="px-6 py-4 font-semibold text-charcoal cursor-pointer hover:text-forest transition-colors list-none flex items-center justify-between">
@@ -445,11 +191,11 @@ export default function HomePage() {
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div>
               <span className="text-rain text-xs font-bold uppercase tracking-[0.25em]">Get Started</span>
-              <h2 className="text-3xl font-bold mt-3 mb-4">Tell us what you need.</h2>
-              <p className="text-white/70 leading-relaxed mb-6">Whether it&apos;s Raintree POS for your store or a marketing assessment — fill out the form and we&apos;ll get back to you within one business day.</p>
+              <h2 className="text-3xl font-bold mt-3 mb-4">Tell me what you need.</h2>
+              <p className="text-white/70 leading-relaxed mb-6">Tell me about your business and what is bugging you. I&apos;ll get back to you within one business day.</p>
               <div className="space-y-3 text-sm text-white/60">
                 <p>📧 mark@raintreems.com</p>
-                <p>📍 Central Texas &nbsp;·&nbsp; Serving Texas statewide</p>
+                <p>📍 Bryan, TX &nbsp;·&nbsp; Serving the Brazos Valley</p>
               </div>
             </div>
             <form
@@ -476,14 +222,12 @@ export default function HomePage() {
                 <label className="block text-xs text-white/50 mb-1.5">I&apos;m interested in…</label>
                 <select name="interest" required className="w-full bg-white/10 border border-white/15 rounded-lg px-3 py-2.5 text-sm text-white focus:outline-none focus:border-rain">
                   <option value="" className="text-charcoal">Select…</option>
-                  <option value="Raintree POS - Starter ($49/mo)" className="text-charcoal">Raintree POS — Starter ($49/mo, up to 35 vendors)</option>
-                  <option value="Raintree POS - Growth ($89/mo)" className="text-charcoal">Raintree POS — Growth ($89/mo, up to 75 vendors)</option>
-                  <option value="Raintree POS - Unlimited ($139/mo)" className="text-charcoal">Raintree POS — Unlimited ($139/mo)</option>
-                  <option value="Digital Visibility Assessment ($500)" className="text-charcoal">Digital Visibility Assessment — $500</option>
-                  <option value="AI Readiness Assessment ($500)" className="text-charcoal">AI Readiness Assessment — $500</option>
-                  <option value="Full Business Audit ($750)" className="text-charcoal">Full Business Audit — $750</option>
-                  <option value="Not sure" className="text-charcoal">Not sure — help me decide</option>
-                </select>
+                  <option value="Free 20-minute checkup" className="text-charcoal">Free 20-minute checkup</option>
+                  <option value="Website ($495)" className="text-charcoal">Website ($495)</option>
+                  <option value="Get found ($295)" className="text-charcoal">Get found ($295)</option>
+                  <option value="Put AI to work ($295)" className="text-charcoal">Put AI to work ($295)</option>
+                  <option value="Not sure" className="text-charcoal">Not sure</option>
+                  </select>
               </div>
               <div className="grid grid-cols-2 gap-3">
                 <div>
@@ -511,9 +255,9 @@ export default function HomePage() {
       {/* ── Service Areas ────────────────────────────────────────────────── */}
       <section className="py-14 bg-off-white">
         <div className="max-w-4xl mx-auto px-6 text-center">
-          <p className="text-charcoal-light text-sm mb-4">We serve businesses across Central Texas — Round Top, Brenham, Bryan–College Station, Bastrop, Fredericksburg, and beyond.</p>
+          <p className="text-charcoal-light text-sm mb-4">Based in Bryan–College Station. Also serving nearby Central Texas towns.</p>
           <div className="flex flex-wrap justify-center gap-2">
-            {["Round Top", "Bryan–College Station", "Brenham", "Bastrop", "Fredericksburg"].map((loc) => (
+            {["Bryan–College Station", "Round Top", "Brenham", "Bastrop", "Fredericksburg"].map((loc) => (
               <a key={loc} href={`/locations/${loc.toLowerCase().replace(/[–\s]+/g, '-')}`}
                 className="px-4 py-1.5 border border-forest/15 rounded-full text-xs text-charcoal-mid hover:border-forest hover:text-forest hover:bg-white transition-all">
                 {loc}
@@ -531,7 +275,7 @@ export default function HomePage() {
             <span className="text-white/25">·</span>
             <span>Marketing Services</span>
             <span className="text-white/25">·</span>
-            <span>Raintree POS</span>
+            <a href="https://4raintree.com" className="hover:text-rain">Raintree POS</a>
           </div>
           <div className="flex items-center gap-6">
             <a href="/blog" className="hover:text-white/60 transition-colors">Blog</a>

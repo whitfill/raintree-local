@@ -87,4 +87,4 @@ Some communication should not be automated:
 
 ---
 
-If you want to know which parts of your specific communication workflow are best suited for AI, that's exactly what an [AI Readiness Assessment](//#contact) maps out — a specific analysis of where your time goes and which tools would address the highest-impact tasks first.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

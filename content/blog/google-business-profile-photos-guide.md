@@ -97,4 +97,4 @@ That's 20 minutes and it immediately improves your listing. Do this once, and ad
 
 ---
 
-Photos are one of the five areas we score in a [Digital Visibility Assessment](//#contact). We tell you exactly what's missing from your GBP, what your photos look like compared to your top local competitors, and what to add first to move the needle.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

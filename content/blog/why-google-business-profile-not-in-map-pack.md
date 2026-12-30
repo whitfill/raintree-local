@@ -65,4 +65,4 @@ None of this costs money. It costs time — maybe 3-4 hours upfront and 30 minut
 
 ---
 
-If you want an expert audit of exactly where your GBP stands and a specific prioritized action plan, a [Digital Visibility Assessment](//#contact) covers all of this and more — scored, specific, and delivered in 48 hours.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

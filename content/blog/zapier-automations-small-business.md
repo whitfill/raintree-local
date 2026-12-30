@@ -5,7 +5,7 @@ date: "2026-04-07"
 category: "AI & Automation"
 ---
 
-Zapier is the tool that shows up most often in our AI Readiness Assessments as the highest-impact, lowest-cost automation for small businesses. It connects over 7,000 apps and automates the data handoffs between them — the copy-paste work, the manual data entry, the "I have to remember to do this" tasks.
+Zapier is the tool that shows up most often in our AI work as the highest-impact, lowest-cost automation for small businesses. It connects over 7,000 apps and automates the data handoffs between them — the copy-paste work, the manual data entry, the "I have to remember to do this" tasks.
 
 If you've never used it, the concept is simple: when something happens in App A (a "trigger"), Zapier automatically does something in App B (an "action"). You define the rule once. It runs every time, without you.
 
@@ -110,4 +110,4 @@ The most efficient path:
 2. Go to zapier.com and search for the two apps you're connecting — there's almost always a template
 3. Test it on a few live examples before relying on it fully
 
-If you're not sure which automations would save your specific business the most time, that's exactly what an [AI Readiness Assessment](//#contact) identifies — a specific inventory of where your time is going and which tools address the highest-impact losses first.
+If you'd like a second set of eyes, I offer a [free 20-minute checkup](/#contact).

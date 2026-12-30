@@ -100,7 +100,7 @@ export default async function LocationPage({
               See How It Works
             </a>
           </div>
-          <p className="text-sm text-white/40 mt-5">No obligation. Simple one-time prices.</p>
+          <p className="text-sm text-white/40 mt-5">No obligation. Simple, low prices.</p>
         </div>
       </section>
 
@@ -154,7 +154,7 @@ export default async function LocationPage({
         <div className="max-w-3xl mx-auto px-6 text-center">
           <h2 className="text-3xl font-bold text-charcoal mb-5">Simple prices</h2>
           <p className="text-lg text-charcoal-light leading-relaxed">
-            Website $495. Get found on Google and AI search $295. Put AI to work $295. Optional care plan $49 a month.
+            Website $195 to start, then $49 a month for hosting and maintenance. Get found on Google and AI search $295. Put AI to work $295.
           </p>
         </div>
       </section>

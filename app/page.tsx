@@ -60,13 +60,13 @@ export default function HomePage() {
           </div>
           <div id="pricing" className="grid md:grid-cols-3 gap-5">
             {[
-              { title: "A website that works", price: "$495", body: "A clean, fast site that looks right on a phone and tells people what you do.", items: ["Up to 5 pages", "Contact and map details", "Set up so Google can find it"] },
+              { title: "A website that works", price: "$195", term: " to start, then $49/month", body: "A clean, fast site that looks right on a phone and tells people what you do.", items: ["Up to 5 pages", "Contact and map details", "Set up so Google can find it"] },
               { title: "Get found", price: "$295", body: "Show up when people ask Google or ChatGPT for a business like yours.", items: ["Google Business Profile tune-up", "SEO basics for your site", "AEO: answers AI tools can read"] },
               { title: "Put AI to work", price: "$295", body: "Pick the task that eats your week and I set up AI to help with it.", items: ["One task, such as inquiries or follow-ups", "Uses tools you can afford", "A short how-to for your team"] },
             ].map((s) => (
               <div key={s.title} className="bg-white rounded-2xl p-7 border border-forest/10 flex flex-col">
                 <h3 className="text-xl font-bold text-charcoal">{s.title}</h3>
-                <p className="text-3xl font-bold text-forest mt-3">{s.price}<span className="text-sm font-normal text-charcoal-light"> one time</span></p>
+                <p className="text-3xl font-bold text-forest mt-3">{s.price}<span className="text-sm font-normal text-charcoal-light">{s.term ?? " one time"}</span></p>
                 <p className="text-charcoal-light mt-3 mb-4 leading-relaxed">{s.body}</p>
                 <ul className="space-y-2 text-sm text-charcoal-light mb-6">
                   {s.items.map((i) => <li key={i} className="flex gap-2"><span className="text-leaf">✓</span>{i}</li>)}
@@ -76,7 +76,7 @@ export default function HomePage() {
             ))}
           </div>
           <p className="text-center text-charcoal mt-8">
-            <strong>Optional care plan, $49 a month:</strong> small changes and a monthly check. Cancel any time.
+            <strong>Website hosting and maintenance, $49 a month:</strong> hosting, security updates and up to 30 minutes of small changes. Month to month. You own your domain and content.
           </p>
           <p className="text-center text-sm text-charcoal-light mt-3">
             Run an antique mall or sell at shows? See <a href="https://4raintree.com" className="text-forest underline">Raintree POS at 4raintree.com</a>.
@@ -169,7 +169,7 @@ export default function HomePage() {
             {[
               { q: "What happens in the free checkup?", a: "We spend 20 minutes looking at how your business shows up on Google and in AI answers, and I tell you the first thing I would fix. No obligation." },
               { q: "What is AEO?", a: "Answer engine optimization. It means setting up your information so tools like ChatGPT and Google's AI answers can understand your business and mention it." },
-              { q: "Do I have to sign up for a monthly plan?", a: "No. Every service is a one-time price. The $49 care plan is optional and you can cancel any time." },
+              { q: "Do I have to sign up for a monthly plan?", a: "Only for a website: $195 to start, then $49 a month for hosting and maintenance, month to month. Get found and Put AI to work are one-time prices." },
               { q: "What if my project is bigger than these?", a: "I will give you a fixed price in writing before any work starts." },
               { q: "Do you only work in Bryan and College Station?", a: "That is home, and where I focus. I am glad to talk with businesses elsewhere in Central Texas." },
             ].map((faq) => (
@@ -223,7 +223,7 @@ export default function HomePage() {
                 <select name="interest" required className="w-full bg-white/10 border border-white/15 rounded-lg px-3 py-2.5 text-sm text-white focus:outline-none focus:border-rain">
                   <option value="" className="text-charcoal">Select…</option>
                   <option value="Free 20-minute checkup" className="text-charcoal">Free 20-minute checkup</option>
-                  <option value="Website ($495)" className="text-charcoal">Website ($495)</option>
+                  <option value="Website ($195 + $49/month)" className="text-charcoal">Website ($195 + $49/month)</option>
                   <option value="Get found ($295)" className="text-charcoal">Get found ($295)</option>
                   <option value="Put AI to work ($295)" className="text-charcoal">Put AI to work ($295)</option>
                   <option value="Not sure" className="text-charcoal">Not sure</option>

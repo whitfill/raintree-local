@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.raintreems.com"),
   title: "Websites, SEO & AI Help in Bryan–College Station | Raintree",
   description:
-    "Websites, SEO, AEO and practical AI help for Bryan–College Station businesses. Simple one-time prices and a free 20-minute checkup.",
+    "Websites, SEO, AEO and practical AI help for Bryan–College Station businesses. Simple, low prices and a free 20-minute checkup.",
   alternates: {
     canonical: "https://www.raintreems.com",
   },

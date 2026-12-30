@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import SiteNav from "@/components/SiteNav";
 import { cities, getCityBySlug } from "../data";
 
 export function generateStaticParams() {
@@ -63,27 +64,14 @@ export default async function LocationPage({
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ldJson) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
 
-      {/* Nav */}
-      <nav className="fixed top-0 w-full bg-warm-white/90 backdrop-blur-sm z-50 border-b border-forest/10">
-        <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-          <a href="/" className="text-forest font-bold text-lg tracking-tight">
-            Raintree<span className="font-normal text-charcoal-light"> Marketing Services</span>
-          </a>
-          <div className="hidden md:flex items-center gap-6 text-sm">
-            <a href="/#services" className="text-charcoal-light hover:text-forest transition-colors">Services</a>
-            <a href="/#pricing" className="text-charcoal-light hover:text-forest transition-colors">Pricing</a>
-            <a href="/#about" className="text-charcoal-light hover:text-forest transition-colors">About</a>
-            <a href="/#contact" className="bg-forest text-white px-4 py-2 rounded-lg font-medium hover:bg-forest-light transition-colors">Get Started</a>
-          </div>
-        </div>
-      </nav>
+      <SiteNav />
 
       {/* Hero */}
       <section className="relative bg-forest text-white pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 opacity-10" style={{ backgroundImage: "radial-gradient(circle at 20% 50%, #6B8A3A 0%, transparent 50%), radial-gradient(circle at 80% 50%, #96D2D2 0%, transparent 50%)" }} />
         <div className="relative max-w-4xl mx-auto px-6">
           {/* Breadcrumb */}
-          <p className="text-white/50 text-sm mb-6">
+          <p className="text-white/70 text-sm mb-6">
             <a href="/" className="hover:text-white/80 transition-colors">Raintree Marketing Services</a>
             <span className="mx-2">/</span>
             <span>{data.city}, {data.state}</span>
@@ -97,17 +85,17 @@ export default async function LocationPage({
               Get a free 20-minute checkup &rarr;
             </a>
             <a href="#services" className="inline-block bg-white/15 border border-white/30 text-white px-7 py-4 rounded-xl font-bold text-base hover:bg-white/25 transition-colors">
-              See How It Works
+              See prices
             </a>
           </div>
-          <p className="text-sm text-white/40 mt-5">No obligation. Simple, low prices.</p>
+          <p className="text-sm text-white/70 mt-5">No obligation. Simple, low prices.</p>
         </div>
       </section>
 
       {/* Local Intro */}
       <section className="py-20">
         <div className="max-w-3xl mx-auto px-6">
-          <span className="text-gold text-xs font-semibold uppercase tracking-[0.2em]">Why {data.city}</span>
+          <span className="text-forest text-xs font-semibold uppercase tracking-[0.2em]">Why {data.city}</span>
           <div className="mt-4 space-y-5 text-charcoal-light text-lg leading-relaxed">
             {data.intro.map((p, i) => (
               <p key={i}>{p}</p>
@@ -119,8 +107,8 @@ export default async function LocationPage({
       {/* The Problem */}
       <section className="bg-forest/5 py-16">
         <div className="max-w-3xl mx-auto px-6">
-          <span className="text-gold text-xs font-semibold uppercase tracking-[0.2em]">The Gap</span>
-          <h2 className="text-2xl font-bold text-charcoal mt-3 mb-5">What we see most in {data.city}</h2>
+          <span className="text-forest text-xs font-semibold uppercase tracking-[0.2em]">The Gap</span>
+          <h2 className="text-2xl font-bold text-charcoal mt-3 mb-5">What I see most in {data.city}</h2>
           <p className="text-charcoal-light text-lg leading-relaxed">{data.localProblem}</p>
         </div>
       </section>
@@ -130,8 +118,8 @@ export default async function LocationPage({
         <div className="max-w-4xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div>
-              <span className="text-gold text-xs font-semibold uppercase tracking-[0.2em]">Who We Serve</span>
-              <h2 className="text-2xl font-bold text-charcoal mt-3 mb-6">{data.city} businesses we work with</h2>
+              <span className="text-forest text-xs font-semibold uppercase tracking-[0.2em]">Who I Serve</span>
+              <h2 className="text-2xl font-bold text-charcoal mt-3 mb-6">{data.city} businesses I work with</h2>
               <ul className="space-y-3">
                 {data.businessTypes.map((type) => (
                   <li key={type} className="flex items-center gap-3 text-charcoal-light">
@@ -142,7 +130,7 @@ export default async function LocationPage({
               </ul>
             </div>
             <div className="bg-white rounded-2xl p-8 border border-forest/10 shadow-sm">
-              <span className="text-gold text-xs font-semibold uppercase tracking-[0.2em]">Why It Works</span>
+              <span className="text-forest text-xs font-semibold uppercase tracking-[0.2em]">Why It Works</span>
               <p className="text-charcoal-light leading-relaxed mt-4 text-lg">{data.localWhy}</p>
             </div>
           </div>
@@ -186,12 +174,12 @@ export default async function LocationPage({
       </section>
 
       {/* Footer */}
-      <footer className="bg-forest-dark text-white/40 py-8">
+      <footer className="bg-forest-dark text-white/70 py-8">
         <div className="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
           <p>&copy; {new Date().getFullYear()} Raintree Marketing Services. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <a href="/" className="hover:text-white/60 transition-colors">Home</a>
-            <a href="mailto:mark@raintreems.com" className="hover:text-gold transition-colors">mark@raintreems.com</a>
+            <a href="mailto:mark@raintreems.com" className="hover:text-forest transition-colors">mark@raintreems.com</a>
           </div>
         </div>
       </footer>

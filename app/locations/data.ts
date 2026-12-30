@@ -28,7 +28,7 @@ export const cities: CityData[] = [
     intro: [
       "The show runs twice a year. The internet runs every day. If your business only exists in buyers' minds during the Spring and Fall shows, you're leaving serious revenue on the table during the 300 days in between.",
       "Round Top buyers — mostly women, planning-oriented, willing to drive 3 hours for the right find — are searching on Google and Pinterest months before they ever set foot on the show grounds. If your Google Business Profile is incomplete, your website is outdated, or you have no Pinterest presence, they're finding your competitors instead.",
-      "Raintree Marketing Services is based in Central Texas. We built our business inside the Round Top community. We know the show rhythm, the vendor landscape, and exactly what buyers search before a trip out here. This isn't generic marketing advice — it's specific to your market.",
+      "Raintree Marketing Services is based in Central Texas. I built my business inside the Round Top community. I know the show rhythm, the vendor landscape, and exactly what buyers search before a trip out here. This isn't generic marketing advice — it's specific to your market.",
     ],
     businessTypes: [
       "Antique and vintage dealers",
@@ -40,21 +40,21 @@ export const cities: CityData[] = [
       "Year-round retail in the Round Top area",
     ],
     localProblem:
-      "The biggest digital gap we see with Round Top vendors: a Google Business Profile that hasn't been updated since it was created, no Pinterest presence at all, and an Instagram that goes quiet between shows. Your buyers are searching year-round. Your digital presence should be working year-round.",
+      "The biggest digital gap I see with Round Top vendors: a Google Business Profile that hasn't been updated since it was created, no Pinterest presence at all, and an Instagram that goes quiet between shows. Your buyers are searching year-round. Your digital presence should be working year-round.",
     localWhy:
-      "We operate Round Top Finder — the most comprehensive directory of Round Top vendors and venues — which means we have real data on how buyers search for businesses like yours. We know which search terms drive show traffic, what buyers look at before making the drive, and how to position your business to capture that intent before the competition does.",
+      "I run Round Top Finder — the most comprehensive directory of Round Top vendors and venues — which means I have real data on how buyers search for businesses like yours. I know which search terms drive show traffic, what buyers look at before making the drive, and how to position your business to capture that intent before the competition does.",
     faqs: [
       {
         q: "Do I need to be a show vendor to work with you?",
-        a: "No. We work with any business in or around Round Top — year-round shops, lodging, restaurants, and service businesses. But yes, we also specialize in show vendors who want to stay visible between events.",
+        a: "No. I work with any business in or around Round Top — year-round shops, lodging, restaurants, and service businesses. But yes, I also specialize in show vendors who want to stay visible between events.",
       },
       {
         q: "What's the biggest digital gap you see with Round Top businesses?",
-        a: "Pinterest. Your buyers — 85% female, planning their trips months out — are actively using Pinterest to discover vendors before the show. Most Round Top vendors have no Pinterest presence at all. That's the fastest high-impact fix we make.",
+        a: "Pinterest. Your buyers — 85% female, planning their trips months out — are actively using Pinterest to discover vendors before the show. Most Round Top vendors have no Pinterest presence at all. That's the fastest high-impact fix I make.",
       },
       {
         q: "Can you help me show up on Google for Round Top searches?",
-        a: "Yes. Between your Google Business Profile, your website, and the right content strategy, we can get your business in front of buyers searching 'Round Top antiques,' 'Round Top lodging,' and related terms.",
+        a: "Yes. Between your Google Business Profile, your website, and the right content strategy, I can get your business in front of buyers searching 'Round Top antiques,' 'Round Top lodging,' and related terms.",
       },
       {
         q: "How does the checkup work for a show vendor?",
@@ -76,7 +76,7 @@ export const cities: CityData[] = [
     intro: [
       "Bryan–College Station is a market with a real tension: 250,000 people in the metro, heavy foot traffic from the university, and a growing local business community — competing against chains, franchises, and businesses with real marketing budgets. If you're a small business without a dedicated marketing team, you're getting outranked by businesses that spend more on ads in a week than you do in a year.",
       "But local SEO is the equalizer. A well-optimized Google Business Profile, the right content strategy, and consistent local signals can put an independent restaurant, service business, or boutique in front of buyers who specifically want to support local — and there are a lot of them in Aggieland.",
-      "Raintree Marketing Services works with small businesses in the Brazos Valley who need enterprise-level digital strategy without the agency overhead. We move fast, we're specific, and our prices are simple.",
+      "Raintree Marketing Services works with small businesses in the Brazos Valley who need big-company digital strategy without the agency overhead. I move fast, I'm specific, and my prices are simple.",
     ],
     businessTypes: [
       "Restaurants and food & beverage",
@@ -88,7 +88,7 @@ export const cities: CityData[] = [
       "Event venues and caterers",
     ],
     localProblem:
-      "The most common issue we see with BCS small businesses: a Google Business Profile that's half-complete, fewer than 20 reviews, and no strategy for asking customers to leave one. Meanwhile, a competitor with the same quality of service has 200 reviews and shows up first. Reviews and GBP optimization are the fastest wins in this market.",
+      "The most common issue I see with BCS small businesses: a Google Business Profile that's half-complete, fewer than 20 reviews, and no strategy for asking customers to leave one. Meanwhile, a competitor with the same quality of service has 200 reviews and shows up first. Reviews and GBP optimization are the fastest wins in this market.",
     localWhy:
       "The Brazos Valley market rewards consistency. Buyers here are loyal when they find a business they trust — they come back, they refer friends, and they leave reviews. The businesses that win long-term in Bryan–College Station are the ones who invest in showing up well on Google and making it easy for happy customers to tell others. We build that system.",
     faqs: [
@@ -102,7 +102,7 @@ export const cities: CityData[] = [
       },
       {
         q: "Can you help with AI tools to save my team time?",
-        a: "Yes — that's our Put AI to Work service. We pick the task that takes the most time and set up AI to help with it. Common wins: automated customer follow-ups, AI-drafted responses, scheduling automation, and meeting transcription.",
+        a: "Yes — that's my Put AI to Work service. I pick the task that takes the most time and set up AI to help with it. Common wins: automated customer follow-ups, AI-drafted responses, scheduling automation, and meeting transcription.",
       },
     ],
   },
@@ -120,7 +120,7 @@ export const cities: CityData[] = [
     intro: [
       "Brenham draws visitors from Houston, Austin, and Dallas who are looking for a slower weekend — the downtown shops, the Blue Bell Creameries, the antique stores, the B&Bs. These buyers don't just show up. They search. They read Google reviews. They look up businesses on Instagram. They pin places to their Pinterest boards months before the trip.",
       "If your business in Brenham doesn't show up when those searches happen, you're invisible to the exact customers most likely to spend money with you. And in a market this size, the difference between showing up on page one of Google and not showing up at all can be measured in real revenue.",
-      "We work with Brenham businesses that are good at what they do but haven't had time — or known where to start — with digital. We find the gaps fast, prioritize what actually moves the needle, and deliver a plan you can act on in days, not months.",
+      "I work with Brenham businesses that are good at what they do but haven't had time — or known where to start — with digital. I find the gaps fast, prioritize what actually moves the needle, and deliver a plan you can act on in days, not months.",
     ],
     businessTypes: [
       "Boutiques and specialty retail",
@@ -132,7 +132,7 @@ export const cities: CityData[] = [
       "Local service businesses",
     ],
     localProblem:
-      "The most common gap we see in Brenham: businesses with loyal local customers but almost no online presence for visitors who don't already know them. A new couple planning a day trip from Houston is searching on Google — and they're booking the B&B and the lunch spot that shows up, not the one they'd find if they drove down Main Street.",
+      "The most common gap I see in Brenham: businesses with loyal local customers but almost no online presence for visitors who don't already know them. A new couple planning a day trip from Houston is searching on Google — and they're booking the B&B and the lunch spot that shows up, not the one they'd find if they drove down Main Street.",
     localWhy:
       "Brenham's tourism economy depends on first-time visitors becoming repeat visitors. The businesses that convert casual Google searches into loyal customers are the ones with complete Google Business Profiles, consistent reviews, and content that shows up when buyers are in planning mode. We build that infrastructure.",
     faqs: [
@@ -146,7 +146,7 @@ export const cities: CityData[] = [
       },
       {
         q: "Can you help with getting more Google reviews?",
-        a: "Yes — that's one of the first things we address. We build a simple review request system that makes it easy to ask happy customers and dramatically increases the percentage who follow through.",
+        a: "Yes — that's one of the first things I address. I build a simple review request system that makes it easy to ask happy customers and dramatically increases the percentage who follow through.",
       },
     ],
   },
@@ -164,7 +164,7 @@ export const cities: CityData[] = [
     intro: [
       "Bastrop is one of the fastest-growing communities in Central Texas. New residents are arriving from Austin every month, and they're looking for local restaurants, services, contractors, shops, and everything else that makes a place feel like home. The businesses that establish a strong digital presence now — before the market gets crowded — will own those search results for years.",
       "The challenge is that most established Bastrop businesses built their reputation on word of mouth and haven't needed to think about digital. That worked in a slower-growth environment. As more businesses open and more transplants arrive with higher digital expectations, the businesses that show up on Google and have recent reviews are the ones that win the new customer.",
-      "We work with Bastrop businesses that are ready to take their digital presence seriously — before a competitor with a bigger marketing budget takes the spot they should own.",
+      "I work with Bastrop businesses that are ready to take their digital presence seriously — before a competitor with a bigger marketing budget takes the spot they should own.",
     ],
     businessTypes: [
       "Restaurants and food & beverage",
@@ -190,7 +190,7 @@ export const cities: CityData[] = [
       },
       {
         q: "Do you do AI and automation consulting for service businesses?",
-        a: "Yes. Our Put AI to Work service is a great fit for home services, professional services, and any business where the owner or team is handling customer communication manually. Automated follow-ups, AI-assisted scheduling, and basic chatbots can free up 5–10 hours a week for the typical service business.",
+        a: "Yes. My Put AI to Work service is a great fit for home services, professional services, and any business where the owner or team is handling customer communication manually. Automated follow-ups, AI-assisted scheduling, and basic chatbots can free up 5–10 hours a week for the typical service business.",
       },
     ],
   },
@@ -208,7 +208,7 @@ export const cities: CityData[] = [
     intro: [
       "Fredericksburg draws over two million visitors a year. They come for the wineries, the shopping, the German history, and the Hill Country setting. And almost every one of them plans their trip online first — searching for the best wineries, reading Yelp and Google reviews, browsing Instagram, and saving places to Pinterest boards labeled 'Fredericksburg trip' weeks before they load up the car.",
       "The businesses that capture those visitors are the ones with complete Google Business Profiles, recent high-quality photos, strong review counts, and — especially — a Pinterest presence built for the trip-planning mindset. The buyers in this market are highly visual, plan-oriented women who make the restaurant and shopping decisions for the group. Pinterest is underutilized by most Fredericksburg businesses and it's one of the fastest wins available.",
-      "Raintree Marketing Services brings the same approach we've applied to Round Top's tourism-driven businesses to the Fredericksburg market. Your buyers are the same profile. The digital gaps are the same. The fixes are specific and fast.",
+      "Raintree Marketing Services brings the same approach I've applied to Round Top's tourism-driven businesses to the Fredericksburg market. Your buyers are the same profile. The digital gaps are the same. The fixes are specific and fast.",
     ],
     businessTypes: [
       "Wineries and tasting rooms",
@@ -222,7 +222,7 @@ export const cities: CityData[] = [
     localProblem:
       "Fredericksburg's biggest underutilized digital channel: Pinterest. Visitors to the Hill Country are overwhelmingly using Pinterest in trip-planning mode — searching for 'Fredericksburg winery itinerary,' 'Fredericksburg shopping,' and 'Hill Country road trip.' The businesses with a curated Pinterest presence are getting discovered weeks before the trip. Most Fredericksburg businesses have no pins at all.",
     localWhy:
-      "Tourism-driven markets reward visibility at the planning stage. By the time a buyer is on Main Street, they've already decided where they're eating lunch and which boutiques they're hitting. Winning in Fredericksburg means showing up during trip planning — on Google, on Pinterest, and on Instagram — not just when they've already arrived. We build the digital presence that captures them early.",
+      "Tourism-driven markets reward visibility at the planning stage. By the time a buyer is on Main Street, they've already decided where they're eating lunch and which boutiques they're hitting. Winning in Fredericksburg means showing up during trip planning — on Google, on Pinterest, and on Instagram — not just when they've already arrived. I build the digital presence that captures them early.",
     faqs: [
       {
         q: "Is Pinterest really worth it for a Fredericksburg business?",
@@ -234,11 +234,11 @@ export const cities: CityData[] = [
       },
       {
         q: "Can you help with Google reviews for a seasonal business?",
-        a: "Yes. We build review request systems timed to your customer touchpoints — checkout, follow-up email, post-visit text. The goal is a consistent trickle of new reviews year-round so your rating stays visible and your review count keeps growing.",
+        a: "Yes. I build review request systems timed to your customer touchpoints — checkout, follow-up email, post-visit text. The goal is a consistent trickle of new reviews year-round so your rating stays visible and your review count keeps growing.",
       },
       {
         q: "Do you work with lodging properties specifically?",
-        a: "Yes. B&Bs, vacation rentals, and boutique lodging have specific digital needs: Google Business Profile optimization for lodging categories, booking platform presence, and content that captures searches like 'Fredericksburg B&B' and 'Hill Country getaway.' We know this sector.",
+        a: "Yes. B&Bs, vacation rentals, and boutique lodging have specific digital needs: Google Business Profile optimization for lodging categories, booking platform presence, and content that captures searches like 'Fredericksburg B&B' and 'Hill Country getaway.' I know this sector.",
       },
     ],
   },

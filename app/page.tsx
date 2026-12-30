@@ -1,3 +1,16 @@
+import Image from "next/image";
+import SiteNav from "@/components/SiteNav";
+import ContactForm from "@/components/ContactForm";
+
+const WORK = [
+  { name: "Round Top Finder", img: "round-top-finder", url: "https://roundtopfinder.com", text: "Visitor guide and search for the Round Top antique show." },
+  { name: "Brimfield Finder", img: "brimfield-finder", url: "https://brimfieldfinder.com", text: "Show guide with a map that works with no signal." },
+  { name: "Raintree POS", img: "raintree-pos", url: "https://4raintree.com", text: "Point-of-sale software for antique malls." },
+  { name: "Raintree Networks", img: "raintree-networks", url: "https://raintreenetworks.com", text: "Business site for Starlink, networking and phone services." },
+  { name: "Aunt Paula", img: "aunt-paula", url: "https://auntpaula.org", text: "A Bible reading site with room for hard questions." },
+  { name: "Houston Cards", img: "houston-cards", url: "https://baseball.markwhitfill.com", text: "Baseball history and a card collection checklist." },
+];
+
 export default function HomePage() {
   return (
     <>
@@ -13,46 +26,29 @@ export default function HomePage() {
         founder: { "@type": "Person", name: "Mark Whitfill" },
       }) }} />
 
-      {/* ── Nav ─────────────────────────────────────────────────────────── */}
-      <nav className="fixed top-0 w-full bg-warm-white/95 backdrop-blur-sm z-50 border-b border-forest/10">
-        <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-          <a href="/" className="flex items-center gap-2.5">
-            <span className="font-bold text-forest-dark text-lg tracking-tight leading-none">Raintree</span>
-            <span className="hidden sm:inline text-charcoal-light text-sm font-normal tracking-wide">Marketing Services</span>
-          </a>
-          <div className="hidden md:flex items-center gap-1 text-sm">
-            <a href="#services"  className="px-3 py-1.5 rounded-lg text-charcoal-light hover:text-forest hover:bg-forest/5 transition-colors font-medium">Services</a>
-            <a href="#pricing"   className="px-3 py-1.5 rounded-lg text-charcoal-light hover:text-forest hover:bg-forest/5 transition-colors font-medium">Pricing</a>
-            <a href="/blog"      className="px-3 py-1.5 rounded-lg text-charcoal-light hover:text-forest hover:bg-forest/5 transition-colors font-medium">Blog</a>
-            <a href="#about"     className="px-3 py-1.5 rounded-lg text-charcoal-light hover:text-forest hover:bg-forest/5 transition-colors font-medium">About</a>
-            <a href="#contact"   className="ml-2 bg-forest text-white px-4 py-2 rounded-lg font-semibold hover:bg-forest-dark transition-colors">Get Started</a>
-          </div>
-        </div>
-      </nav>
+      <SiteNav />
 
       {/* ── Hero ─────────────────────────────────────────────────────────── */}
-      <section className="relative bg-forest-dark text-white pt-36 pb-24 overflow-hidden">
-        <div className="absolute inset-0 opacity-20" style={{
-          backgroundImage: "radial-gradient(ellipse at 15% 60%, #5BBCC4 0%, transparent 45%), radial-gradient(ellipse at 85% 30%, #82B840 0%, transparent 45%)"
-        }} />
-        <div className="relative max-w-4xl mx-auto px-6 text-center">
-          <span className="inline-block text-rain text-xs font-bold uppercase tracking-[0.25em] mb-5">
-            Bryan–College Station
-          </span>
-          <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
-            Websites and AI help for local businesses, in plain English.
-          </h1>
-          <p className="text-lg md:text-xl text-white/70 max-w-2xl mx-auto mb-10">
-            Get a website that works, show up when people ask Google or ChatGPT, and hand your most repetitive task to AI. Simple prices, no jargon.
-          </p>
-          <a href="#contact" className="inline-flex justify-center bg-rain text-forest-dark px-7 py-4 rounded-xl font-bold hover:bg-rain-light transition-colors shadow-lg">
-            Get a free 20-minute checkup
-          </a>
+      <header className="relative bg-forest-dark text-white pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden">
+        <div className="relative max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <p className="text-rain-light text-xs font-bold uppercase tracking-[0.25em] mb-5">Bryan–College Station</p>
+            <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">Websites and AI help for local businesses, in plain English.</h1>
+            <p className="text-lg text-white/80 mb-8">Get a website that works, show up when people ask Google or ChatGPT, and hand your most repetitive task to AI. Simple prices, no jargon.</p>
+            <div className="flex flex-col sm:flex-row gap-3">
+              <a href="#contact" className="text-center bg-rain text-forest-dark px-7 py-4 rounded-xl font-bold hover:bg-rain-light">Get a free 20-minute checkup</a>
+              <a href="#work" className="text-center border border-white/40 px-7 py-4 rounded-xl font-bold hover:bg-white/10">See sites I&apos;ve built</a>
+            </div>
+          </div>
+          <div className="relative hidden sm:block pb-10" aria-hidden="true">
+            <Image src="/work/round-top-finder.jpg" alt="" width={960} height={600} priority className="w-[85%] rounded-xl shadow-2xl border border-white/20" />
+            <Image src="/work/brimfield-finder.jpg" alt="" width={960} height={600} priority className="absolute bottom-0 right-0 w-[60%] rounded-xl shadow-2xl border border-white/20" />
+          </div>
         </div>
-      </section>
+      </header>
 
       {/* ── Services ─────────────────────────────────────────────────────── */}
-      <section id="services" className="py-24 bg-off-white">
+      <section id="services" className="py-20 bg-off-white scroll-mt-16">
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-charcoal">What I do</h2>
@@ -69,7 +65,7 @@ export default function HomePage() {
                 <p className="text-3xl font-bold text-forest mt-3">{s.price}<span className="text-sm font-normal text-charcoal-light">{s.term ?? " one time"}</span></p>
                 <p className="text-charcoal-light mt-3 mb-4 leading-relaxed">{s.body}</p>
                 <ul className="space-y-2 text-sm text-charcoal-light mb-6">
-                  {s.items.map((i) => <li key={i} className="flex gap-2"><span className="text-leaf">✓</span>{i}</li>)}
+                  {s.items.map((i) => <li key={i} className="flex gap-2"><span className="text-forest">✓</span>{i}</li>)}
                 </ul>
                 <a href="#contact" className="mt-auto block text-center border-2 border-forest text-forest py-2.5 rounded-xl font-bold text-sm hover:bg-forest hover:text-white transition-colors">Ask about this</a>
               </div>
@@ -84,28 +80,70 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ── Sites I've built ─────────────────────────────────────────────── */}
+      <section id="work" className="py-20 bg-white scroll-mt-16">
+        <div className="max-w-6xl mx-auto px-6">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-charcoal">Sites I&apos;ve built</h2>
+            <p className="text-charcoal-light mt-3 text-lg">These are live. Open any of them.</p>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {WORK.map((w) => (
+              <a key={w.url} href={w.url} target="_blank" rel="noopener" className="group rounded-2xl overflow-hidden border border-forest/15 bg-off-white hover:shadow-lg transition-shadow">
+                <Image src={`/work/${w.img}.jpg`} alt={`Home page of ${w.name}`} width={960} height={600} sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw" className="w-full h-auto" />
+                <div className="p-5">
+                  <h3 className="font-bold text-charcoal group-hover:text-forest">{w.name} ↗</h3>
+                  <p className="text-sm text-charcoal-light mt-1">{w.text}</p>
+                </div>
+              </a>
+            ))}
+          </div>
+          <p className="text-center text-sm text-charcoal-light mt-8">I also build private apps for my own use, such as a Bible study tool and a Spanish learning dashboard.</p>
+        </div>
+      </section>
+
+      {/* ── How it works ─────────────────────────────────────────────────── */}
+      <section className="py-20 bg-off-white">
+        <div className="max-w-5xl mx-auto px-6">
+          <h2 className="text-3xl font-bold text-charcoal text-center mb-10">How it works</h2>
+          <ol className="grid md:grid-cols-3 gap-5">
+            {[
+              ["Free checkup", "We spend 20 minutes on how your business shows up today, and I tell you the first thing I would fix."],
+              ["Pick one thing", "A website, getting found, or one task for AI. You know the price before I start."],
+              ["See it, then launch", "I build it, you look it over, and we make changes before it goes live."],
+            ].map(([title, text], i) => (
+              <li key={title} className="bg-white rounded-2xl p-6 border border-forest/10">
+                <span className="inline-flex w-9 h-9 items-center justify-center rounded-full bg-forest text-white font-bold">{i + 1}</span>
+                <h3 className="text-lg font-bold text-charcoal mt-4">{title}</h3>
+                <p className="text-charcoal-light mt-2 leading-relaxed">{text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
       {/* ── Who We Help ─────────────────────────────────────────────────── */}
       <section className="py-20 bg-white">
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-center mb-12">
-            <span className="text-charcoal-light text-xs font-bold uppercase tracking-[0.25em]">Who We Work With</span>
+            <span className="text-charcoal-light text-xs font-bold uppercase tracking-[0.25em]">Who I Work With</span>
             <h2 className="text-2xl md:text-3xl font-bold text-charcoal mt-3">Built for Bryan–College Station businesses.</h2>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              { icon: "🏺", label: "Consignment & Antique Stores" },
-              { icon: "🔧", label: "Home Services (HVAC, Plumbing)" },
-              { icon: "🏡", label: "Boutique Lodging & B&Bs" },
-              { icon: "💎", label: "Jewelry & Specialty Retail" },
-              { icon: "🎨", label: "Art Galleries & Creative Studios" },
-              { icon: "🛋️", label: "Home Décor & Gift Shops" },
-              { icon: "🍽️", label: "Restaurants & Food Businesses" },
-              { icon: "🏠", label: "Real Estate Professionals" },
-              { icon: "⚖️", label: "Professional Services Firms" },
+              { label: "Consignment & Antique Stores" },
+              { label: "Home Services (HVAC, Plumbing)" },
+              { label: "Boutique Lodging & B&Bs" },
+              { label: "Jewelry & Specialty Retail" },
+              { label: "Art Galleries & Creative Studios" },
+              { label: "Home Décor & Gift Shops" },
+              { label: "Restaurants & Food Businesses" },
+              { label: "Real Estate Professionals" },
+              { label: "Professional Services Firms" },
             ].map((item) => (
               <div key={item.label} className="flex items-center justify-between bg-off-white border border-forest/8 rounded-xl px-5 py-4 hover:border-forest/25 transition-colors">
                 <div className="flex items-center gap-3">
-                  <span className="text-xl">{item.icon}</span>
+                  <span className="w-2 h-2 rounded-full bg-leaf shrink-0" aria-hidden="true" />
                   <span className="font-medium text-charcoal text-sm">{item.label}</span>
                 </div>
               </div>
@@ -125,7 +163,7 @@ export default function HomePage() {
             <p>I spent a decade running Round Top Wifi — the wireless internet infrastructure for the show grounds. That means I know this community from the inside: the vendors, the venues, the show rhythm, what these businesses actually need. I&apos;m not a marketing agency that found Round Top in a Google search.</p>
             <p>I live in Bryan. Websites, search and AI confuse a lot of business owners, and clearing that up is what I enjoy. Raintree Marketing Services does that work at a price a local business can say yes to.</p>
           </div>
-          <p className="text-sm text-white/40 mt-8 pt-6 border-t border-white/10">
+          <p className="text-sm text-white/70 mt-8 pt-6 border-t border-white/10">
             <strong className="text-white/60">Mark Whitfill</strong> &nbsp;·&nbsp; Founder, Raintree Marketing Services &nbsp;·&nbsp; Central Texas &nbsp;·&nbsp; mark@raintreems.com
           </p>
         </div>
@@ -135,8 +173,8 @@ export default function HomePage() {
       <section className="py-20 bg-off-white">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-10">
-            <span className="text-leaf text-xs font-bold uppercase tracking-[0.25em]">Real Results</span>
-            <h2 className="text-2xl md:text-3xl font-bold text-charcoal mt-3">From zero online presence to ranking and generating leads.</h2>
+            <span className="text-forest text-xs font-bold uppercase tracking-[0.25em]">Client example</span>
+            <h2 className="text-2xl md:text-3xl font-bold text-charcoal mt-3">Helping a shop get found.</h2>
           </div>
           <div className="bg-white rounded-2xl p-8 md:p-10 border border-forest/10 shadow-sm">
             <div className="flex items-center gap-3 mb-5">
@@ -151,10 +189,10 @@ export default function HomePage() {
                 "10 neighborhood-specific landing pages targeting SF search terms",
                 "Local SEO content targeting interior designer searches",
                 "Review generation system to build trust signals",
-              ].map(i => <li key={i} className="flex items-start gap-2"><span className="text-leaf mt-0.5">✓</span>{i}</li>)}
+              ].map(i => <li key={i} className="flex items-start gap-2"><span className="text-forest mt-0.5">✓</span>{i}</li>)}
             </ul>
             <div className="bg-forest/5 rounded-xl p-5">
-              <p className="text-charcoal leading-relaxed text-sm">Within 30 days: fully optimized GBP, city-specific pages live, and a content calendar running. Rankings and lead generation improving month over month.</p>
+              <p className="text-charcoal leading-relaxed text-sm">Within 30 days: fully optimized GBP, city-specific pages live, and a content calendar running.</p>
               <p className="text-xs text-charcoal-light mt-3 italic">References provided upon request.</p>
             </div>
           </div>
@@ -190,7 +228,7 @@ export default function HomePage() {
         <div className="max-w-4xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div>
-              <span className="text-rain text-xs font-bold uppercase tracking-[0.25em]">Get Started</span>
+              <span className="text-rain text-xs font-bold uppercase tracking-[0.25em]">Free checkup</span>
               <h2 className="text-3xl font-bold mt-3 mb-4">Tell me what you need.</h2>
               <p className="text-white/70 leading-relaxed mb-6">Tell me about your business and what is bugging you. I&apos;ll get back to you within one business day.</p>
               <div className="space-y-3 text-sm text-white/60">
@@ -198,56 +236,7 @@ export default function HomePage() {
                 <p>📍 Bryan, TX &nbsp;·&nbsp; Serving the Brazos Valley</p>
               </div>
             </div>
-            <form
-              action="mailto:mark@raintreems.com"
-              method="POST"
-              encType="text/plain"
-              className="bg-white/8 backdrop-blur-sm rounded-2xl p-6 space-y-4 border border-white/15"
-            >
-              <div className="grid grid-cols-2 gap-3">
-                <div>
-                  <label className="block text-xs text-white/50 mb-1.5">First Name</label>
-                  <input type="text" name="first_name" required className="w-full bg-white/10 border border-white/15 rounded-lg px-3 py-2.5 text-sm text-white placeholder-white/25 focus:outline-none focus:border-rain" />
-                </div>
-                <div>
-                  <label className="block text-xs text-white/50 mb-1.5">Last Name</label>
-                  <input type="text" name="last_name" required className="w-full bg-white/10 border border-white/15 rounded-lg px-3 py-2.5 text-sm text-white placeholder-white/25 focus:outline-none focus:border-rain" />
-                </div>
-              </div>
-              <div>
-                <label className="block text-xs text-white/50 mb-1.5">Business Name</label>
-                <input type="text" name="business_name" required className="w-full bg-white/10 border border-white/15 rounded-lg px-3 py-2.5 text-sm text-white placeholder-white/25 focus:outline-none focus:border-rain" />
-              </div>
-              <div>
-                <label className="block text-xs text-white/50 mb-1.5">I&apos;m interested in…</label>
-                <select name="interest" required className="w-full bg-white/10 border border-white/15 rounded-lg px-3 py-2.5 text-sm text-white focus:outline-none focus:border-rain">
-                  <option value="" className="text-charcoal">Select…</option>
-                  <option value="Free 20-minute checkup" className="text-charcoal">Free 20-minute checkup</option>
-                  <option value="Website ($195 + $49/month)" className="text-charcoal">Website ($195 + $49/month)</option>
-                  <option value="Get found ($295)" className="text-charcoal">Get found ($295)</option>
-                  <option value="Put AI to work ($295)" className="text-charcoal">Put AI to work ($295)</option>
-                  <option value="Not sure" className="text-charcoal">Not sure</option>
-                  </select>
-              </div>
-              <div className="grid grid-cols-2 gap-3">
-                <div>
-                  <label className="block text-xs text-white/50 mb-1.5">Email</label>
-                  <input type="email" name="email" required className="w-full bg-white/10 border border-white/15 rounded-lg px-3 py-2.5 text-sm text-white placeholder-white/25 focus:outline-none focus:border-rain" />
-                </div>
-                <div>
-                  <label className="block text-xs text-white/50 mb-1.5">Phone (optional)</label>
-                  <input type="tel" name="phone" className="w-full bg-white/10 border border-white/15 rounded-lg px-3 py-2.5 text-sm text-white placeholder-white/25 focus:outline-none focus:border-rain" />
-                </div>
-              </div>
-              <div>
-                <label className="block text-xs text-white/50 mb-1.5">Website (optional)</label>
-                <input type="url" name="website" placeholder="https://" className="w-full bg-white/10 border border-white/15 rounded-lg px-3 py-2.5 text-sm text-white placeholder-white/25 focus:outline-none focus:border-rain" />
-              </div>
-              <input type="hidden" name="_subject" value="Raintree Inquiry" />
-              <button type="submit" className="w-full bg-rain text-forest-dark py-3.5 rounded-xl font-bold text-base hover:bg-rain-light transition-colors">
-                Send Message &rarr;
-              </button>
-            </form>
+            <ContactForm />
           </div>
         </div>
       </section>
@@ -268,13 +257,13 @@ export default function HomePage() {
       </section>
 
       {/* ── Footer ──────────────────────────────────────────────────────── */}
-      <footer className="bg-forest-dark text-white/40 py-8 border-t border-white/5">
+      <footer className="bg-forest-dark text-white/70 py-8 border-t border-white/5">
         <div className="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
           <div className="flex items-center gap-3">
             <span className="font-bold text-white/70">Raintree</span>
-            <span className="text-white/25">·</span>
+            <span className="text-white/50">·</span>
             <span>Marketing Services</span>
-            <span className="text-white/25">·</span>
+            <span className="text-white/50">·</span>
             <a href="https://4raintree.com" className="hover:text-rain">Raintree POS</a>
           </div>
           <div className="flex items-center gap-6">

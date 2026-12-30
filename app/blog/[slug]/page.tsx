@@ -1,3 +1,4 @@
+import SiteNav from "@/components/SiteNav";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -34,15 +35,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
   return (
     <>
-      <nav className="fixed top-0 w-full bg-warm-white/90 backdrop-blur-sm z-50 border-b border-forest/10">
-        <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-          <Link href="/" className="text-forest font-bold text-lg tracking-tight">Raintree<span className="font-normal text-charcoal-light"> Marketing Services</span></Link>
-          <div className="hidden md:flex items-center gap-6 text-sm">
-            <Link href="/blog" className="text-charcoal-light hover:text-forest transition-colors">Blog</Link>
-            <Link href="/#contact" className="bg-forest text-white px-4 py-2 rounded-lg font-medium hover:bg-forest-light transition-colors">Get Started</Link>
-          </div>
-        </div>
-      </nav>
+      <SiteNav />
 
       <article className="max-w-3xl mx-auto px-6 pt-28 pb-16">
         <nav className="text-sm text-charcoal-light mb-6">
@@ -50,7 +43,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </nav>
 
         <header className="mb-8">
-          <span className="text-xs font-semibold uppercase tracking-wider text-gold">{post.category}</span>
+          <span className="text-xs font-semibold uppercase tracking-wider text-forest">{post.category}</span>
           <h1 className="text-3xl md:text-4xl font-bold text-charcoal mt-2 mb-3">{post.title}</h1>
           <time className="text-sm text-charcoal-light">
             {new Date(post.date).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}

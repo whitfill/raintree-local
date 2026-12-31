@@ -2,6 +2,7 @@ import Image from "next/image";
 import SiteNav from "@/components/SiteNav";
 import ContactForm from "@/components/ContactForm";
 import Icon from "@/components/Icon";
+import { businessLd, personLd, SITE_URL } from "@/lib/site";
 
 const WORK = [
   { name: "Round Top Finder", img: "round-top-finder", url: "https://roundtopfinder.com", text: "Visitor guide and search for the Round Top antique show." },
@@ -12,19 +13,26 @@ const WORK = [
   { name: "Houston Cards", img: "houston-cards", url: "https://baseball.markwhitfill.com", text: "Baseball history and a card collection checklist." },
 ];
 
+const FAQS = [
+              { q: "What happens in the free checkup?", a: "We spend 20 minutes looking at how your business shows up on Google and in AI answers, and I tell you the first thing I would fix. No obligation." },
+              { q: "What is AEO?", a: "Answer engine optimization. It means setting up your information so tools like ChatGPT and Google's AI answers can understand your business and mention it." },
+              { q: "Do I have to sign up for a monthly plan?", a: "Only for a website: $195 to start, then $49 a month for hosting and maintenance, month to month. Get found and Put AI to work are one-time prices." },
+              { q: "What if my project is bigger than these?", a: "I will give you a fixed price in writing before any work starts." },
+              { q: "Do you only work in Bryan and College Station?", a: "That is home, and where I focus. I am glad to talk with businesses elsewhere in Central Texas." },
+];
+
 export default function HomePage() {
   return (
     <>
       {/* ── Structured Data ─────────────────────────────────────────────── */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
-        "@type": "LocalBusiness",
-        name: "Raintree Marketing Services",
-        description: "Websites, SEO, AEO and AI help for small businesses in Bryan–College Station.",
-        url: "https://www.raintreems.com",
-        email: "mark@raintreems.com",
-        areaServed: { "@type": "City", name: "Bryan–College Station" },
-        founder: { "@type": "Person", name: "Mark Whitfill" },
+        "@graph": [
+          businessLd(),
+          personLd,
+          { "@type": "WebSite", "@id": `${SITE_URL}/#website`, url: SITE_URL, name: "Raintree Marketing Services", publisher: { "@id": `${SITE_URL}/#business` } },
+          { "@type": "FAQPage", mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
+        ],
       }) }} />
 
       <SiteNav />
@@ -207,13 +215,7 @@ export default function HomePage() {
         <div className="max-w-3xl mx-auto px-6">
           <h2 className="text-2xl font-bold text-charcoal mb-8 text-center">Common Questions</h2>
           <div className="space-y-3">
-            {[
-              { q: "What happens in the free checkup?", a: "We spend 20 minutes looking at how your business shows up on Google and in AI answers, and I tell you the first thing I would fix. No obligation." },
-              { q: "What is AEO?", a: "Answer engine optimization. It means setting up your information so tools like ChatGPT and Google's AI answers can understand your business and mention it." },
-              { q: "Do I have to sign up for a monthly plan?", a: "Only for a website: $195 to start, then $49 a month for hosting and maintenance, month to month. Get found and Put AI to work are one-time prices." },
-              { q: "What if my project is bigger than these?", a: "I will give you a fixed price in writing before any work starts." },
-              { q: "Do you only work in Bryan and College Station?", a: "That is home, and where I focus. I am glad to talk with businesses elsewhere in Central Texas." },
-            ].map((faq) => (
+            {FAQS.map((faq) => (
               <details key={faq.q} className="border border-forest/10 rounded-xl bg-off-white group">
                 <summary className="px-6 py-4 font-semibold text-charcoal cursor-pointer hover:text-forest transition-colors list-none flex items-center justify-between">
                   {faq.q}

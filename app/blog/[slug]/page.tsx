@@ -4,6 +4,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getAllPosts, getPostBySlug } from "@/lib/blog";
 import { marked } from "marked";
+import { cities } from "@/app/locations/data";
+import { SITE_URL, BUSINESS_ID, PERSON_ID, personLd } from "@/lib/site";
 
 export function generateStaticParams() {
   return getAllPosts().map((post) => ({ slug: post.slug }));
@@ -32,9 +34,43 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   if (!post) notFound();
 
   const html = await marked.parse(post.content);
+  const url = `${SITE_URL}/blog/${post.slug}`;
+  const related = getAllPosts()
+    .filter((p) => p.slug !== post.slug)
+    .sort((x, y) => Number(y.category === post.category) - Number(x.category === post.category))
+    .slice(0, 3);
+  const ld = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        headline: post.title,
+        description: post.description,
+        datePublished: post.date,
+        dateModified: post.date,
+        mainEntityOfPage: url,
+        url,
+        articleSection: post.category,
+        image: `${SITE_URL}/opengraph-image.png`,
+        author: { "@id": PERSON_ID },
+        publisher: { "@id": BUSINESS_ID },
+      },
+      personLd,
+      { "@type": "ProfessionalService", "@id": BUSINESS_ID, name: "Raintree Marketing Services", url: SITE_URL },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+          { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
+          { "@type": "ListItem", position: 3, name: post.title, item: url },
+        ],
+      },
+    ],
+  };
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <SiteNav />
 
       <article className="max-w-3xl mx-auto px-6 pt-28 pb-16">
@@ -45,7 +81,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <header className="mb-8">
           <span className="text-xs font-semibold uppercase tracking-wider text-forest">{post.category}</span>
           <h1 className="text-3xl md:text-4xl font-bold text-charcoal mt-2 mb-3">{post.title}</h1>
-          <time className="text-sm text-charcoal-light">
+          <p className="text-sm text-charcoal-light mb-1">By <a href="/#about" rel="author" className="text-forest hover:underline">Mark Whitfill</a>, Raintree Marketing Services</p>
+          <time dateTime={post.date} className="text-sm text-charcoal-light">
             {new Date(post.date).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}
           </time>
         </header>
@@ -65,6 +102,22 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </div>
         </div>
       </article>
+
+      <section className="max-w-3xl mx-auto px-6 pb-20">
+        <h2 className="text-xl font-bold text-charcoal mb-4">Keep reading</h2>
+        <ul className="space-y-2 mb-8">
+          {related.map((r) => (
+            <li key={r.slug}><Link href={`/blog/${r.slug}`} className="text-forest hover:underline font-medium">{r.title}</Link></li>
+          ))}
+        </ul>
+        <p className="text-sm text-charcoal-light">
+          Local help:{" "}
+          {cities.map((c, i) => (
+            <span key={c.slug}>{i > 0 && " · "}<Link href={`/locations/${c.slug}`} className="text-forest hover:underline">{c.city}</Link></span>
+          ))}
+          {" · "}<Link href="/#services" className="text-forest hover:underline">Services and prices</Link>
+        </p>
+      </section>
     </>
   );
 }

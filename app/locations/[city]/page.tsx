@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import SiteNav from "@/components/SiteNav";
 import { cities, getCityBySlug } from "../data";
+import { businessLd, personLd, SITE_URL } from "@/lib/site";
 
 export function generateStaticParams() {
   return cities.map((c) => ({ city: c.slug }));
@@ -40,13 +41,21 @@ export default async function LocationPage({
 
   const ldJson = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    name: "Raintree Marketing Services",
-    description: data.metaDescription,
-    url: data.canonical,
-    email: "mark@raintreems.com",
-    areaServed: { "@type": "City", name: data.city, containedInPlace: { "@type": "State", name: "Texas" } },
-    founder: { "@type": "Person", name: "Mark Whitfill" },
+    "@graph": [
+      businessLd({
+        description: data.metaDescription,
+        url: data.canonical,
+        areaServed: { "@type": "City", name: data.city, containedInPlace: { "@type": "State", name: "Texas" } },
+      }),
+      personLd,
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Raintree Marketing Services", item: SITE_URL },
+          { "@type": "ListItem", position: 2, name: `${data.city}, ${data.state}`, item: data.canonical },
+        ],
+      },
+    ],
   };
 
   const faqLd = {

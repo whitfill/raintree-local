@@ -1,16 +1,18 @@
 import type { MetadataRoute } from "next";
 import { cities } from "./locations/data";
 import { getAllPosts } from "@/lib/blog";
+import { SITE_LAST_UPDATED } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const posts = getAllPosts();
   const locationPages = cities.map((c) => ({
     url: c.canonical,
-    lastModified: new Date(),
+    lastModified: new Date(SITE_LAST_UPDATED),
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
 
-  const blogPosts = getAllPosts().map((post) => ({
+  const blogPosts = posts.map((post) => ({
     url: `https://www.raintreems.com/blog/${post.slug}`,
     lastModified: new Date(post.date),
     changeFrequency: "monthly" as const,
@@ -20,13 +22,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: "https://www.raintreems.com",
-      lastModified: new Date(),
+      lastModified: new Date(SITE_LAST_UPDATED),
       changeFrequency: "monthly" as const,
       priority: 1,
     },
     {
       url: "https://www.raintreems.com/blog",
-      lastModified: new Date(),
+      lastModified: new Date(posts[0]?.date ?? SITE_LAST_UPDATED),
       changeFrequency: "weekly" as const,
       priority: 0.9,
     },

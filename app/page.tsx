@@ -1,6 +1,7 @@
 import Image from "next/image";
 import SiteNav from "@/components/SiteNav";
 import ContactForm from "@/components/ContactForm";
+import Icon from "@/components/Icon";
 
 const WORK = [
   { name: "Round Top Finder", img: "round-top-finder", url: "https://roundtopfinder.com", text: "Visitor guide and search for the Round Top antique show." },
@@ -29,15 +30,15 @@ export default function HomePage() {
       <SiteNav />
 
       {/* ── Hero ─────────────────────────────────────────────────────────── */}
-      <header className="relative bg-forest-dark text-white pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden">
+      <header className="relative bg-forest-dark text-white pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden border-b-4 border-brass">
         <div className="relative max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <p className="text-rain-light text-xs font-bold uppercase tracking-[0.25em] mb-5">Bryan–College Station</p>
+            <p className="text-brass-light text-xs font-bold uppercase tracking-[0.25em] mb-5 flex items-center gap-3"><span className="h-px w-12 bg-brass" />Bryan–College Station</p>
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">Websites and AI help for local businesses, in plain English.</h1>
             <p className="text-lg text-white/80 mb-8">Get a website that works, show up when people ask Google or ChatGPT, and hand your most repetitive task to AI. Simple prices, no jargon.</p>
             <div className="flex flex-col sm:flex-row gap-3">
-              <a href="#contact" className="text-center bg-rain text-forest-dark px-7 py-4 rounded-xl font-bold hover:bg-rain-light">Get a free 20-minute checkup</a>
-              <a href="#work" className="text-center border border-white/40 px-7 py-4 rounded-xl font-bold hover:bg-white/10">See sites I&apos;ve built</a>
+              <a href="#contact" className="text-center bg-brass text-forest-dark px-7 py-4 rounded-md font-bold hover:bg-brass-light">Get a free 20-minute checkup</a>
+              <a href="#work" className="text-center border border-brass-light/60 px-7 py-4 rounded-md font-bold hover:bg-white/10">See sites I&apos;ve built</a>
             </div>
           </div>
           <div className="relative hidden sm:block pb-10" aria-hidden="true">
@@ -56,18 +57,20 @@ export default function HomePage() {
           </div>
           <div id="pricing" className="grid md:grid-cols-3 gap-5">
             {[
-              { title: "A website that works", price: "$195", term: " to start, then $49/month", body: "A clean, fast site that looks right on a phone and tells people what you do.", items: ["Up to 5 pages", "Contact and map details", "Set up so Google can find it"] },
-              { title: "Get found", price: "$295", body: "Show up when people ask Google or ChatGPT for a business like yours.", items: ["Google Business Profile tune-up", "SEO basics for your site", "AEO: answers AI tools can read"] },
-              { title: "Put AI to work", price: "$295", body: "Pick the task that eats your week and I set up AI to help with it.", items: ["One task, such as inquiries or follow-ups", "Uses tools you can afford", "A short how-to for your team"] },
+              { title: "A website that works", icon: "window", color: "bg-forest", price: "$195", term: " to start, then $49/month", body: "A clean, fast site that looks right on a phone and tells people what you do.", items: ["Up to 5 pages", "Contact and map details", "Set up so Google can find it"] },
+              { title: "Get found", icon: "search", color: "bg-teal-deep", price: "$295", body: "Show up when people ask Google or ChatGPT for a business like yours.", items: ["Google Business Profile tune-up", "SEO basics for your site", "AEO: answers AI tools can read"] },
+              { title: "Put AI to work", icon: "spark", color: "bg-clay", price: "$295", body: "Pick the task that eats your week and I set up AI to help with it.", items: ["One task, such as inquiries or follow-ups", "Uses tools you can afford", "A short how-to for your team"] },
             ].map((s) => (
-              <div key={s.title} className="bg-white rounded-2xl p-7 border border-forest/10 flex flex-col">
-                <h3 className="text-xl font-bold text-charcoal">{s.title}</h3>
-                <p className="text-3xl font-bold text-forest mt-3">{s.price}<span className="text-sm font-normal text-charcoal-light">{s.term ?? " one time"}</span></p>
+              <div key={s.title} className="bg-white rounded-xl border border-brass/40 shadow-sm flex flex-col overflow-hidden">
+                <div className={`${s.color} text-white px-7 py-6 flex items-center gap-4`}><span className="text-brass-light"><Icon name={s.icon} size={36} /></span><h3 className="text-2xl font-semibold">{s.title}</h3></div>
+                <div className="p-7 flex flex-col grow">
+                <p className="text-4xl font-bold text-forest">{s.price}<span className="text-sm font-normal text-charcoal-light">{s.term ?? " one time"}</span></p>
                 <p className="text-charcoal-light mt-3 mb-4 leading-relaxed">{s.body}</p>
                 <ul className="space-y-2 text-sm text-charcoal-light mb-6">
                   {s.items.map((i) => <li key={i} className="flex gap-2"><span className="text-forest">✓</span>{i}</li>)}
                 </ul>
                 <a href="#contact" className="mt-auto block text-center border-2 border-forest text-forest py-2.5 rounded-xl font-bold text-sm hover:bg-forest hover:text-white transition-colors">Ask about this</a>
+                </div>
               </div>
             ))}
           </div>
@@ -131,19 +134,19 @@ export default function HomePage() {
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
-              { label: "Consignment & Antique Stores" },
-              { label: "Home Services (HVAC, Plumbing)" },
-              { label: "Boutique Lodging & B&Bs" },
-              { label: "Jewelry & Specialty Retail" },
-              { label: "Art Galleries & Creative Studios" },
-              { label: "Home Décor & Gift Shops" },
-              { label: "Restaurants & Food Businesses" },
-              { label: "Real Estate Professionals" },
-              { label: "Professional Services Firms" },
+              { label: "Consignment & Antique Stores", icon: "store" },
+              { label: "Home Services (HVAC, Plumbing)", icon: "wrench" },
+              { label: "Boutique Lodging & B&Bs", icon: "bed" },
+              { label: "Jewelry & Specialty Retail", icon: "gem" },
+              { label: "Art Galleries & Creative Studios", icon: "frame" },
+              { label: "Home Décor & Gift Shops", icon: "gift" },
+              { label: "Restaurants & Food Businesses", icon: "fork" },
+              { label: "Real Estate Professionals", icon: "home" },
+              { label: "Professional Services Firms", icon: "briefcase" },
             ].map((item) => (
               <div key={item.label} className="flex items-center justify-between bg-off-white border border-forest/8 rounded-xl px-5 py-4 hover:border-forest/25 transition-colors">
                 <div className="flex items-center gap-3">
-                  <span className="w-2 h-2 rounded-full bg-leaf shrink-0" aria-hidden="true" />
+                  <span className="text-brass-dark shrink-0"><Icon name={item.icon} size={26} /></span>
                   <span className="font-medium text-charcoal text-sm">{item.label}</span>
                 </div>
               </div>
@@ -156,7 +159,7 @@ export default function HomePage() {
       <section id="about" className="py-20 bg-forest-dark text-white">
         <div className="max-w-3xl mx-auto px-6">
           <div className="text-center mb-10">
-            <span className="text-rain text-xs font-bold uppercase tracking-[0.25em]">About</span>
+            <span className="text-brass-light text-xs font-bold uppercase tracking-[0.25em]">About</span>
             <h2 className="text-3xl font-bold mt-3">Built inside the community it serves.</h2>
           </div>
           <div className="text-white/75 text-lg leading-relaxed space-y-4">
@@ -228,7 +231,7 @@ export default function HomePage() {
         <div className="max-w-4xl mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div>
-              <span className="text-rain text-xs font-bold uppercase tracking-[0.25em]">Free checkup</span>
+              <span className="text-brass-light text-xs font-bold uppercase tracking-[0.25em]">Free checkup</span>
               <h2 className="text-3xl font-bold mt-3 mb-4">Tell me what you need.</h2>
               <p className="text-white/70 leading-relaxed mb-6">Tell me about your business and what is bugging you. I&apos;ll get back to you within one business day.</p>
               <div className="space-y-3 text-sm text-white/60">

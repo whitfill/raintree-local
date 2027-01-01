@@ -81,4 +81,4 @@ The key is consistency. One blog post doesn't change your business. Twelve blog 
 
 You already have the expertise. You already have the product. You're just not visible where your customers are looking.
 
-[Get a free audit](#) and we'll show you exactly where you stand on Google — and what it'll take to start getting found.
+[Get a free 20-minute checkup](/#contact) and I'll show you exactly where you stand on Google — and what it'll take to start getting found.

@@ -75,8 +75,6 @@ A well-optimized HVAC company in a mid-size Texas market should expect:
 
 ## The Math
 
-If you get 5 extra calls per month from better local SEO, and you close 3 of them at an average ticket of $500, that's $1,500/month in new revenue. Our full retainer is $1,000/month. The ROI is obvious.
+If you get 5 extra calls per month from better local SEO, and you close 3 of them at an average ticket of $500, that's $1,500/month in new revenue. My Get found service is a one-time $295. At a $500 average ticket, your first new job pays for it.
 
-One new HVAC system sale pays for our entire service for a year.
-
-[Get a free audit](#) and we'll show you exactly where you rank today and what it'll take to get to the top.
+[Get a free 20-minute checkup](/#contact) and I'll show you exactly where you rank today and what it'll take to get to the top.

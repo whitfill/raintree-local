@@ -75,4 +75,4 @@ Reviews compound like interest. 10 reviews make the next 10 easier (social proof
 
 At 2-3 per week, you'll have 100+ new reviews within a year. Combined with GBP optimization and local content, that's a transformed Google presence.
 
-[Get a free audit](#) and we'll show you how your review profile compares to your competitors — and set up a review system that runs on autopilot.
+[Get a free 20-minute checkup](/#contact) and I'll show you how your review profile compares to your competitors — and set up a review system that runs on autopilot.

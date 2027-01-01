@@ -92,4 +92,4 @@ The customers who find you through Google are pre-qualified. They know what you 
 
 The biggest mistake is waiting for the "right time" to start. Your competitors aren't optimizing their Google presence either — which means the first mover wins.
 
-[Get a free audit](#) and we'll show you exactly where your antique shop stands on Google and what it'll take to start getting found.
+[Get a free 20-minute checkup](/#contact) and I'll show you exactly where your antique shop stands on Google and what it'll take to start getting found.

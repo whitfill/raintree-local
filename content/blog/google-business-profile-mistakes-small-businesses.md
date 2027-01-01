@@ -55,4 +55,4 @@ Your business description is 750 characters to tell Google and customers what yo
 
 Every one of these mistakes is fixable in a single afternoon. But staying optimized month after month — posting consistently, responding to reviews, updating photos — is where most businesses fall off.
 
-That's exactly what we do at Raintree Local. [Get a free audit](#) and we'll show you exactly which of these mistakes are costing you calls.
+That's exactly what we do at Raintree Marketing Services. [Get a free 20-minute checkup](/#contact) and I'll show you exactly which of these mistakes are costing you calls.

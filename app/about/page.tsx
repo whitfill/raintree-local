@@ -42,6 +42,8 @@ export default function AboutPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <SiteNav />
 
+      <main>
+
       <section className="bg-forest-dark text-white pt-32 pb-16">
         <div className="max-w-3xl mx-auto px-6">
           <span className="text-brass-light text-xs font-bold uppercase tracking-[0.25em]">About</span>
@@ -87,6 +89,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      </main>
     </>
   );
 }

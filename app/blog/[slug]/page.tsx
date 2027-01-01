@@ -73,6 +73,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <SiteNav />
 
+      <main>
+
       <article className="max-w-3xl mx-auto px-6 pt-28 pb-16">
         <nav className="text-sm text-charcoal-light mb-6">
           <Link href="/blog" className="hover:text-forest">&larr; Back to Blog</Link>
@@ -118,6 +120,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           {" · "}<Link href="/#services" className="text-forest hover:underline">Services and prices</Link>
         </p>
       </section>
+      </main>
     </>
   );
 }

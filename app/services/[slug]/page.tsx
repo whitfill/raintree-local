@@ -62,6 +62,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <SiteNav />
 
+      <main>
+
       <section className="bg-forest-dark text-white pt-32 pb-16">
         <div className="max-w-4xl mx-auto px-6">
           <p className="text-white/70 text-sm mb-5">
@@ -141,6 +143,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </p>
         </div>
       </section>
+      </main>
     </>
   );
 }

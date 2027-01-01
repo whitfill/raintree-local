@@ -77,6 +77,8 @@ export default async function LocationPage({
 
       <SiteNav />
 
+      <main>
+
       {/* Hero */}
       <section className="relative bg-forest text-white pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 opacity-10" style={{ backgroundImage: "radial-gradient(circle at 20% 50%, #6B8A3A 0%, transparent 50%), radial-gradient(circle at 80% 50%, #96D2D2 0%, transparent 50%)" }} />
@@ -199,6 +201,8 @@ export default async function LocationPage({
           </a>
         </div>
       </section>
+
+      </main>
 
       {/* Footer */}
       <footer className="bg-forest-dark text-white/70 py-8">

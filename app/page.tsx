@@ -31,6 +31,8 @@ export default function HomePage() {
 
       <SiteNav />
 
+      <main>
+
       {/* ── Hero ─────────────────────────────────────────────────────────── */}
       <header className="relative bg-forest-dark text-white pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden border-b-4 border-brass">
         <div className="relative max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
@@ -260,6 +262,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      </main>
 
       {/* ── Footer ──────────────────────────────────────────────────────── */}
       <footer className="bg-forest-dark text-white/70 py-8 border-t border-white/5">

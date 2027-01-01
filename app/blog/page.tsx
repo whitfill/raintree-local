@@ -16,6 +16,8 @@ export default function BlogPage() {
     <>
       <SiteNav />
 
+      <main>
+
       <section className="max-w-4xl mx-auto px-6 pt-28 pb-16">
         <h1 className="text-3xl md:text-4xl font-bold text-charcoal mb-3">Blog</h1>
         <p className="text-charcoal-light text-lg mb-10">Local SEO strategies and tips for small businesses.</p>
@@ -35,6 +37,7 @@ export default function BlogPage() {
           ))}
         </div>
       </section>
+      </main>
     </>
   );
 }

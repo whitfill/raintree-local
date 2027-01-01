@@ -51,7 +51,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         mainEntityOfPage: url,
         url,
         articleSection: post.category,
-        image: `${SITE_URL}/opengraph-image.png`,
+        image: `${SITE_URL}/opengraph-image`,
         author: { "@id": PERSON_ID },
         publisher: { "@id": BUSINESS_ID },
       },

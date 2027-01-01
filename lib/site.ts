@@ -34,7 +34,7 @@ export function businessLd(extra: Record<string, unknown> = {}) {
     email: "mark@raintreems.com",
     telephone: PHONE_E164,
     sameAs: [GOOGLE_PROFILE_URL],
-    image: `${SITE_URL}/opengraph-image.png`,
+    image: `${SITE_URL}/opengraph-image`,
     founder: { "@id": PERSON_ID },
     areaServed: [
       { "@type": "City", name: "Bryan\u2013College Station" },

@@ -64,7 +64,7 @@ export default function HomePage() {
           <div id="pricing" className="grid md:grid-cols-3 gap-5">
             {PROBLEMS.map((s) => (
               <div key={s.slug} className="bg-white rounded-xl border border-brass/40 shadow-sm flex flex-col overflow-hidden">
-                <div className={`${s.color} text-white px-7 py-6 flex items-start gap-4`}><span className="text-brass-light shrink-0 mt-1"><Icon name={s.icon} size={32} /></span><h3 className="text-xl font-semibold leading-snug">&ldquo;{s.quote}&rdquo;</h3></div>
+                <div className={`${s.color} text-white px-7 py-6 flex items-start gap-4 md:min-h-[9.5rem]`}><span className="text-brass-light shrink-0 mt-1"><Icon name={s.icon} size={32} /></span><h3 className="text-xl font-semibold leading-snug">&ldquo;{s.quote}&rdquo;</h3></div>
                 <div className="p-7 flex flex-col grow">
                 <p className="text-xs font-bold uppercase tracking-wider text-charcoal-light">What it costs you</p>
                 <p className="text-charcoal-light mt-1 mb-4 leading-relaxed">{s.cost}</p>

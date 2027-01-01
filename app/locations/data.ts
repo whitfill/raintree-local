@@ -37,7 +37,7 @@ export const cities: CityData[] = [
       "Year-round retail in the Round Top area",
     ],
     localProblem:
-      "The biggest digital gap I see with Round Top vendors: a Google Business Profile that hasn't been updated since it was created, no Pinterest presence at all, and an Instagram that goes quiet between shows. Your buyers are searching year-round. Your digital presence should be working year-round.",
+      "The biggest digital gap I see with Round Top vendors: a Google Business Profile that hasn't been updated since it was created, a website that is old or missing, and a social feed that goes quiet between shows. Your buyers are looking you up year-round, so your online presence should work year-round.",
     faqs: [
       {
         q: "Do I need to be a show vendor to work with you?",
@@ -45,7 +45,7 @@ export const cities: CityData[] = [
       },
       {
         q: "What's the biggest digital gap you see with Round Top businesses?",
-        a: "Pinterest. Your buyers — 85% female, planning their trips months out — are actively using Pinterest to discover vendors before the show. Most Round Top vendors have no Pinterest presence at all. That's the fastest high-impact fix I make.",
+        a: "Usually an out-of-date Google Business Profile, plus a website that is old or hard to read on a phone. Buyers plan trips months ahead, so the fix that matters first is being easy to find and clearly described when they look you up.",
       },
       {
         q: "Can you help me show up on Google for Round Top searches?",
@@ -85,7 +85,7 @@ export const cities: CityData[] = [
     faqs: [
       {
         q: "Is local SEO actually worth it for a small business in BCS?",
-        a: "For most small businesses, yes — especially in service categories. When someone searches 'HVAC repair Bryan TX' or 'best brunch College Station,' the businesses that show up in the top 3 of Google Maps capture the vast majority of those clicks. Getting there requires GBP optimization, reviews, and local content — all of which we do.",
+        a: "For most small businesses, yes, especially in service categories. When someone searches 'HVAC repair Bryan TX' or 'best brunch College Station,' the businesses at the top of Google Maps get most of the attention. Getting there starts with a complete Google Business Profile, good reviews and a clear website, and that is what my Get found service covers.",
       },
       {
         q: "How competitive is the Bryan–College Station market for local search?",
@@ -125,11 +125,11 @@ export const cities: CityData[] = [
     faqs: [
       {
         q: "My business mostly serves locals — do I still need digital marketing?",
-        a: "Even businesses that are 80% local customers benefit from a strong Google presence. When locals search for a restaurant, a gift for someone, or a service provider, they're searching on Google. And if visitors are any part of your revenue, digital is non-negotiable.",
+        a: "Yes. Even if most of your customers are local, locals search on Google too, for a restaurant, a gift or a service provider. And if visitors are any part of your revenue, being easy to find matters even more.",
       },
       {
         q: "What's the fastest win for a Brenham small business?",
-        a: "Google Business Profile optimization. Most businesses in Brenham have incomplete profiles — missing hours, no recent photos, few reviews, no posts. A fully optimized GBP starts showing results within 30–60 days and costs nothing beyond the time to set it up right.",
+        a: "A complete Google Business Profile. Missing hours, old photos, few reviews and no recent posts are the most common gaps, and fixing them costs very little. Results depend on your category and competition, and I will tell you what to expect in the free checkup.",
       },
       {
         q: "Can you help with getting more Google reviews?",
@@ -169,11 +169,11 @@ export const cities: CityData[] = [
       },
       {
         q: "How long does it take to see results from local SEO?",
-        a: "Google Business Profile improvements typically show movement in 30–60 days. For organic search rankings, 3–6 months for meaningful progress. The businesses in Bastrop that start now will be well-positioned when the market gets more competitive.",
+        a: "Google Business Profile changes can show up fairly quickly, while organic search rankings take longer. How long depends on your category and competition, and I will give you an honest read on it in the free checkup.",
       },
       {
         q: "Do you do AI and automation consulting for service businesses?",
-        a: "Yes. My Put AI to Work service is a great fit for home services, professional services, and any business where the owner or team is handling customer communication manually. Automated follow-ups, AI-assisted scheduling, and basic chatbots can free up 5–10 hours a week for the typical service business.",
+        a: "Yes. My Put AI to work service is a good fit for home services, professional services, and any business where the owner or team handles customer messages by hand. Automated follow-ups and AI-assisted replies are common starting points. You pick one task and I set it up.",
       },
     ],
   },
@@ -201,11 +201,11 @@ export const cities: CityData[] = [
       "Spas and wellness businesses",
     ],
     localProblem:
-      "Fredericksburg's biggest underutilized digital channel: Pinterest. Visitors to the Hill Country are overwhelmingly using Pinterest in trip-planning mode — searching for 'Fredericksburg winery itinerary,' 'Fredericksburg shopping,' and 'Hill Country road trip.' The businesses with a curated Pinterest presence are getting discovered weeks before the trip. Most Fredericksburg businesses have no pins at all.",
+      "The biggest gap I see in Fredericksburg: visitors research their trips online, but many businesses have a thin Google Business Profile, an old website, and nothing AI tools can read to describe them. Visitors choose from what they can find and understand before they arrive.",
     faqs: [
       {
-        q: "Is Pinterest really worth it for a Fredericksburg business?",
-        a: "For tourism-dependent businesses, yes — it's one of the highest-ROI digital investments. Pinterest users in this demographic are actively searching for trip inspiration and saving places they plan to visit. A consistent Pinterest strategy puts your business in front of buyers 60–90 days before they arrive.",
+        q: "Should I be on Pinterest?",
+        a: "It can help, because visitors plan trips by saving ideas online. But Pinterest is not part of my three services. I start with what customers see first: your Google Business Profile, your website and how AI tools describe you. In the free checkup I will tell you whether Pinterest is worth adding for your business.",
       },
       {
         q: "How do I compete with the bigger wineries that have full marketing teams?",

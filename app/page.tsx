@@ -4,7 +4,7 @@ import ContactForm from "@/components/ContactForm";
 import Icon from "@/components/Icon";
 import { BRYAN_PHOTOS } from "@/lib/bryan-photos";
 import { WORK } from "@/lib/work";
-import { businessLd, personLd, SITE_URL, PHONE_E164, PHONE_DISPLAY } from "@/lib/site";
+import { businessLd, personLd, SITE_URL, PHONE_E164, PHONE_DISPLAY, GOOGLE_PROFILE_URL } from "@/lib/site";
 
 
 const FAQS = [
@@ -278,6 +278,7 @@ export default function HomePage() {
           </div>
           <div className="flex items-center gap-6">
             <a href="/blog" className="hover:text-white/60 transition-colors">Blog</a>
+            <a href={GOOGLE_PROFILE_URL} rel="noopener" className="hover:text-rain transition-colors">Google reviews</a>
             <a href={`tel:${PHONE_E164}`} className="hover:text-rain transition-colors">{PHONE_DISPLAY}</a>
             <a href="mailto:mark@raintreems.com" className="hover:text-rain transition-colors">mark@raintreems.com</a>
             <span>&copy; {new Date().getFullYear()}</span>

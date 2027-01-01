@@ -1,5 +1,6 @@
 export const SITE_URL = "https://www.raintreems.com";
 export const BUSINESS_ID = `${SITE_URL}/#business`;
+export const GOOGLE_PROFILE_URL = "https://share.google/2MlT42JfNBPWM2MDJ";
 export const PHONE_E164 = "+19799775900";
 export const PHONE_DISPLAY = "(979) 977-5900";
 export const PERSON_ID = `${SITE_URL}/#mark-whitfill`;
@@ -32,6 +33,7 @@ export function businessLd(extra: Record<string, unknown> = {}) {
     url: SITE_URL,
     email: "mark@raintreems.com",
     telephone: PHONE_E164,
+    sameAs: [GOOGLE_PROFILE_URL],
     image: `${SITE_URL}/opengraph-image.png`,
     founder: { "@id": PERSON_ID },
     areaServed: [

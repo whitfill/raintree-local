@@ -2,6 +2,7 @@ import Image from "next/image";
 import SiteNav from "@/components/SiteNav";
 import ContactForm from "@/components/ContactForm";
 import Icon from "@/components/Icon";
+import { BRYAN_PHOTOS } from "@/lib/bryan-photos";
 import { businessLd, personLd, SITE_URL } from "@/lib/site";
 
 const WORK = [
@@ -160,6 +161,11 @@ export default function HomePage() {
               </div>
             ))}
           </div>
+        </div>
+        <div className="max-w-5xl mx-auto px-6 mt-10 grid grid-cols-3 gap-3">
+          {[BRYAN_PHOTOS[0], BRYAN_PHOTOS[2], BRYAN_PHOTOS[1]].map((p) => (
+            <Image key={p.src} src={p.src} alt={p.alt} width={p.width} height={p.height} sizes="(min-width: 1024px) 330px, 33vw" className="w-full aspect-[4/3] object-cover rounded-xl border border-forest/10" style={{ objectPosition: p.position }} />
+          ))}
         </div>
       </section>
 

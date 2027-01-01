@@ -1,6 +1,8 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import Image from "next/image";
 import SiteNav from "@/components/SiteNav";
+import { BRYAN_PHOTOS } from "@/lib/bryan-photos";
 import { cities, getCityBySlug } from "../data";
 import { businessLd, personLd, SITE_URL } from "@/lib/site";
 
@@ -112,6 +114,22 @@ export default async function LocationPage({
           </div>
         </div>
       </section>
+
+      {data.slug === "bryan-college-station" && (
+        <section className="pb-16">
+          <div className="max-w-4xl mx-auto px-6">
+            <div className="grid grid-cols-2 gap-3">
+              {BRYAN_PHOTOS.map((p) => (
+                <figure key={p.src} className="overflow-hidden rounded-xl border border-forest/10 bg-off-white">
+                  <Image src={p.src} alt={p.alt} width={p.width} height={p.height} sizes="(min-width: 896px) 440px, 50vw" className="w-full aspect-[4/3] object-cover" style={{ objectPosition: p.position }} />
+                  <figcaption className="px-3 py-2 text-xs text-charcoal-light">{p.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+            <p className="text-xs text-charcoal-light mt-3">Downtown Bryan, photographed by Mark Whitfill.</p>
+          </div>
+        </section>
+      )}
 
       {/* The Problem */}
       <section className="bg-forest/5 py-16">

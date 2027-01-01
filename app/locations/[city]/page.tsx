@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import SiteNav from "@/components/SiteNav";
 import { BRYAN_PHOTOS } from "@/lib/bryan-photos";
+import { PROBLEMS } from "@/lib/problems";
 import { cities, getCityBySlug } from "../data";
 import { businessLd, personLd, SITE_URL } from "@/lib/site";
 
@@ -92,13 +93,14 @@ export default async function LocationPage({
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-6 max-w-3xl">
             {data.h1}
           </h1>
-          <p className="text-lg text-white/70 mb-4">{data.tagline}</p>
+          <p className="text-lg text-white/80 mb-4">Website old or missing? Not showing up on Google or ChatGPT? Buried in repetitive work? I fix that for {data.city} businesses in plain English, with the price up front.</p>
+          <p className="text-sm text-white/70 mb-4">{data.tagline}</p>
           <div className="flex flex-col sm:flex-row gap-4 mt-8">
             <a href="/#contact" className="inline-block bg-gold text-forest-dark px-7 py-4 rounded-xl font-bold text-base hover:bg-gold-dark transition-colors shadow-lg">
               Get a free 20-minute checkup &rarr;
             </a>
             <a href="#services" className="inline-block bg-white/15 border border-white/30 text-white px-7 py-4 rounded-xl font-bold text-base hover:bg-white/25 transition-colors">
-              See prices
+              See the three fixes
             </a>
           </div>
           <p className="text-sm text-white/70 mt-5">No obligation. Simple, low prices.</p>
@@ -108,7 +110,7 @@ export default async function LocationPage({
       {/* Local Intro */}
       <section className="py-20">
         <div className="max-w-3xl mx-auto px-6">
-          <span className="text-forest text-xs font-semibold uppercase tracking-[0.2em]">Why {data.city}</span>
+          <span className="text-forest text-xs font-semibold uppercase tracking-[0.2em]">{data.city}</span>
           <div className="mt-4 space-y-5 text-charcoal-light text-lg leading-relaxed">
             {data.intro.map((p, i) => (
               <p key={i}>{p}</p>
@@ -133,8 +135,27 @@ export default async function LocationPage({
         </section>
       )}
 
+      {/* Problems and fixes */}
+      <section id="services" className="py-16 bg-forest/5 scroll-mt-16">
+        <div className="max-w-5xl mx-auto px-6">
+          <h2 className="text-3xl font-bold text-charcoal mb-2 text-center">Which of these sounds like you?</h2>
+          <p className="text-charcoal-light text-center mb-10">Pick the one that&apos;s costing you the most. Start small.</p>
+          <div className="grid md:grid-cols-3 gap-5">
+            {PROBLEMS.map((p) => (
+              <div key={p.slug} className="bg-white rounded-xl border border-forest/15 p-6 flex flex-col">
+                <h3 className="text-lg font-bold text-charcoal leading-snug">&ldquo;{p.quote}&rdquo;</h3>
+                <p className="text-charcoal-light text-sm mt-3 leading-relaxed"><strong className="text-charcoal">It costs you:</strong> {p.cost}</p>
+                <p className="text-charcoal-light text-sm mt-3 leading-relaxed"><strong className="text-charcoal">What I do:</strong> {p.fix}</p>
+                <p className="text-3xl font-bold text-forest mt-auto pt-5">{p.price}<span className="text-sm font-normal text-charcoal-light">{p.term}</span></p>
+                <a href={`/services/${p.slug}`} className="mt-2 text-forest font-semibold text-sm hover:underline">What is included &rarr;</a>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* The Problem */}
-      <section className="bg-forest/5 py-16">
+      <section className="py-16">
         <div className="max-w-3xl mx-auto px-6">
           <span className="text-forest text-xs font-semibold uppercase tracking-[0.2em]">The Gap</span>
           <h2 className="text-2xl font-bold text-charcoal mt-3 mb-5">What I see most in {data.city}</h2>
@@ -145,7 +166,7 @@ export default async function LocationPage({
       {/* Business Types */}
       <section className="py-20">
         <div className="max-w-4xl mx-auto px-6">
-          <div className="grid md:grid-cols-2 gap-12 items-start">
+          <div className="grid gap-12 items-start">
             <div>
               <span className="text-forest text-xs font-semibold uppercase tracking-[0.2em]">Who I Serve</span>
               <h2 className="text-2xl font-bold text-charcoal mt-3 mb-6">{data.city} businesses I work with</h2>
@@ -158,21 +179,7 @@ export default async function LocationPage({
                 ))}
               </ul>
             </div>
-            <div className="bg-white rounded-2xl p-8 border border-forest/10 shadow-sm">
-              <span className="text-forest text-xs font-semibold uppercase tracking-[0.2em]">Why It Works</span>
-              <p className="text-charcoal-light leading-relaxed mt-4 text-lg">{data.localWhy}</p>
-            </div>
           </div>
-        </div>
-      </section>
-
-      {/* Services */}
-      <section id="services" className="py-20 bg-forest/5">
-        <div className="max-w-3xl mx-auto px-6 text-center">
-          <h2 className="text-3xl font-bold text-charcoal mb-5">Simple prices</h2>
-          <p className="text-lg text-charcoal-light leading-relaxed">
-            Website $195 to start, then $49 a month for hosting and maintenance. Get found on Google and AI search $295. Put AI to work $295.
-          </p>
         </div>
       </section>
 

@@ -10,7 +10,6 @@ export interface CityData {
   intro: string[];
   businessTypes: string[];
   localProblem: string;
-  localWhy: string;
   faqs: { q: string; a: string }[];
 }
 
@@ -19,16 +18,14 @@ export const cities: CityData[] = [
     slug: "round-top",
     city: "Round Top",
     state: "TX",
-    metaTitle: "Digital Marketing for Round Top Vendors & Businesses | Raintree",
+    metaTitle: "Round Top Websites & Google Help: Stay Found Between Shows | Raintree",
     metaDescription:
-      "Raintree Marketing Services helps Round Top antique vendors, boutiques, and lodging businesses stay visible online between shows. Start with a free 20-minute checkup.",
+      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Round Top businesses, priced up front. Free 20-minute checkup.",
     canonical: "https://www.raintreems.com/locations/round-top",
-    h1: "Round Top businesses don't stop needing customers when the show ends.",
-    tagline: "Serving Round Top, TX — antique vendors, boutiques, lodging, and more.",
+    h1: "The show ends. Can customers still find you?",
+    tagline: "Round Top, TX: antique vendors, boutiques, lodging and more.",
     intro: [
-      "The show runs twice a year. The internet runs every day. If your business only exists in buyers' minds during the Spring and Fall shows, you're leaving serious revenue on the table during the 300 days in between.",
-      "Round Top buyers — mostly women, planning-oriented, willing to drive 3 hours for the right find — are searching on Google and Pinterest months before they ever set foot on the show grounds. If your Google Business Profile is incomplete, your website is outdated, or you have no Pinterest presence, they're finding your competitors instead.",
-      "Raintree Marketing Services is based in Central Texas. I built my business inside the Round Top community. I know the show rhythm, the vendor landscape, and exactly what buyers search before a trip out here. This isn't generic marketing advice — it's specific to your market.",
+      "The shows run twice a year, but people look you up all year. If your website is out of date, your Google listing is half-filled out, or AI tools don't mention you, buyers planning a trip find someone else. I know the show rhythm and the vendor landscape from the inside, so the fixes fit how Round Top businesses actually work.",
     ],
     businessTypes: [
       "Antique and vintage dealers",
@@ -41,8 +38,6 @@ export const cities: CityData[] = [
     ],
     localProblem:
       "The biggest digital gap I see with Round Top vendors: a Google Business Profile that hasn't been updated since it was created, no Pinterest presence at all, and an Instagram that goes quiet between shows. Your buyers are searching year-round. Your digital presence should be working year-round.",
-    localWhy:
-      "I run Round Top Finder — the most comprehensive directory of Round Top vendors and venues — which means I have real data on how buyers search for businesses like yours. I know which search terms drive show traffic, what buyers look at before making the drive, and how to position your business to capture that intent before the competition does.",
     faqs: [
       {
         q: "Do I need to be a show vendor to work with you?",
@@ -67,16 +62,14 @@ export const cities: CityData[] = [
     slug: "bryan-college-station",
     city: "Bryan–College Station",
     state: "TX",
-    metaTitle: "Local SEO & Digital Marketing for Bryan–College Station | Raintree",
+    metaTitle: "Can Bryan–College Station Customers Find You? Websites, Google & AI Help | Raintree",
     metaDescription:
-      "Raintree Marketing Services helps Bryan–College Station small businesses compete on Google against chains and bigger agencies. Free 20-minute checkup.",
+      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Bryan–College Station businesses, priced up front. Free 20-minute checkup.",
     canonical: "https://www.raintreems.com/locations/bryan-college-station",
-    h1: "Bryan–College Station small businesses are fighting for the same Google spots. Here's how to win.",
-    tagline: "Serving Bryan–College Station, TX — local businesses ready to compete.",
+    h1: "Can customers in Bryan–College Station find you?",
+    tagline: "Bryan–College Station, TX: local businesses that want to be found.",
     intro: [
-      "Bryan–College Station is a market with a real tension: 250,000 people in the metro, heavy foot traffic from the university, and a growing local business community — competing against chains, franchises, and businesses with real marketing budgets. If you're a small business without a dedicated marketing team, you're getting outranked by businesses that spend more on ads in a week than you do in a year.",
-      "But local SEO is the equalizer. A well-optimized Google Business Profile, the right content strategy, and consistent local signals can put an independent restaurant, service business, or boutique in front of buyers who specifically want to support local — and there are a lot of them in Aggieland.",
-      "Raintree Marketing Services works with small businesses in the Brazos Valley who need big-company digital strategy without the agency overhead. I move fast, I'm specific, and my prices are simple.",
+      "I live in Bryan. When someone here needs a restaurant, a plumber or a gift, they look on their phone, and a lot of local businesses are missing, out of date or buried when it happens. I help with the three problems I hear most, and I tell you the price before I start.",
     ],
     businessTypes: [
       "Restaurants and food & beverage",
@@ -88,9 +81,7 @@ export const cities: CityData[] = [
       "Event venues and caterers",
     ],
     localProblem:
-      "The most common issue I see with BCS small businesses: a Google Business Profile that's half-complete, fewer than 20 reviews, and no strategy for asking customers to leave one. Meanwhile, a competitor with the same quality of service has 200 reviews and shows up first. Reviews and GBP optimization are the fastest wins in this market.",
-    localWhy:
-      "The Brazos Valley market rewards consistency. Buyers here are loyal when they find a business they trust — they come back, they refer friends, and they leave reviews. The businesses that win long-term in Bryan–College Station are the ones who invest in showing up well on Google and making it easy for happy customers to tell others. We build that system.",
+      "The most common issue I see with Bryan–College Station small businesses: a Google Business Profile that is only half filled out, few reviews, and no plan for asking happy customers to leave one. Meanwhile a competitor with the same quality of work has many more reviews and shows up first. A complete profile and more reviews are the fastest wins in this market.",
     faqs: [
       {
         q: "Is local SEO actually worth it for a small business in BCS?",
@@ -111,16 +102,14 @@ export const cities: CityData[] = [
     slug: "brenham",
     city: "Brenham",
     state: "TX",
-    metaTitle: "Digital Marketing for Brenham Small Businesses | Raintree",
+    metaTitle: "Can Brenham Customers Find You? Websites & Google Help | Raintree",
     metaDescription:
-      "Raintree Marketing Services helps Brenham boutiques, restaurants, B&Bs, and local businesses get found online. Free 20-minute checkup.",
+      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Brenham businesses, priced up front. Free 20-minute checkup.",
     canonical: "https://www.raintreems.com/locations/brenham",
-    h1: "Brenham visitors plan their trips before they leave home. Is your business easy to find?",
-    tagline: "Serving Brenham, TX — boutiques, lodging, dining, and local retail.",
+    h1: "Visitors plan before they drive in. Can they find you?",
+    tagline: "Brenham, TX: boutiques, lodging, dining and local retail.",
     intro: [
-      "Brenham draws visitors from Houston, Austin, and Dallas who are looking for a slower weekend — the downtown shops, the Blue Bell Creameries, the antique stores, the B&Bs. These buyers don't just show up. They search. They read Google reviews. They look up businesses on Instagram. They pin places to their Pinterest boards months before the trip.",
-      "If your business in Brenham doesn't show up when those searches happen, you're invisible to the exact customers most likely to spend money with you. And in a market this size, the difference between showing up on page one of Google and not showing up at all can be measured in real revenue.",
-      "I work with Brenham businesses that are good at what they do but haven't had time — or known where to start — with digital. I find the gaps fast, prioritize what actually moves the needle, and deliver a plan you can act on in days, not months.",
+      "Many of your customers decide where to shop, stay and eat before they ever reach Main Street. If your website is old and your Google listing is thin, they book the business they can find. I help Brenham businesses that are good at what they do but haven't had time to sort out the online side.",
     ],
     businessTypes: [
       "Boutiques and specialty retail",
@@ -133,8 +122,6 @@ export const cities: CityData[] = [
     ],
     localProblem:
       "The most common gap I see in Brenham: businesses with loyal local customers but almost no online presence for visitors who don't already know them. A new couple planning a day trip from Houston is searching on Google — and they're booking the B&B and the lunch spot that shows up, not the one they'd find if they drove down Main Street.",
-    localWhy:
-      "Brenham's tourism economy depends on first-time visitors becoming repeat visitors. The businesses that convert casual Google searches into loyal customers are the ones with complete Google Business Profiles, consistent reviews, and content that shows up when buyers are in planning mode. We build that infrastructure.",
     faqs: [
       {
         q: "My business mostly serves locals — do I still need digital marketing?",
@@ -155,16 +142,14 @@ export const cities: CityData[] = [
     slug: "bastrop",
     city: "Bastrop",
     state: "TX",
-    metaTitle: "Digital Marketing for Bastrop Small Businesses | Raintree",
+    metaTitle: "Can Bastrop Customers Find You? Websites & Google Help | Raintree",
     metaDescription:
-      "Raintree Marketing Services helps Bastrop's fast-growing small business community get found online. Free 20-minute checkup.",
+      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Bastrop businesses, priced up front. Free 20-minute checkup.",
     canonical: "https://www.raintreems.com/locations/bastrop",
-    h1: "Bastrop is growing fast. Your digital presence should be growing with it.",
-    tagline: "Serving Bastrop, TX — local businesses in a fast-growing community.",
+    h1: "Bastrop is growing. Can new customers find you?",
+    tagline: "Bastrop, TX: local businesses in a growing community.",
     intro: [
-      "Bastrop is one of the fastest-growing communities in Central Texas. New residents are arriving from Austin every month, and they're looking for local restaurants, services, contractors, shops, and everything else that makes a place feel like home. The businesses that establish a strong digital presence now — before the market gets crowded — will own those search results for years.",
-      "The challenge is that most established Bastrop businesses built their reputation on word of mouth and haven't needed to think about digital. That worked in a slower-growth environment. As more businesses open and more transplants arrive with higher digital expectations, the businesses that show up on Google and have recent reviews are the ones that win the new customer.",
-      "I work with Bastrop businesses that are ready to take their digital presence seriously — before a competitor with a bigger marketing budget takes the spot they should own.",
+      "Newcomers to Bastrop don't have a neighbor to ask, so they search on Google and ChatGPT. If your website is old or missing and your listing is thin, they find someone else. I help Bastrop businesses fix that with simple work at a set price.",
     ],
     businessTypes: [
       "Restaurants and food & beverage",
@@ -177,8 +162,6 @@ export const cities: CityData[] = [
     ],
     localProblem:
       "The biggest opportunity in Bastrop right now: most established local businesses are underoptimized for search, while new residents are searching constantly. Whoever gets to the top of Google Maps for their category first tends to stay there. The cost of waiting is market position that's hard to recover once a competitor claims it.",
-    localWhy:
-      "New residents in a fast-growing market are actively searching for businesses they can trust. They don't have word-of-mouth networks yet — so they rely entirely on Google reviews, social proof, and what shows up when they search. Businesses that invest in digital now are setting up a referral engine that compounds over time.",
     faqs: [
       {
         q: "My business has been here for years and does fine on referrals. Why do I need this?",
@@ -199,16 +182,14 @@ export const cities: CityData[] = [
     slug: "fredericksburg",
     city: "Fredericksburg",
     state: "TX",
-    metaTitle: "Digital Marketing for Fredericksburg Small Businesses | Raintree",
+    metaTitle: "Fredericksburg Websites & Google Help: Get Found by Visitors | Raintree",
     metaDescription:
-      "Raintree Marketing Services helps Fredericksburg wineries, boutiques, B&Bs, and restaurants capture more of the visitors already looking for them online. Free 20-minute checkup.",
+      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Fredericksburg businesses, priced up front. Free 20-minute checkup.",
     canonical: "https://www.raintreems.com/locations/fredericksburg",
-    h1: "Fredericksburg visitors research their trips for weeks. Is your business showing up when they search?",
-    tagline: "Serving Fredericksburg, TX — wineries, boutiques, lodging, and dining.",
+    h1: "Visitors research for weeks. Do you show up?",
+    tagline: "Fredericksburg, TX: wineries, boutiques, lodging and dining.",
     intro: [
-      "Fredericksburg draws over two million visitors a year. They come for the wineries, the shopping, the German history, and the Hill Country setting. And almost every one of them plans their trip online first — searching for the best wineries, reading Yelp and Google reviews, browsing Instagram, and saving places to Pinterest boards labeled 'Fredericksburg trip' weeks before they load up the car.",
-      "The businesses that capture those visitors are the ones with complete Google Business Profiles, recent high-quality photos, strong review counts, and — especially — a Pinterest presence built for the trip-planning mindset. The buyers in this market are highly visual, plan-oriented women who make the restaurant and shopping decisions for the group. Pinterest is underutilized by most Fredericksburg businesses and it's one of the fastest wins available.",
-      "Raintree Marketing Services brings the same approach I've applied to Round Top's tourism-driven businesses to the Fredericksburg market. Your buyers are the same profile. The digital gaps are the same. The fixes are specific and fast.",
+      "Visitors plan a Fredericksburg trip online before they arrive, and the businesses they can find are the ones they visit. I help with the website, the Google listing and the AI answers so planning visitors can find you. Fredericksburg is outside my home area, so I'm glad to talk it through first.",
     ],
     businessTypes: [
       "Wineries and tasting rooms",
@@ -221,8 +202,6 @@ export const cities: CityData[] = [
     ],
     localProblem:
       "Fredericksburg's biggest underutilized digital channel: Pinterest. Visitors to the Hill Country are overwhelmingly using Pinterest in trip-planning mode — searching for 'Fredericksburg winery itinerary,' 'Fredericksburg shopping,' and 'Hill Country road trip.' The businesses with a curated Pinterest presence are getting discovered weeks before the trip. Most Fredericksburg businesses have no pins at all.",
-    localWhy:
-      "Tourism-driven markets reward visibility at the planning stage. By the time a buyer is on Main Street, they've already decided where they're eating lunch and which boutiques they're hitting. Winning in Fredericksburg means showing up during trip planning — on Google, on Pinterest, and on Instagram — not just when they've already arrived. I build the digital presence that captures them early.",
     faqs: [
       {
         q: "Is Pinterest really worth it for a Fredericksburg business?",

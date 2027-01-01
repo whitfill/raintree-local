@@ -12,5 +12,5 @@ export function generateStaticParams() {
 export default async function Image({ params }: { params: Promise<{ city: string }> }) {
   const { city } = await params;
   const c = getCityBySlug(city);
-  return ogImage({ kicker: `${c?.city ?? "Central Texas"}, ${c?.state ?? "TX"}`, title: c ? `Websites, SEO and AI help for ${c.city} businesses` : "Raintree Marketing Services" });
+  return ogImage({ kicker: `${c?.city ?? "Central Texas"}, ${c?.state ?? "TX"}`, title: c ? `Can customers find you? Websites, Google and AI help in ${c.city}` : "Raintree Marketing Services" });
 }

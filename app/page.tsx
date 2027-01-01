@@ -3,6 +3,7 @@ import SiteNav from "@/components/SiteNav";
 import ContactForm from "@/components/ContactForm";
 import Icon from "@/components/Icon";
 import { BRYAN_PHOTOS } from "@/lib/bryan-photos";
+import { PROBLEMS } from "@/lib/problems";
 import { WORK } from "@/lib/work";
 import { businessLd, personLd, SITE_URL, PHONE_E164, PHONE_DISPLAY, GOOGLE_PROFILE_URL } from "@/lib/site";
 
@@ -11,6 +12,7 @@ const FAQS = [
               { q: "What happens in the free checkup?", a: "We spend 20 minutes looking at how your business shows up on Google and in AI answers, and I tell you the first thing I would fix. No obligation." },
               { q: "What is AEO?", a: "Answer engine optimization. It means setting up your information so tools like ChatGPT and Google's AI answers can understand your business and mention it." },
               { q: "Do I have to sign up for a monthly plan?", a: "Only for a website: $195 to start, then $49 a month for hosting and maintenance, month to month. Get found and Put AI to work are one-time prices." },
+              { q: "Not sure which of the three I need?", a: "Start with the free checkup. Tell me what is bugging you and I will tell you which one to start with." },
               { q: "What if my project is bigger than these?", a: "I will give you a fixed price in writing before any work starts." },
               { q: "Do you only work in Bryan and College Station?", a: "That is home, and where I focus. I am glad to talk with businesses elsewhere in Central Texas." },
 ];
@@ -38,8 +40,8 @@ export default function HomePage() {
         <div className="relative max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <p className="text-brass-light text-xs font-bold uppercase tracking-[0.25em] mb-5 flex items-center gap-3"><span className="h-px w-12 bg-brass" />Bryan–College Station</p>
-            <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">Websites and AI help for local businesses, in plain English.</h1>
-            <p className="text-lg text-white/80 mb-8">Get a website that works, show up when people ask Google or ChatGPT, and hand your most repetitive task to AI. Simple prices, no jargon.</p>
+            <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">Can customers find you?</h1>
+            <p className="text-lg text-white/80 mb-8">If your website is old, Google and ChatGPT don&apos;t mention you, or busywork eats your week, I can fix it. Plain English, a price before I start, and no jargon.</p>
             <div className="flex flex-col sm:flex-row gap-3">
               <a href="#contact" className="text-center bg-brass text-forest-dark px-7 py-4 rounded-md font-bold hover:bg-brass-light">Get a free 20-minute checkup</a>
               <a href="#work" className="text-center border border-brass-light/60 px-7 py-4 rounded-md font-bold hover:bg-white/10">See sites I&apos;ve built</a>
@@ -52,28 +54,28 @@ export default function HomePage() {
         </div>
       </header>
 
-      {/* ── Services ─────────────────────────────────────────────────────── */}
+      {/* ── Problems and fixes ───────────────────────────────────────────── */}
       <section id="services" className="py-20 bg-off-white scroll-mt-16">
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-charcoal">What I do</h2>
-            <p className="text-charcoal-light mt-3 text-lg">Pick one. Start small.</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-charcoal">Which of these sounds like you?</h2>
+            <p className="text-charcoal-light mt-3 text-lg">Pick the one that&apos;s costing you the most. Start small.</p>
           </div>
           <div id="pricing" className="grid md:grid-cols-3 gap-5">
-            {[
-              { slug: "websites", title: "A website that works", icon: "window", color: "bg-forest", price: "$195", term: " to start, then $49/month", body: "A clean, fast site that looks right on a phone and tells people what you do.", items: ["Up to 5 pages", "Contact and map details", "Set up so Google can find it"] },
-              { slug: "seo-aeo", title: "Get found", icon: "search", color: "bg-teal-deep", price: "$295", body: "Show up when people ask Google or ChatGPT for a business like yours.", items: ["Google Business Profile tune-up", "SEO basics for your site", "AEO: answers AI tools can read"] },
-              { slug: "ai-help", title: "Put AI to work", icon: "spark", color: "bg-clay", price: "$295", body: "Pick the task that eats your week and I set up AI to help with it.", items: ["One task, such as inquiries or follow-ups", "Uses tools you can afford", "A short how-to for your team"] },
-            ].map((s) => (
-              <div key={s.title} className="bg-white rounded-xl border border-brass/40 shadow-sm flex flex-col overflow-hidden">
-                <div className={`${s.color} text-white px-7 py-6 flex items-center gap-4`}><span className="text-brass-light"><Icon name={s.icon} size={36} /></span><h3 className="text-2xl font-semibold">{s.title}</h3></div>
+            {PROBLEMS.map((s) => (
+              <div key={s.slug} className="bg-white rounded-xl border border-brass/40 shadow-sm flex flex-col overflow-hidden">
+                <div className={`${s.color} text-white px-7 py-6 flex items-start gap-4`}><span className="text-brass-light shrink-0 mt-1"><Icon name={s.icon} size={32} /></span><h3 className="text-xl font-semibold leading-snug">&ldquo;{s.quote}&rdquo;</h3></div>
                 <div className="p-7 flex flex-col grow">
-                <p className="text-4xl font-bold text-forest">{s.price}<span className="text-sm font-normal text-charcoal-light">{s.term ?? " one time"}</span></p>
-                <p className="text-charcoal-light mt-3 mb-4 leading-relaxed">{s.body}</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-charcoal-light">What it costs you</p>
+                <p className="text-charcoal-light mt-1 mb-4 leading-relaxed">{s.cost}</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-charcoal-light">What I do</p>
+                <p className="text-charcoal-light mt-1 mb-4 leading-relaxed">{s.fix}</p>
+                <p className="text-xs font-bold uppercase tracking-wider text-charcoal-light mb-2">What you get</p>
                 <ul className="space-y-2 text-sm text-charcoal-light mb-6">
-                  {s.items.map((i) => <li key={i} className="flex gap-2"><span className="text-forest">✓</span>{i}</li>)}
+                  {s.get.map((i) => <li key={i} className="flex gap-2"><span className="text-forest">✓</span>{i}</li>)}
                 </ul>
-                <a href={`/services/${s.slug}`} className="mt-auto mb-3 block text-center text-forest font-semibold text-sm hover:underline">What is included &rarr;</a>
+                <p className="text-4xl font-bold text-forest mt-auto">{s.price}<span className="text-sm font-normal text-charcoal-light">{s.term}</span></p>
+                <a href={`/services/${s.slug}`} className="mt-3 mb-3 block text-center text-forest font-semibold text-sm hover:underline">What is included &rarr;</a>
                 <a href="#contact" className="block text-center border-2 border-forest text-forest py-2.5 rounded-xl font-bold text-sm hover:bg-forest hover:text-white transition-colors">Ask about this</a>
                 </div>
               </div>
@@ -92,7 +94,7 @@ export default function HomePage() {
       <section id="work" className="py-20 bg-white scroll-mt-16">
         <div className="max-w-6xl mx-auto px-6">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-charcoal">Sites I&apos;ve built</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-charcoal">Proof it works: sites I&apos;ve built</h2>
             <p className="text-charcoal-light mt-3 text-lg">These are live. Open any of them.</p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -135,7 +137,7 @@ export default function HomePage() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="text-center mb-12">
             <span className="text-charcoal-light text-xs font-bold uppercase tracking-[0.25em]">Who I Work With</span>
-            <h2 className="text-2xl md:text-3xl font-bold text-charcoal mt-3">Built for Bryan–College Station businesses.</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-charcoal mt-3">Built for Bryan–College Station businesses like yours.</h2>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
@@ -236,7 +238,7 @@ export default function HomePage() {
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div>
               <span className="text-brass-light text-xs font-bold uppercase tracking-[0.25em]">Free checkup</span>
-              <h2 className="text-3xl font-bold mt-3 mb-4">Tell me what you need.</h2>
+              <h2 className="text-3xl font-bold mt-3 mb-4">Tell me what&apos;s bugging you.</h2>
               <p className="text-white/70 leading-relaxed mb-6">Tell me about your business and what is bugging you. I&apos;ll get back to you within one business day.</p>
               <div className="space-y-3 text-sm text-white/60">
                 <p>📞 <a href={`tel:${PHONE_E164}`} className="hover:text-white">{PHONE_DISPLAY}</a></p>

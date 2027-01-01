@@ -21,16 +21,16 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.raintreems.com"),
-  title: "Websites, SEO & AI Help in Bryan–College Station | Raintree",
+  title: "Can Customers Find You? Bryan–College Station Websites, Google & AI Help",
   description:
-    "Websites, SEO, AEO and practical AI help for Bryan–College Station businesses. Simple, low prices and a free 20-minute checkup.",
+    "Website old or missing? Can't be found on Google or ChatGPT? Buried in repetitive work? Simple fixes for Bryan–College Station businesses, priced up front. Free 20-minute checkup.",
   alternates: {
     canonical: "https://www.raintreems.com",
   },
   openGraph: {
-    title: "Websites and AI Help | Raintree Marketing Services",
+    title: "Can customers find you? | Raintree Marketing Services",
     description:
-      "Websites, search and AI help for local businesses, in plain English. Free 20-minute checkup.",
+      "Website old or missing? Not showing up on Google or ChatGPT? Buried in repetitive work? Simple fixes for local businesses, priced up front. Free 20-minute checkup.",
     url: "https://www.raintreems.com",
     type: "website",
     siteName: "Raintree Marketing Services",

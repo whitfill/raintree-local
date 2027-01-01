@@ -3,7 +3,7 @@ export const BUSINESS_ID = `${SITE_URL}/#business`;
 export const PERSON_ID = `${SITE_URL}/#mark-whitfill`;
 
 // Bump when the home page or location pages change in a meaningful way (used for sitemap lastmod).
-export const SITE_LAST_UPDATED = "2026-12-30";
+export const SITE_LAST_UPDATED = "2026-12-31";
 
 export const OFFERS = [
   { name: "A website that works", description: "A clean, fast site of up to 5 pages, set up so Google can find it. Hosting and maintenance included.", price: "195", note: "Then $49/month for hosting and maintenance" },
@@ -16,7 +16,7 @@ export const personLd = {
   "@id": PERSON_ID,
   name: "Mark Whitfill",
   jobTitle: "Founder",
-  url: SITE_URL,
+  url: `${SITE_URL}/about`,
   worksFor: { "@id": BUSINESS_ID },
   knowsAbout: ["Local SEO", "Answer engine optimization", "Google Business Profile", "Small business websites", "AI tools for small business"],
 };

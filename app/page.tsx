@@ -3,16 +3,9 @@ import SiteNav from "@/components/SiteNav";
 import ContactForm from "@/components/ContactForm";
 import Icon from "@/components/Icon";
 import { BRYAN_PHOTOS } from "@/lib/bryan-photos";
+import { WORK } from "@/lib/work";
 import { businessLd, personLd, SITE_URL } from "@/lib/site";
 
-const WORK = [
-  { name: "Round Top Finder", img: "round-top-finder", url: "https://roundtopfinder.com", text: "Visitor guide and search for the Round Top antique show." },
-  { name: "Brimfield Finder", img: "brimfield-finder", url: "https://brimfieldfinder.com", text: "Show guide with a map that works with no signal." },
-  { name: "Raintree POS", img: "raintree-pos", url: "https://4raintree.com", text: "Point-of-sale software for antique malls." },
-  { name: "Raintree Networks", img: "raintree-networks", url: "https://raintreenetworks.com", text: "Business site for Starlink, networking and phone services." },
-  { name: "Aunt Paula", img: "aunt-paula", url: "https://auntpaula.org", text: "A Bible reading site with room for hard questions." },
-  { name: "Houston Cards", img: "houston-cards", url: "https://baseball.markwhitfill.com", text: "Baseball history and a card collection checklist." },
-];
 
 const FAQS = [
               { q: "What happens in the free checkup?", a: "We spend 20 minutes looking at how your business shows up on Google and in AI answers, and I tell you the first thing I would fix. No obligation." },
@@ -66,9 +59,9 @@ export default function HomePage() {
           </div>
           <div id="pricing" className="grid md:grid-cols-3 gap-5">
             {[
-              { title: "A website that works", icon: "window", color: "bg-forest", price: "$195", term: " to start, then $49/month", body: "A clean, fast site that looks right on a phone and tells people what you do.", items: ["Up to 5 pages", "Contact and map details", "Set up so Google can find it"] },
-              { title: "Get found", icon: "search", color: "bg-teal-deep", price: "$295", body: "Show up when people ask Google or ChatGPT for a business like yours.", items: ["Google Business Profile tune-up", "SEO basics for your site", "AEO: answers AI tools can read"] },
-              { title: "Put AI to work", icon: "spark", color: "bg-clay", price: "$295", body: "Pick the task that eats your week and I set up AI to help with it.", items: ["One task, such as inquiries or follow-ups", "Uses tools you can afford", "A short how-to for your team"] },
+              { slug: "websites", title: "A website that works", icon: "window", color: "bg-forest", price: "$195", term: " to start, then $49/month", body: "A clean, fast site that looks right on a phone and tells people what you do.", items: ["Up to 5 pages", "Contact and map details", "Set up so Google can find it"] },
+              { slug: "seo-aeo", title: "Get found", icon: "search", color: "bg-teal-deep", price: "$295", body: "Show up when people ask Google or ChatGPT for a business like yours.", items: ["Google Business Profile tune-up", "SEO basics for your site", "AEO: answers AI tools can read"] },
+              { slug: "ai-help", title: "Put AI to work", icon: "spark", color: "bg-clay", price: "$295", body: "Pick the task that eats your week and I set up AI to help with it.", items: ["One task, such as inquiries or follow-ups", "Uses tools you can afford", "A short how-to for your team"] },
             ].map((s) => (
               <div key={s.title} className="bg-white rounded-xl border border-brass/40 shadow-sm flex flex-col overflow-hidden">
                 <div className={`${s.color} text-white px-7 py-6 flex items-center gap-4`}><span className="text-brass-light"><Icon name={s.icon} size={36} /></span><h3 className="text-2xl font-semibold">{s.title}</h3></div>
@@ -78,7 +71,8 @@ export default function HomePage() {
                 <ul className="space-y-2 text-sm text-charcoal-light mb-6">
                   {s.items.map((i) => <li key={i} className="flex gap-2"><span className="text-forest">✓</span>{i}</li>)}
                 </ul>
-                <a href="#contact" className="mt-auto block text-center border-2 border-forest text-forest py-2.5 rounded-xl font-bold text-sm hover:bg-forest hover:text-white transition-colors">Ask about this</a>
+                <a href={`/services/${s.slug}`} className="mt-auto mb-3 block text-center text-forest font-semibold text-sm hover:underline">What is included &rarr;</a>
+                <a href="#contact" className="block text-center border-2 border-forest text-forest py-2.5 rounded-xl font-bold text-sm hover:bg-forest hover:text-white transition-colors">Ask about this</a>
                 </div>
               </div>
             ))}

@@ -81,7 +81,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <header className="mb-8">
           <span className="text-xs font-semibold uppercase tracking-wider text-forest">{post.category}</span>
           <h1 className="text-3xl md:text-4xl font-bold text-charcoal mt-2 mb-3">{post.title}</h1>
-          <p className="text-sm text-charcoal-light mb-1">By <a href="/#about" rel="author" className="text-forest hover:underline">Mark Whitfill</a>, Raintree Marketing Services</p>
+          <p className="text-sm text-charcoal-light mb-1">By <a href="/about" rel="author" className="text-forest hover:underline">Mark Whitfill</a>, Raintree Marketing Services</p>
           <time dateTime={post.date} className="text-sm text-charcoal-light">
             {new Date(post.date).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}
           </time>

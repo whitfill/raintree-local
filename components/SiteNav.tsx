@@ -6,7 +6,7 @@ const LINKS = [
   { href: "/#services", label: "Services & prices" },
   { href: "/#work", label: "Sites I've built" },
   { href: "/blog", label: "Blog" },
-  { href: "/#about", label: "About" },
+  { href: "/about", label: "About" },
 ];
 
 export default function SiteNav() {

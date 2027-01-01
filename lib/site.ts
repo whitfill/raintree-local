@@ -1,5 +1,7 @@
 export const SITE_URL = "https://www.raintreems.com";
 export const BUSINESS_ID = `${SITE_URL}/#business`;
+export const PHONE_E164 = "+19799775900";
+export const PHONE_DISPLAY = "(979) 977-5900";
 export const PERSON_ID = `${SITE_URL}/#mark-whitfill`;
 
 // Bump when the home page or location pages change in a meaningful way (used for sitemap lastmod).
@@ -29,6 +31,7 @@ export function businessLd(extra: Record<string, unknown> = {}) {
     description: "Websites, SEO, AEO and practical AI help for small businesses in Bryan\u2013College Station and Central Texas.",
     url: SITE_URL,
     email: "mark@raintreems.com",
+    telephone: PHONE_E164,
     image: `${SITE_URL}/opengraph-image.png`,
     founder: { "@id": PERSON_ID },
     areaServed: [

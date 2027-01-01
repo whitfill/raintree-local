@@ -4,7 +4,7 @@ import ContactForm from "@/components/ContactForm";
 import Icon from "@/components/Icon";
 import { BRYAN_PHOTOS } from "@/lib/bryan-photos";
 import { WORK } from "@/lib/work";
-import { businessLd, personLd, SITE_URL } from "@/lib/site";
+import { businessLd, personLd, SITE_URL, PHONE_E164, PHONE_DISPLAY } from "@/lib/site";
 
 
 const FAQS = [
@@ -239,6 +239,7 @@ export default function HomePage() {
               <h2 className="text-3xl font-bold mt-3 mb-4">Tell me what you need.</h2>
               <p className="text-white/70 leading-relaxed mb-6">Tell me about your business and what is bugging you. I&apos;ll get back to you within one business day.</p>
               <div className="space-y-3 text-sm text-white/60">
+                <p>📞 <a href={`tel:${PHONE_E164}`} className="hover:text-white">{PHONE_DISPLAY}</a></p>
                 <p>📧 mark@raintreems.com</p>
                 <p>📍 Bryan, TX &nbsp;·&nbsp; Serving the Brazos Valley</p>
               </div>
@@ -277,6 +278,7 @@ export default function HomePage() {
           </div>
           <div className="flex items-center gap-6">
             <a href="/blog" className="hover:text-white/60 transition-colors">Blog</a>
+            <a href={`tel:${PHONE_E164}`} className="hover:text-rain transition-colors">{PHONE_DISPLAY}</a>
             <a href="mailto:mark@raintreems.com" className="hover:text-rain transition-colors">mark@raintreems.com</a>
             <span>&copy; {new Date().getFullYear()}</span>
           </div>

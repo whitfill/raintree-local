@@ -26,6 +26,9 @@ export default function Terms() {
           <h2 className="text-2xl font-bold text-charcoal pt-4">Paid work and prices</h2>
           <p>The prices on this site are what I charge for the services described on it. For anything bigger, I give you a fixed price in writing before any work starts. A website includes hosting and maintenance for a monthly fee, billed month to month. You own your domain and your content.</p>
 
+          <h2 className="text-2xl font-bold text-charcoal pt-4">Calls and texts</h2>
+          <p>If you give me your phone number, I may call or text you about your request. Message and data rates may apply. Reply STOP to opt out of texts.</p>
+
           <h2 className="text-2xl font-bold text-charcoal pt-4">Your information</h2>
           <p>How I handle what you send me is described on the <a href="/privacy" className="text-forest underline">privacy page</a>.</p>
 

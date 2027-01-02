@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { track } from "@vercel/analytics";
 
 const field = "w-full bg-white/10 border border-white/30 rounded-lg px-3 py-2.5 text-base text-white placeholder:text-white/50 focus:outline-none focus:border-rain focus:ring-2 focus:ring-rain/40";
 const label = "block text-sm text-white/80 mb-1.5";
@@ -33,6 +34,7 @@ export default function ScoreForm({ compact = false, idPrefix = "score" }: { com
         body: JSON.stringify(data),
       });
       if (!res.ok) throw new Error();
+      track("score_request", { form: idPrefix });
       window.location.href = "/score-thanks";
     } catch {
       const body = Object.entries(data).filter(([k, v]) => v && k !== "company_url").map(([k, v]) => `${k}: ${v}`).join("\n");
@@ -72,7 +74,7 @@ export default function ScoreForm({ compact = false, idPrefix = "score" }: { com
             <div>
               <label htmlFor={id("phone")} className={label}>Phone (optional)</label>
               <input id={id("phone")} name="phone" type="tel" autoComplete="tel" maxLength={40} className={field} />
-              <span className={hint}>Only if you&apos;d rather I call</span>
+              <span className={hint}>Only if you&apos;d rather I call or text</span>
             </div>
             <div>
               <label htmlFor={id("interest")} className={label}>What&apos;s bugging you most? (optional)</label>
@@ -90,6 +92,7 @@ export default function ScoreForm({ compact = false, idPrefix = "score" }: { com
             <input type="checkbox" name="checkup" className="mt-1" />
             <span>I&apos;d also like the free 20-minute call to go over it.</span>
           </label>
+          <p className="text-xs text-white/60">If you add a phone number, you agree I may call or text you about your request. Message and data rates may apply. Reply STOP to opt out of texts.</p>
         </>
       )}
       {/* Spam trap: people never see this */}

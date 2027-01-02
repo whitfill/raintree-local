@@ -24,7 +24,7 @@ export default function Privacy() {
           <h2 className="text-2xl font-bold text-charcoal pt-4">What I use it for</h2>
           <ul className="list-disc pl-6 space-y-2">
             <li>To prepare and send you your free Google Profile Score, or to answer your message.</li>
-            <li>To follow up with you once about it.</li>
+            <li>To follow up with you once about it, by email, call or text.</li>
             <li>To talk with you about work, if you ask me to.</li>
           </ul>
           <p>I don&apos;t sell your details, rent them or share them for advertising.</p>
@@ -32,8 +32,11 @@ export default function Privacy() {
           <h2 className="text-2xl font-bold text-charcoal pt-4">Who handles it</h2>
           <p>When you send a form, the message is delivered to my inbox by an email delivery service (Resend). The site itself is hosted on Vercel, which keeps standard server logs such as IP addresses and the pages requested. These companies handle data only to provide their services to me.</p>
 
+          <h2 className="text-2xl font-bold text-charcoal pt-4">Calls and texts</h2>
+          <p>If you give me a phone number, I may call or text you about your request. Message and data rates may apply. Reply STOP to any text to opt out. I don&apos;t share phone numbers with anyone for marketing.</p>
+
           <h2 className="text-2xl font-bold text-charcoal pt-4">Cookies and tracking</h2>
-          <p>This site doesn&apos;t set advertising or analytics cookies, and I don&apos;t run ad or analytics trackers on it. If that changes, I will update this page first.</p>
+          <p>This site doesn&apos;t set cookies and doesn&apos;t run advertising trackers. I use Vercel Web Analytics to count visits, which pages are viewed, and how many people send a form. It doesn&apos;t use cookies and doesn&apos;t follow you around the web or across other sites. It is not used for advertising.</p>
 
           <h2 className="text-2xl font-bold text-charcoal pt-4">How long I keep it</h2>
           <p>Messages stay in my email until I no longer need them. You can ask me to delete yours at any time.</p>

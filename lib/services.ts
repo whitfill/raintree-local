@@ -21,7 +21,7 @@ export const services: ServiceData[] = [
     name: "A website that works",
     metaTitle: "Small Business Website in Bryan–College Station | $195 | Raintree",
     metaDescription:
-      "A clean, fast website of up to 5 pages for your Bryan–College Station business: $195 to start, then $49 a month for hosting and maintenance. Free 20-minute checkup.",
+      "A clean, fast website of up to 5 pages for your Bryan–College Station business: $195 to start, then $49 a month for hosting and maintenance. Free Google Profile Score to start.",
     h1: "A website that looks right on a phone and tells people what you do.",
     lead:
       "Most local businesses need a simple site: who you are, what you do, where you are and how to reach you. I build that, set it up so Google can find it, and keep it running for $49 a month.",
@@ -41,7 +41,7 @@ export const services: ServiceData[] = [
       "Owners who want a fixed price and do not want to manage a website themselves",
     ],
     notIncluded: [
-      "Online stores with large catalogs. If your project is bigger than five pages, I will give you a fixed price in writing before any work starts.",
+      "I do not build online stores with large catalogs. If your project is bigger than five pages, I will give you a fixed price in writing before any work starts.",
     ],
     faqs: [
       { q: "How much does a small business website cost?", a: "$195 to start for up to five pages, then $49 a month for hosting and maintenance, month to month." },
@@ -78,7 +78,7 @@ export const services: ServiceData[] = [
       { q: "What is AEO?", a: "Answer engine optimization. It means setting up your information so tools like ChatGPT and Google's AI answers can understand your business and mention it." },
       { q: "What is the difference between SEO and AEO?", a: "SEO helps your pages rank in a list of search results. AEO helps AI tools give your business as the answer when someone asks a question. They share a lot of the same groundwork, such as accurate, clear information about your business." },
       { q: "Do you guarantee a first-page ranking?", a: "No. Nobody honestly can. I fix the problems that hold local businesses back and tell you what I changed and why." },
-      { q: "Do I need a new website first?", a: "Not always. The free checkup tells me whether your current site is good enough to build on." },
+      { q: "Do I need a new website first?", a: "Not always. Tell me about it when you get in touch, and I will say whether your current site is good enough to build on." },
     ],
   },
   {

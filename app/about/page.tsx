@@ -54,8 +54,8 @@ export default function AboutPage() {
 
       <section className="py-16 bg-warm-white">
         <div className="max-w-3xl mx-auto px-6 text-charcoal-light text-lg leading-relaxed space-y-5">
-          <p>I spent a decade running Round Top Wifi, the wireless internet infrastructure for the Round Top show grounds. That means I know that community from the inside: the vendors, the venues, the show rhythm, and what these businesses actually need. I am not a marketing agency that found Round Top in a Google search.</p>
-          <p>I live in Bryan. Websites, search and AI confuse a lot of business owners, and clearing that up is what I enjoy. Raintree Marketing Services does that work at a price a local business can say yes to: a <a href="/services/websites" className="text-forest hover:underline">website</a> for $195 to start, and <a href="/services/seo-aeo" className="text-forest hover:underline">getting found</a> or <a href="/services/ai-help" className="text-forest hover:underline">putting AI to work</a> for $295, with a free 20-minute checkup first.</p>
+          <p>I live in Bryan. Websites, search and AI confuse a lot of business owners, and clearing that up is what I enjoy. Raintree Marketing Services does that work at a price a local business can say yes to: a <a href="/services/websites" className="text-forest hover:underline">website</a> for $195 to start, and <a href="/services/seo-aeo" className="text-forest hover:underline">getting found</a> or <a href="/services/ai-help" className="text-forest hover:underline">putting AI to work</a> for $295, starting with a free Google Profile Score.</p>
+          <p>Before this, I spent a decade running Round Top Wifi, the wireless internet infrastructure for the Round Top show grounds. That means I know that community from the inside: the vendors, the venues, the show rhythm, and what these businesses actually need. I am not a marketing agency that found Round Top in a Google search.</p>
           <p>Here is some of what I have built. You can visit every one of them.</p>
         </div>
       </section>

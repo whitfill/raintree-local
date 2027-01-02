@@ -19,7 +19,7 @@ export const PROBLEMS: Problem[] = [
     quote: "My website is old, or I don't have one.",
     cost: "Someone hears about you, looks you up on their phone, and finds nothing, or a page that is hard to read. They call the next business.",
     fix: "I build a clean, fast site that reads well on a phone, with your address, hours, phone and map. I set it up so Google can find it, and I host and maintain it.",
-    get: ["Up to 5 pages", "Contact and map details", "Hosting and maintenance. Month to month, and you own your domain and content."],
+    get: ["Up to 5 pages", "Contact and map details", "Hosting and maintenance"],
     price: "$195",
     term: " to start, then $49/month",
     icon: "window",

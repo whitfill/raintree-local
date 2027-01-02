@@ -73,7 +73,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <p className="text-lg text-white/75 mt-5 max-w-2xl leading-relaxed">{s.lead}</p>
           <div className="mt-8 flex flex-wrap items-center gap-5">
             <p className="text-3xl font-bold text-brass-light">{s.priceLabel}</p>
-            <a href="/#contact" className="inline-block bg-gold text-forest-dark px-7 py-3.5 rounded-xl font-bold hover:bg-gold-dark transition-colors">Get my free Google score &rarr;</a>
+            <a href={`/#contact-${s.slug === "websites" ? "website" : s.slug === "ai-help" ? "ai" : "score"}`} className="inline-block bg-gold text-forest-dark px-7 py-3.5 rounded-xl font-bold hover:bg-gold-dark transition-colors">Get my free Google score &rarr;</a>
           </div>
           {s.priceNote && <p className="text-sm text-white/60 mt-3">{s.priceNote}</p>}
         </div>

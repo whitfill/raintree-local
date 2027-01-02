@@ -20,7 +20,7 @@ export const cities: CityData[] = [
     state: "TX",
     metaTitle: "Round Top Websites & Google Help: Stay Found Between Shows | Raintree",
     metaDescription:
-      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Round Top businesses, priced up front. Free 20-minute checkup.",
+      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Round Top businesses, priced up front. Free Google Profile Score.",
     canonical: "https://www.raintreems.com/locations/round-top",
     h1: "The show ends. Can customers still find you?",
     tagline: "Round Top, TX: antique vendors, boutiques, lodging and more.",
@@ -64,7 +64,7 @@ export const cities: CityData[] = [
     state: "TX",
     metaTitle: "Can Bryan–College Station Customers Find You? Websites, Google & AI Help | Raintree",
     metaDescription:
-      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Bryan–College Station businesses, priced up front. Free 20-minute checkup.",
+      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Bryan–College Station businesses, priced up front. Free Google Profile Score.",
     canonical: "https://www.raintreems.com/locations/bryan-college-station",
     h1: "Can customers in Bryan–College Station find you?",
     tagline: "Bryan–College Station, TX: local businesses that want to be found.",
@@ -104,7 +104,7 @@ export const cities: CityData[] = [
     state: "TX",
     metaTitle: "Can Brenham Customers Find You? Websites & Google Help | Raintree",
     metaDescription:
-      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Brenham businesses, priced up front. Free 20-minute checkup.",
+      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Brenham businesses, priced up front. Free Google Profile Score.",
     canonical: "https://www.raintreems.com/locations/brenham",
     h1: "Visitors plan before they drive in. Can they find you?",
     tagline: "Brenham, TX: boutiques, lodging, dining and local retail.",
@@ -144,7 +144,7 @@ export const cities: CityData[] = [
     state: "TX",
     metaTitle: "Can Bastrop Customers Find You? Websites & Google Help | Raintree",
     metaDescription:
-      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Bastrop businesses, priced up front. Free 20-minute checkup.",
+      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Bastrop businesses, priced up front. Free Google Profile Score.",
     canonical: "https://www.raintreems.com/locations/bastrop",
     h1: "Bastrop is growing. Can new customers find you?",
     tagline: "Bastrop, TX: local businesses in a growing community.",
@@ -184,7 +184,7 @@ export const cities: CityData[] = [
     state: "TX",
     metaTitle: "Fredericksburg Websites & Google Help: Get Found by Visitors | Raintree",
     metaDescription:
-      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Fredericksburg businesses, priced up front. Free 20-minute checkup.",
+      "Old website? Not showing up on Google or ChatGPT? Simple fixes for Fredericksburg businesses, priced up front. Free Google Profile Score.",
     canonical: "https://www.raintreems.com/locations/fredericksburg",
     h1: "Visitors research for weeks. Do you show up?",
     tagline: "Fredericksburg, TX: wineries, boutiques, lodging and dining.",

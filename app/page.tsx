@@ -1,6 +1,7 @@
 import Image from "next/image";
 import SiteNav from "@/components/SiteNav";
 import ScoreForm from "@/components/ScoreForm";
+import ContactPanel from "@/components/ContactPanel";
 import Icon from "@/components/Icon";
 import { BRYAN_PHOTOS } from "@/lib/bryan-photos";
 import { PROBLEMS } from "@/lib/problems";
@@ -11,7 +12,7 @@ const FAQS = [
   { q: "What is the free Google Profile Score?", a: "I look at your Google Business Profile the way a customer would, check 10 things, and score it out of 100. You get the score, what is working, and the first thing I would fix. The scoring is mine, not Google's." },
   { q: "What happens in the free checkup?", a: "It is a free 20-minute call to go over your score. We look at how your business shows up on Google and in AI answers, and I tell you the first thing I would fix. No obligation." },
   { q: "What is AEO?", a: "Answer engine optimization. It means setting up your information so tools like ChatGPT and Google's AI answers can understand your business and mention it." },
-  { q: "Do I have to sign up for a monthly plan?", a: "Only for a website: $195 to start, then $49 a month for hosting and maintenance, month to month. Get found and Put AI to work are one-time prices." },
+  { q: "Do I have to sign up for a monthly plan?", a: "Only for a website: $195 to start, then $49 a month for hosting and maintenance, month to month. The Google and AI services are one-time prices." },
   { q: "Not sure which of the three I need?", a: "Start with the free Google Profile Score. Tell me what is bugging you and I will tell you which one to start with." },
   { q: "Can you get me to number one on Google?", a: "No one can promise that, and Google doesn't sell higher local rankings. I can make your information complete, accurate and easy to understand, which gives you a better chance of showing up." },
   { q: "What if my project is bigger than these?", a: "I will give you a fixed price in writing before any work starts." },
@@ -62,12 +63,12 @@ export default function HomePage() {
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">Can customers find you?</h1>
             <p className="text-lg text-white/80 mb-8">Find out free. I&apos;ll check your Google Business Profile by hand, score it out of 100, and tell you the first thing I would fix. Plain English, no obligation.</p>
             <div className="flex flex-col sm:flex-row sm:items-center gap-4">
-              <a href="#contact" className="text-center bg-brass text-forest-dark px-7 py-4 rounded-md font-bold hover:bg-brass-light">Get my free score</a>
+              <a href="#contact" className="lg:hidden text-center bg-brass text-forest-dark px-7 py-4 rounded-md font-bold hover:bg-brass-light">Get my free score</a>
               <a href={`tel:${PHONE_E164}`} className="text-center sm:text-left text-white underline underline-offset-4 decoration-brass-light/70 hover:decoration-white">Or call me: {PHONE_DISPLAY}</a>
             </div>
             <p className="text-sm text-white/70 mt-5">Done by me in Bryan. Back to you within one business day.</p>
           </div>
-          <div id="score" className="scroll-mt-24">
+          <div id="score" className="hidden lg:block scroll-mt-24">
             <ScoreForm compact idPrefix="hero" />
           </div>
         </div>
@@ -89,13 +90,10 @@ export default function HomePage() {
                 <p className="text-charcoal-light mt-1 mb-4 leading-relaxed">{s.cost}</p>
                 <p className={LABEL}>What I do</p>
                 <p className="text-charcoal-light mt-1 mb-4 leading-relaxed">{s.fix}</p>
-                <p className={`${LABEL} mb-2`}>What you get</p>
-                <ul className="space-y-2 text-sm text-charcoal-light mb-6">
-                  {s.get.map((i) => <li key={i} className="flex gap-2"><span className="text-forest">✓</span>{i}</li>)}
-                </ul>
+                <p className="text-sm text-charcoal-light mb-6"><strong className="text-charcoal">You get:</strong> {s.get.join(", ")}.</p>
                 <p className="text-4xl font-bold text-forest mt-auto">{s.price}<span className="text-sm font-normal text-charcoal-light">{s.term}</span></p>
                 <a href={`/services/${s.slug}`} className="mt-3 mb-3 block text-center text-forest font-semibold text-sm hover:underline">What is included &rarr;</a>
-                <a href="#contact" className="block text-center border-2 border-forest text-forest py-2.5 rounded-xl font-bold text-sm hover:bg-forest hover:text-white transition-colors">{s.cta}</a>
+                <a href={`#contact-${s.slug === "websites" ? "website" : s.slug === "ai-help" ? "ai" : "score"}`} className="block text-center border-2 border-forest text-forest py-2.5 rounded-xl font-bold text-sm hover:bg-forest hover:text-white transition-colors">{s.cta}</a>
                 </div>
               </div>
             ))}
@@ -104,25 +102,6 @@ export default function HomePage() {
             <strong>Website hosting and maintenance, $49 a month:</strong> hosting, security updates and up to 30 minutes of small changes. Month to month. You own your domain and content.
           </p>
           <p className="text-center text-charcoal mt-3">Bigger project? You get a fixed price in writing before any work starts.</p>
-        </div>
-      </section>
-
-      {/* ── 4. Free score form ───────────────────────────────────────────── */}
-      <section id="contact" className="py-20 bg-forest-dark text-white scroll-mt-16">
-        <div className="max-w-4xl mx-auto px-6">
-          <div className="grid md:grid-cols-2 gap-12 items-start">
-            <div>
-              <span className="text-brass-light text-xs font-bold uppercase tracking-[0.25em]">Free Google Profile Score</span>
-              <h2 className="text-3xl font-bold mt-3 mb-4">Get your free Google Profile Score</h2>
-              <p className="text-white/80 leading-relaxed mb-6">Tell me your business name and where to send it. I&apos;ll do the rest.</p>
-              <div className="space-y-3 text-sm text-white/70">
-                <p>📞 <a href={`tel:${PHONE_E164}`} className="hover:text-white">{PHONE_DISPLAY}</a></p>
-                <p>📧 mark@raintreems.com</p>
-                <p>📍 Bryan, TX &nbsp;·&nbsp; Serving the Brazos Valley</p>
-              </div>
-            </div>
-            <ScoreForm idPrefix="main" />
-          </div>
         </div>
       </section>
 
@@ -164,6 +143,23 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ── 8. About ─────────────────────────────────────────────────────── */}
+      <section id="about" className="py-20 bg-forest-dark text-white">
+        <div className="max-w-3xl mx-auto px-6">
+          <div className="text-center mb-10">
+            <span className="text-brass-light text-xs font-bold uppercase tracking-[0.25em]">About</span>
+            <h2 className="text-3xl font-bold mt-3">I live here. I answer the phone.</h2>
+          </div>
+          <div className="text-white/75 text-lg leading-relaxed space-y-4">
+            <p>I&apos;m Mark Whitfill, and I live in Bryan. I spent a decade running Round Top Wifi, the wireless internet for the show grounds, so I&apos;ve worked alongside vendors, venues and small shops for a long time.</p>
+            <p>Websites, search and AI confuse a lot of business owners. Clearing that up is what I enjoy, at a price a local business can say yes to.</p>
+          </div>
+          <p className="text-sm text-white/70 mt-8 pt-6 border-t border-white/10">
+            <strong className="text-white/60">Mark Whitfill</strong> &nbsp;·&nbsp; Founder, Raintree Marketing Services &nbsp;·&nbsp; <a href="/about" className="underline">More about me</a> &nbsp;·&nbsp; mark@raintreems.com
+          </p>
+        </div>
+      </section>
+
       {/* ── 7. How it works ──────────────────────────────────────────────── */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-6">
@@ -182,23 +178,6 @@ export default function HomePage() {
               </li>
             ))}
           </ol>
-        </div>
-      </section>
-
-      {/* ── 8. About ─────────────────────────────────────────────────────── */}
-      <section id="about" className="py-20 bg-forest-dark text-white">
-        <div className="max-w-3xl mx-auto px-6">
-          <div className="text-center mb-10">
-            <span className="text-brass-light text-xs font-bold uppercase tracking-[0.25em]">About</span>
-            <h2 className="text-3xl font-bold mt-3">I live here. I answer the phone.</h2>
-          </div>
-          <div className="text-white/75 text-lg leading-relaxed space-y-4">
-            <p>I&apos;m Mark Whitfill, and I live in Bryan. I spent a decade running Round Top Wifi, the wireless internet for the show grounds, so I&apos;ve worked alongside vendors, venues and small shops for a long time.</p>
-            <p>Websites, search and AI confuse a lot of business owners. Clearing that up is what I enjoy, at a price a local business can say yes to.</p>
-          </div>
-          <p className="text-sm text-white/70 mt-8 pt-6 border-t border-white/10">
-            <strong className="text-white/60">Mark Whitfill</strong> &nbsp;·&nbsp; Founder, Raintree Marketing Services &nbsp;·&nbsp; <a href="/about" className="underline">More about me</a> &nbsp;·&nbsp; mark@raintreems.com
-          </p>
         </div>
       </section>
 
@@ -249,15 +228,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── 11. Closing ──────────────────────────────────────────────────── */}
-      <section className="py-20 bg-forest-dark text-white">
-        <div className="max-w-2xl mx-auto px-6 text-center">
-          <h2 className="text-3xl font-bold mb-4">Find out what customers see</h2>
-          <p className="text-white/80 text-lg mb-8">It&apos;s free, and you&apos;ll have your score within one business day.</p>
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-center gap-4">
-            <a href="#contact" className="bg-brass text-forest-dark px-8 py-4 rounded-md font-bold hover:bg-brass-light">Get my free score</a>
-            <a href={`tel:${PHONE_E164}`} className="text-white underline underline-offset-4 decoration-brass-light/70 hover:decoration-white">Call {PHONE_DISPLAY}</a>
-          </div>
+      {/* ── Form (last, after the visitor has seen the work) ─────────────── */}
+      <section id="contact" className="py-20 bg-forest-dark text-white scroll-mt-16">
+        <div className="max-w-5xl mx-auto px-6">
+          <ContactPanel phoneE164={PHONE_E164} phoneDisplay={PHONE_DISPLAY} />
         </div>
       </section>
 

@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Can customers find you? | Raintree Marketing Services",
     description:
-      "Website old or missing? Not showing up on Google or ChatGPT? Buried in repetitive work? Simple fixes for local businesses, priced up front. Free 20-minute checkup.",
+      "Website old or missing? Not showing up on Google or ChatGPT? Buried in repetitive work? Simple fixes for local businesses, priced up front. Free Google Profile Score.",
     url: "https://www.raintreems.com",
     type: "website",
     siteName: "Raintree Marketing Services",

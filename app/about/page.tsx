@@ -83,8 +83,8 @@ export default function AboutPage() {
           <p className="text-xs text-charcoal-light mt-2">{photo.caption}. Photo by Mark Whitfill.</p>
           <div className="mt-10 bg-forest/5 rounded-2xl p-8 text-center">
             <h2 className="text-2xl font-bold text-charcoal mb-2">Let&apos;s talk about your business</h2>
-            <p className="text-charcoal-light mb-5">A free 20-minute checkup. I look at how you show up on Google and in AI answers, and tell you the first thing I would fix.</p>
-            <a href="/#contact" className="inline-block bg-forest text-white px-7 py-3 rounded-xl font-bold hover:bg-forest-dark transition-colors">Get my free checkup &rarr;</a>
+            <p className="text-charcoal-light mb-5">Get a free Google Profile Score. I check your profile by hand, score it out of 100, and tell you the first thing I would fix.</p>
+            <a href="/#contact" className="inline-block bg-forest text-white px-7 py-3 rounded-xl font-bold hover:bg-forest-dark transition-colors">Get my free score &rarr;</a>
             <p className="text-sm text-charcoal-light mt-4">Or call <a href={`tel:${PHONE_E164}`} className="text-forest hover:underline">{PHONE_DISPLAY}</a> or email <a href="mailto:mark@raintreems.com" className="text-forest hover:underline">mark@raintreems.com</a></p>
           </div>
         </div>

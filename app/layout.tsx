@@ -21,9 +21,9 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.raintreems.com"),
-  title: "Can Customers Find You? Bryan–College Station Websites, Google & AI Help",
+  title: "Bryan–College Station Websites, Google & AI Help | Raintree",
   description:
-    "Website old or missing? Can't be found on Google or ChatGPT? Buried in repetitive work? Simple fixes for Bryan–College Station businesses, priced up front. Free 20-minute checkup.",
+    "Can customers find you? Get a free Google Business Profile score from a local in Bryan, TX. Websites from $195, Google tune-ups $295. Prices up front.",
   alternates: {
     canonical: "https://www.raintreems.com",
   },

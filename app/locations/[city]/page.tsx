@@ -97,13 +97,13 @@ export default async function LocationPage({
           <p className="text-sm text-white/70 mb-4">{data.tagline}</p>
           <div className="flex flex-col sm:flex-row gap-4 mt-8">
             <a href="/#contact" className="inline-block bg-gold text-forest-dark px-7 py-4 rounded-xl font-bold text-base hover:bg-gold-dark transition-colors shadow-lg">
-              Get a free 20-minute checkup &rarr;
+              Get my free Google score &rarr;
             </a>
             <a href="#services" className="inline-block bg-white/15 border border-white/30 text-white px-7 py-4 rounded-xl font-bold text-base hover:bg-white/25 transition-colors">
               See the three fixes
             </a>
           </div>
-          <p className="text-sm text-white/70 mt-5">No obligation. Simple, low prices.</p>
+          <p className="text-sm text-white/70 mt-5">No obligation. Prices up front.</p>
         </div>
       </section>
 
@@ -201,10 +201,10 @@ export default async function LocationPage({
       {/* CTA */}
       <section className="py-20 bg-forest text-white">
         <div className="max-w-2xl mx-auto px-6 text-center">
-          <h2 className="text-3xl font-bold mb-5">Start with a free 20-minute checkup.</h2>
-          <p className="text-white/70 text-lg mb-8">No obligation. I will tell you the first thing I would fix.</p>
+          <h2 className="text-3xl font-bold mb-5">Start with a free Google Profile Score.</h2>
+          <p className="text-white/70 text-lg mb-8">I check your profile by hand, score it out of 100, and tell you the first thing I would fix. No obligation.</p>
           <a href="/#contact" className="inline-block bg-gold text-forest-dark px-8 py-4 rounded-xl font-bold hover:bg-gold-dark transition-colors">
-            Ask for a checkup &rarr;
+            Get my free score &rarr;
           </a>
         </div>
       </section>

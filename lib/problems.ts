@@ -10,6 +10,7 @@ export interface Problem {
   term: string;
   icon: string;
   color: string;
+  cta: string; // button label on the home page card
 }
 
 export const PROBLEMS: Problem[] = [
@@ -23,6 +24,7 @@ export const PROBLEMS: Problem[] = [
     term: " to start, then $49/month",
     icon: "window",
     color: "bg-forest",
+    cta: "Ask about a website",
   },
   {
     slug: "seo-aeo",
@@ -34,6 +36,7 @@ export const PROBLEMS: Problem[] = [
     term: " one time",
     icon: "search",
     color: "bg-teal-deep",
+    cta: "Get my free score first",
   },
   {
     slug: "ai-help",
@@ -45,5 +48,6 @@ export const PROBLEMS: Problem[] = [
     term: " one time",
     icon: "spark",
     color: "bg-clay",
+    cta: "Ask about a task",
   },
 ];

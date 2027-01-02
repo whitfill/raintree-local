@@ -33,6 +33,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 1,
     },
+    { url: "https://www.raintreems.com/privacy", lastModified: new Date(SITE_LAST_UPDATED), changeFrequency: "yearly" as const, priority: 0.2 },
+    { url: "https://www.raintreems.com/terms", lastModified: new Date(SITE_LAST_UPDATED), changeFrequency: "yearly" as const, priority: 0.2 },
     {
       url: "https://www.raintreems.com/blog",
       lastModified: new Date(posts[0]?.date ?? SITE_LAST_UPDATED),
